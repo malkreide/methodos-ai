@@ -847,6 +847,12 @@ PROBES = [
         "hold on to, what to phase out and how to get from one to the other.",
         "Three_Horizons",
     ),
+    (
+        "Before we commit to a plan for the new library building, I want to sit down separately "
+        "with the head librarian, the facilities people, the funders and the neighbours to hear "
+        "what each of them expects and worries about.",
+        "Stakeholder_Interviews",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1590,6 +1596,12 @@ PROBES_DE = [
         "erste Ansätze für etwas Neues, und wir wollen gemeinsam klären, was wir behalten, "
         "was wir loslassen und was den Übergang schafft.",
         "Three_Horizons",
+    ),
+    (
+        "Bevor wir das Projekt festzurren, möchte ich mit den wichtigsten Beteiligten einzeln "
+        "sprechen, jeweils mit denselben Fragen, um zu erfahren, was sie erwarten und was ihnen "
+        "Sorgen macht.",
+        "Stakeholder_Interviews",
     ),
 ]
 
