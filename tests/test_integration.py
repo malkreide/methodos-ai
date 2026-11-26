@@ -829,6 +829,12 @@ PROBES = [
         "the other half swear by the strict one; we'd rather find out than keep debating.",
         "A_B_Testing",
     ),
+    (
+        "When Marta is on holiday nobody else can run the monthly payroll, and two other jobs "
+        "only work because one colleague knows them. I want an overview of who can do what so "
+        "we can plan who should pick up which job.",
+        "Skills_Matrix",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1554,6 +1560,12 @@ PROBES_DE = [
         "Wir streiten seit Wochen, ob die kürzere Version unseres Anmeldeschreibens mehr "
         "Rücksendungen bringt als die lange - wie finden wir das verlässlich heraus?",
         "A_B_Testing",
+    ),
+    (
+        "In der Montage kennt nur eine Mitarbeiterin alle Arbeitsschritte an Linie 3; fällt "
+        "sie aus, stockt die Produktion. Wir wollen sehen, wer welche Tätigkeiten beherrscht "
+        "und wen wir als Nächstes anlernen.",
+        "Skills_Matrix",
     ),
 ]
 

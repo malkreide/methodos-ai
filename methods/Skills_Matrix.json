@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Skills_Matrix",
+  "name": "Skills Matrix (Qualification Matrix, Cross-Training Matrix)",
+  "category": "analysis",
+  "use_case": "Certain jobs are known by a single person only, so a sick day, a long leave or a resignation leaves them undone and the gap shows only when that person is missing. Staff go down one side of a grid and their jobs or skills across the top; each cell is rated on a short scale from cannot do it, through learning it and doing it unaided, to able to teach it; every job fewer than two people can do alone is marked, and a learner, a teacher and a date are agreed for it.",
+  "strengths": [
+    "makes dependence on one person visible before an absence exposes it",
+    "turns vague talk about cross-training into named learners, named teachers and dates",
+    "a short four-step scale is quick to fill in and easy to read from across the room",
+    "shows at a glance who is ready to instruct others, not only who can do the job",
+    "doubles as an induction plan for new staff and as evidence for audits that require trained cover",
+    "works on a whiteboard for one team and in a spreadsheet for a whole site"
+  ],
+  "weaknesses": [
+    "self-ratings and manager ratings differ, and a disputed cell can sour the exercise",
+    "if it is used to score or rank people, staff will inflate or hide their ratings",
+    "a grid with too many columns becomes an inventory nobody updates",
+    "shows where capability is missing but not whether people want to learn the task",
+    "training everyone in everything is costly; the grid needs a coverage target to stop that",
+    "goes stale quickly when people join, leave or the work changes"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 150
+  },
+  "references": [
+    "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5200-00275cf1fd80a1d51995ae716fd38f34/html/GOVPUB-PR32_5200-00275cf1fd80a1d51995ae716fd38f34.htm",
+    "https://en.wikipedia.org/wiki/Training_Within_Industry",
+    "https://en.wikipedia.org/wiki/Cross-training_(business)",
+    "https://www.allaboutlean.com/qualification-matrix-creation/",
+    "https://www.allaboutlean.com/qualification-matri-use/",
+    "https://www.lean.org/the-lean-post/articles/why-does-my-team-resist-multi-skilling/",
+    "https://books.google.com/books?vid=ISBN9780071448932",
+    "https://books.google.com/books?vid=ISBN9781563273070"
+  ],
+  "use_cases": [
+    "Before someone goes on holiday we scramble to find out who could cover their work, and usually nobody can; we want to know in advance who is able to do each job and train a stand-in where there is none.",
+    "Only one person on our finance team knows how to close the books at year end, and if she fell ill or left we would be stuck; I want to find out which of our jobs hang on one colleague and get a second person trained on each.",
+    "A small municipal registry has three clerks, and whenever one is away, residents are told to come back next week because the other two have never issued certain certificates or handled a name change.",
+    "In our school only the deputy head knows how to arrange substitute lessons and only one colleague runs admissions; if either were off for months nobody could take over, so the head wants a second person trained for each job.",
+    "A production supervisor staffing three shifts wants a chart on the wall showing which operators are trained on each station, who is still under instruction and who is good enough to train a new starter.",
+    "A care home manager must make sure every shift has someone qualified for medication rounds and wound dressing, and wants to decide which carers go on which course next.",
+    "New colleagues on our front desk pick up tasks by chance, so months later some still cannot process a group booking or a refund; the team lead wants to record each person's level on every task and plan what each learns next."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 30
+  },
+  "audience": [
+    "team leaders and supervisors",
+    "operations and production managers",
+    "public administration units",
+    "school leadership and administration",
+    "HR and learning and development",
+    "care and service managers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-26"
+}
