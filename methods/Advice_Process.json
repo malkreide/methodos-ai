@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "Advice_Process",
+  "name": "Advice Process",
+  "category": "decision-making",
+  "use_case": "Decisions queue up on one manager's desk, while people who do act on their own catch colleagues by surprise. The rule is that the person who spotted the issue or stands closest to it may make the call, on one condition: before deciding, they ask for advice from everyone the decision will noticeably affect and from people who know the subject well. They weigh that advice without being bound by it, decide, tell their advisers what they chose and why, and answer for the outcome themselves.",
+  "strengths": [
+    "removes the approval queue: decisions are made where the knowledge is, without waiting for someone higher up to sign off",
+    "unlike a vote or consensus, one named person owns each decision, so responsibility for the outcome is never diffuse",
+    "the duty to ask beforehand protects those affected from being surprised, without giving any of them a veto",
+    "asking for advice spreads information sideways and builds working relationships across the organisation",
+    "every decision becomes a piece of on-the-job learning for the decider, who hears how experienced colleagues see the matter",
+    "scales from a single purchase to an organisation-wide change: the bigger the decision, the wider the circle of advisers"
+  ],
+  "weaknesses": [
+    "it can degenerate into sham consultation, where the decider has already made up their mind and asks only to tick a box",
+    "deciding who counts as meaningfully affected is a judgement call; leave someone out and the decision loses legitimacy",
+    "seeking advice takes time, and broad questions can stall while the decider is still collecting views",
+    "needs open access to information such as budgets and figures; where these are kept secret, people cannot decide well",
+    "some people find it uncomfortable to carry a decision alone, and some managers find it hard to stop deciding",
+    "competences fixed by law, statute or contract cannot be handed over by the rule; it only works in the room left inside them",
+    "the evidence consists of practitioner accounts and company case descriptions, chiefly from AES and the organisations Laloux profiled; there is little systematic research on the practice itself"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 30,
+    "max_minutes": 180
+  },
+  "references": [
+    "https://reinventingorganizationswiki.com/en/theory/decision-making/",
+    "https://corporate-rebels.com/advice-process/",
+    "https://www.publishersweekly.com/978-0-9762686-0-4",
+    "https://publishersweekly.com/9780983263326",
+    "https://en.wikipedia.org/wiki/Reinventing_Organizations",
+    "https://doi.org/10.1016/j.riob.2017.10.002"
+  ],
+  "use_cases": [
+    "In our organisation every call, however small, ends up with the directors; the colleague who knows the subject is never the one who decides, and the people affected only hear of it afterwards.",
+    "I run a small company and every purchase, hire and change of supplier ends up on my desk; I want my staff to settle those matters on their own, as long as they first talk to the people it touches and to whoever knows most about it.",
+    "Since the middle-management layer was removed, nobody is sure whether they may decide anything at all, and we need one simple rule for how an individual reaches a decision that holds without a boss signing it off.",
+    "In a municipal department a caseworker's suggestion passes through three levels of sign-off before anything happens; the head wants officers to settle matters within their own remit after hearing the colleagues and specialists concerned, while approvals the law assigns to her stay with her.",
+    "As head of a primary school I am asked to rule on reading books, swimming days and room swaps that the teachers understand better than I do; they should settle these themselves after talking to the colleagues concerned and someone who knows the subject.",
+    "Our cooperative has no managers, and every larger question gets pushed into the members' meeting where nobody really owns it; we want one member to take responsibility for each decision after gathering advice from those it concerns.",
+    "When I ask colleagues what they think of my plan, they treat it as a vote, and one of them being against it is enough to kill it. I want to hear their concerns, weigh them, and still be the one who decides and answers for it."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 500
+  },
+  "audience": [
+    "leadership teams handing over decisions",
+    "self-managing and flat organisations",
+    "cooperatives and nonprofits",
+    "school leadership and teaching staff",
+    "public administration units",
+    "owners of small companies"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-24"
+}

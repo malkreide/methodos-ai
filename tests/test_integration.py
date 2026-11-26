@@ -835,6 +835,12 @@ PROBES = [
         "we can plan who should pick up which job.",
         "Skills_Matrix",
     ),
+    (
+        "Every small decision here has to go up to the director and waits weeks for an "
+        "answer. We want staff to be allowed to decide things themselves, without people "
+        "going off on their own and ignoring the colleagues it lands on.",
+        "Advice_Process",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1566,6 +1572,12 @@ PROBES_DE = [
         "sie aus, stockt die Produktion. Wir wollen sehen, wer welche Tätigkeiten beherrscht "
         "und wen wir als Nächstes anlernen.",
         "Skills_Matrix",
+    ),
+    (
+        "Bei uns entscheidet am Ende immer die Geschäftsleitung, selbst wenn es nur die Arbeit "
+        "eines einzelnen Teams betrifft. Wie können wir regeln, dass eine Fachperson eine "
+        "Sache selbst entscheidet, ohne dass die Betroffenen übergangen werden?",
+        "Advice_Process",
     ),
 ]
 
