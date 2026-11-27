@@ -824,6 +824,11 @@ PROBES = [
         "output hasn't gone up at all because work piles up in front of one single spot.",
         "Theory_of_Constraints",
     ),
+    (
+        "Half our staff think the friendlier payment reminder gets more people to pay on time, "
+        "the other half swear by the strict one; we'd rather find out than keep debating.",
+        "A_B_Testing",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1544,6 +1549,11 @@ PROBES_DE = [
         "Alle sind voll ausgelastet und jede Abteilung hat ihren Teil verbessert, trotzdem "
         "kommen am Ende nicht mehr Aufträge raus, es staut sich immer an derselben Stelle.",
         "Theory_of_Constraints",
+    ),
+    (
+        "Wir streiten seit Wochen, ob die kürzere Version unseres Anmeldeschreibens mehr "
+        "Rücksendungen bringt als die lange - wie finden wir das verlässlich heraus?",
+        "A_B_Testing",
     ),
 ]
 
