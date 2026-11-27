@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "Theory_of_Constraints",
+  "name": "Theory of Constraints (Five Focusing Steps)",
+  "category": "analysis",
+  "use_case": "Everyone in the operation is busy and each area keeps improving its own part, yet the total that comes out at the end does not rise, because a single step (a machine, a small specialist unit, a scarce room or a mandatory check) can only handle so much, and work speeded up elsewhere just heaps up in front of it. The group finds that limiting step, removes everything that wastes its capacity, lets the other steps produce only as much as it can absorb, adds capacity there only when that is exhausted, and starts again once the limit has moved elsewhere.",
+  "strengths": [
+    "directs improvement effort to the one place where it raises total output, instead of spreading it across every area",
+    "often frees capacity at the limiting step without spending money, simply by stopping it from losing time to idling, rework or low-value tasks",
+    "explains why busy non-limiting areas can safely slow down without the overall result suffering",
+    "gives a repeatable cycle: once the limit moves, the same five steps are run again on the new one",
+    "simple enough to explain on a whiteboard to everyone involved in the flow"
+  ],
+  "weaknesses": [
+    "needs some counting of what each step can handle; in office and service work that data is often missing and must first be collected",
+    "local efficiency targets push people to keep every area at full speed, which directly works against the subordinate step",
+    "when the limit is a policy or a rule rather than a physical resource, it is harder to see and needs the wider thinking tools of the theory",
+    "if demand, not capacity, is what limits output, the steps point to the market and the method alone has little to offer",
+    "the limit moves after each improvement, so a one-off workshop without follow-up loses most of its value"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Theory_of_constraints",
+    "https://www.tocinstitute.org/five-focusing-steps.html",
+    "https://doi.org/10.1108/01443579810199720",
+    "https://www.aafp.org/pubs/fpm/issues/2014/0900/p18.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6452828"
+  ],
+  "use_cases": [
+    "Every department tells me it is working at full stretch and has raised its own efficiency figures, but the number of finished orders leaving the building per week has been flat for a year, and I want to find the one point that really sets that number.",
+    "We bought a second cutting machine and added a shift in packing, and we still ship the same number of pallets, because every piece still has to go through the one welding cell.",
+    "The hospital added beds and emergency doctors, but no more operations get done per day, because there are only two operating theatres and they are often not ready when the next patient is.",
+    "Our developers finish more features than ever, but we put no more changes live per month than before, because everything has to pass through the single test environment that can hold only one change set at a time.",
+    "Our distribution centre picks and packs far more orders per hour than last year, but no more trucks leave each evening, because the loading dock has only two bays and every pallet has to go through them.",
+    "We made every station before the slowest one faster, and all we got was a bigger pile of half-finished pieces in front of it and later stations with nothing to do; total output did not move.",
+    "The state laboratory that tests drinking-water samples for all municipalities took on more staff for sample intake, yet the count of results it releases per month has not grown, because every sample must run through the one mass spectrometer, which stands still during shift changes."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 15
+  },
+  "audience": [
+    "operations managers",
+    "production and logistics teams",
+    "clinic and hospital managers",
+    "heads of public service units",
+    "software delivery teams"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-27"
+}

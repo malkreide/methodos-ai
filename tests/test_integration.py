@@ -819,6 +819,11 @@ PROBES = [
         "things up and show me what they would actually spend on together?",
         "Buy_a_Feature",
     ),
+    (
+        "Everyone works overtime and each department has made its own part faster, yet total "
+        "output hasn't gone up at all because work piles up in front of one single spot.",
+        "Theory_of_Constraints",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1534,6 +1539,11 @@ PROBES_DE = [
         "aber zehnmal so viel. Wie bringe ich sie dazu, gemeinsam abzuwägen, wofür das Geld "
         "wirklich reicht, statt dass jeder einfach alles fordert?",
         "Buy_a_Feature",
+    ),
+    (
+        "Alle sind voll ausgelastet und jede Abteilung hat ihren Teil verbessert, trotzdem "
+        "kommen am Ende nicht mehr Aufträge raus, es staut sich immer an derselben Stelle.",
+        "Theory_of_Constraints",
     ),
 ]
 
