@@ -841,6 +841,12 @@ PROBES = [
         "going off on their own and ignoring the colleagues it lands on.",
         "Advice_Process",
     ),
+    (
+        "Our whole sector senses the current way of working will not survive another decade, "
+        "a few pilot projects show what might come next, and we need to talk about what to "
+        "hold on to, what to phase out and how to get from one to the other.",
+        "Three_Horizons",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1578,6 +1584,12 @@ PROBES_DE = [
         "eines einzelnen Teams betrifft. Wie können wir regeln, dass eine Fachperson eine "
         "Sache selbst entscheidet, ohne dass die Betroffenen übergangen werden?",
         "Advice_Process",
+    ),
+    (
+        "Wir spüren, dass unser bisheriges Modell in zehn Jahren nicht mehr trägt, es gibt "
+        "erste Ansätze für etwas Neues, und wir wollen gemeinsam klären, was wir behalten, "
+        "was wir loslassen und was den Übergang schafft.",
+        "Three_Horizons",
     ),
 ]
 
