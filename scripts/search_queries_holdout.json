@@ -1,1 +1,136 @@
-[]
+[
+  {
+    "query": "Unsere Gemeinde stellt das Budget für Freizeitangebote neu auf und möchte dabei Jugendliche, Familien und Seniorinnen wirklich einbeziehen, nicht bloss informieren.",
+    "acceptable": [
+      "World_Cafe",
+      "Buy_a_Feature",
+      "Stakeholder_Map",
+      "Citizens_Assembly"
+    ],
+    "goal": "involve"
+  },
+  {
+    "query": "Im Pflegeheim gibt es seit dem Frühling immer wieder Stürze in der Nacht. Wir haben schon mehr Personal eingeteilt, aber es passiert weiter. Ich will endlich verstehen, woran es eigentlich liegt.",
+    "acceptable": [
+      "Ishikawa_Diagram",
+      "Five_Whys",
+      "Kepner_Tregoe_Problem_Analysis"
+    ],
+    "goal": "cause"
+  },
+  {
+    "query": "Unsere Lehrerkonferenzen ziehen sich über zweieinhalb Stunden, ein paar wenige reden die ganze Zeit, und was eigentlich beschlossen wurde, ist hinterher allen unklar.",
+    "acceptable": [
+      "Metaplan",
+      "One_Two_Four_All",
+      "Lean_Coffee",
+      "Decision_Log"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Ich führe eine Schreinerei mit sechs Leuten. Auf meiner Liste stehen zwanzig Dinge, die ich verbessern sollte, und ich komme zu keinem davon. Womit fange ich an?",
+    "acceptable": [
+      "Impact_Effort_Matrix",
+      "Eisenhower_Matrix"
+    ],
+    "goal": "prioritise"
+  },
+  {
+    "query": "Im Vorstand unseres Turnvereins sind sich zwei Mitglieder seit Monaten spinnefeind, und die anderen trauen sich an den Sitzungen kaum mehr etwas zu sagen.",
+    "acceptable": [
+      "Glasl_Conflict_Escalation",
+      "Principled_Negotiation"
+    ],
+    "goal": "conflict"
+  },
+  {
+    "query": "Unsere Wohnbaugenossenschaft muss entscheiden, ob wir die alte Siedlung sanieren oder abreissen und neu bauen. Die Meinungen gehen weit auseinander und wir wollen einen Entscheid, den am Schluss alle mittragen können.",
+    "acceptable": [
+      "Consent_Decision_Making",
+      "Six_Thinking_Hats",
+      "Weighted_Decision_Matrix",
+      "Cost_Benefit_Analysis"
+    ],
+    "goal": "decide"
+  },
+  {
+    "query": "Ich leite seit kurzem ein Team in einer Versicherung und möchte wissen, wie meine Leute meine Führung erleben. Direkt fragen bringt nichts, alle sagen nur, es sei gut.",
+    "acceptable": [
+      "Feedforward",
+      "Johari_Window"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Bei uns im kantonalen Amt dauert eine Baubewilligung im Schnitt vier Monate. Niemand kann sagen, wo genau die Zeit verloren geht.",
+    "acceptable": [
+      "Value_Stream_Mapping",
+      "Theory_of_Constraints"
+    ],
+    "goal": "cause"
+  },
+  {
+    "query": "Unser Spital führt auf allen Abteilungen ein neues Dokumentationssystem ein. Viele Pflegende sind skeptisch und haben Angst, dass es noch mehr Arbeit gibt. Wie nehmen wir sie mit?",
+    "acceptable": [
+      "Kotter_Eight_Steps",
+      "Force_Field_Analysis",
+      "ADKAR_Model"
+    ],
+    "goal": "involve"
+  },
+  {
+    "query": "Unser Café läuft unter der Woche am Nachmittag fast leer. Wir brauchen neue Einfälle, was wir daraus machen könnten, aber uns fällt nichts Gescheites ein.",
+    "acceptable": [
+      "SCAMPER",
+      "Brainwriting_635",
+      "Jobs_To_Be_Done"
+    ],
+    "goal": "ideas"
+  },
+  {
+    "query": "Wir sind ein kleines Hilfswerk und machen seit zwanzig Jahren dasselbe. Die Spenden gehen zurück, und wir müssen uns überlegen, wo wir in fünf Jahren stehen wollen.",
+    "acceptable": [
+      "SWOT",
+      "Ansoff_Matrix",
+      "Ecocycle_Planning",
+      "Scenario_Planning"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Wir haben letztes Jahr an unserer Schule altersgemischte Klassen eingeführt. Jetzt will die Schulpflege wissen, ob sich das bewährt hat.",
+    "acceptable": [
+      "Theory_of_Change",
+      "Most_Significant_Change",
+      "Logic_Model"
+    ],
+    "goal": "impact"
+  },
+  {
+    "query": "Wir müssen in unserer Abteilung bis Ende Jahr einen neuen telefonischen Kundendienst aufbauen: Technik, Schulungen, Dienstpläne, alles gleichzeitig. Mir wächst das über den Kopf, und ich fürchte, dass wir dabei etwas Wichtiges vergessen.",
+    "acceptable": [
+      "Work_Breakdown_Structure",
+      "Gantt_Chart",
+      "Critical_Path_Method"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Auf der Gemeindeverwaltung landen Anfragen, die zwei Abteilungen betreffen, regelmässig im Nirgendwo. Die Bürgerinnen und Bürger werden am Schalter von einem Büro ins andere geschickt.",
+    "acceptable": [
+      "RACI_Matrix",
+      "Customer_Journey_Map"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Unsere Velowerkstatt-Genossenschaft hat den Umbau der Werkstatt hinter sich, mit viel Ärger und Verspätung. Bevor das nächste Vorhaben ansteht, möchten wir gemeinsam anschauen, was passiert ist, ohne Schuldige zu suchen.",
+    "acceptable": [
+      "After_Action_Review",
+      "Timeline_Retrospective",
+      "Start_Stop_Continue"
+    ],
+    "goal": "learn"
+  }
+]
