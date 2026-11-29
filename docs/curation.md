@@ -55,6 +55,8 @@ catalog it had grown with. In November 2026 a run of unrelated new methods each
 cost the German holdout exactly one hit, so it was moved whole into the main
 file and replaced by fifteen problems written before any search was run. Its
 numbers came out much lower; that is the honest baseline, not a regression.
+The English files translate the German ones problem for problem, so the
+English holdout was retired and translated the same way.
 
 When a new method costs a main-file or holdout hit, run that one problem with
 `--overfetch 12`. If the right method comes back with the same reranker score,
