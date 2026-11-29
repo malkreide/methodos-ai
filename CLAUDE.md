@@ -27,6 +27,12 @@ On Windows without `make`: run the inner commands directly (`pytest`, `ruff chec
 4. ALWAYS run with `--no-llm` first when debugging retrieval — separates
    ranking issues from LLM issues.
 
+## Debugging rules
+
+1. Nutze die kleinste vorhandene ausführbare Prüfung, die das berichtete Symptom erfasst. Zeige möglichst, dass sie am fehlerhaften Zustand scheitert und nach der Korrektur besteht. Ergänze einen funktionierenden Kontrollfall, wenn er die Ursache sinnvoll eingrenzt. Fehlt ein belastbarer Nachweis, benenne die Lücke.
+2. Bei unklarer Ursache wenige unterscheidbare Hypothesen und deren Vorhersagen notieren; eine Variable pro Gegenprobe verändern.
+3. Halte zum Abschluss den relevanten Quell-/Umgebungsstand sowie Prüfbefehl und Ergebnis fest; verlinke vorhandene Belege. Entferne temporäre Eingriffe aus dem Produktcode. Bewahre benötigte Diagnoseartefakte getrennt und klar gekennzeichnet auf. Benenne verbleibende Prüflücken.
+
 ## How to add a new method
 1. Create `methods/<Id>.json` + `methods/<Id>.md` (fields: `docs/method-format.md`)
 2. Add an English probe to `PROBES` and a German one to `PROBES_DE` in `tests/test_integration.py`
