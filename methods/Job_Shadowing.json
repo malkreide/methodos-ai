@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Job_Shadowing",
+  "name": "Job Shadowing",
+  "category": "facilitation",
+  "use_case": "A successor taking over a post, or a colleague from a neighbouring job, knows the work only from manuals, handover notes and hearsay, which never show what a real working day involves: the judgement calls and the tricks nobody writes down. That person spends one or more days alongside someone who holds the post, watches what happens and asks about it in the quiet moments; beforehand the two agree what the visitor wants to learn, and afterwards they talk through what was seen, what surprised the visitor and what each will now do differently.",
+  "strengths": [
+    "shows the real working day, including the unwritten steps, exceptions and judgement calls that manuals and handover notes leave out",
+    "cheap and simple to arrange: it needs a willing host, a few agreed days and a short conversation before and after",
+    "often corrects mistaken assumptions about another group's work and builds personal contacts between the two",
+    "lets a successor or newcomer learn before carrying full responsibility, which lowers the risk of early mistakes",
+    "the host also gains, by explaining their own routines and hearing a fresh pair of eyes on them"
+  ],
+  "weaknesses": [
+    "costs the host time and attention, and busy hosts may simply carry on without explaining anything",
+    "a few days show one slice of the job; rare cases and seasonal peaks are easily missed",
+    "watching without a clear question and a debrief tends to become a pleasant visit with little lasting effect",
+    "people being watched may work differently than usual, and confidential work or work with clients may limit what can be seen",
+    "does not by itself transfer the skill: a newcomer usually still needs practice under supervision afterwards",
+    "evidence is mostly programme reports and small studies, not controlled comparisons"
+  ],
+  "complexity_score": 1,
+  "estimated_duration": {
+    "min_minutes": 240,
+    "max_minutes": 2400
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Job_shadow",
+    "https://www.lod.admin.cam.ac.uk/professional-development/job-shadowing/types-job-shadowing",
+    "https://www.qmul.ac.uk/human-resources/organisational-professional-development/your-development/work-shadowing",
+    "https://erasmus-plus.ec.europa.eu/opportunities/individuals/training-opportunities-for-staff/school-education-staff-training",
+    "https://www.gov.uk/government/news/shadowing-for-foundation-year-one-doctors-introduced",
+    "https://doi.org/10.12927/hcq.2018.25425"
+  ],
+  "use_cases": [
+    "I am taking over a colleague's job when she leaves at the end of the quarter, and her handover document cannot tell me how she really deals with the daily work; I want to spend several days at her side watching her do it before I am on my own.",
+    "Our colleague retires soon, and her successor should work alongside her for a couple of weeks to see how she really handles the job, rather than learn it from documents.",
+    "New staff in our customer service centre go straight onto the phones after one day of slides; we would rather every newcomer sat beside an experienced colleague for the first days and saw how real customers are handled before taking calls alone.",
+    "The ward nurses and the hospital's social workers keep misjudging what the other group does all day, so the nursing director wants each nurse to follow a social worker through an ordinary shift and then talk about what surprised them.",
+    "The people at head office and the people out in the field each complain that the other lot have no idea what their job is like, and not one of them has ever gone along for a day to find out.",
+    "A primary teacher would like to spend a week at a school in another country, following a colleague through lessons, staff meetings and the school's daily routine, and bring back ideas for her own school.",
+    "A pupil in her last school year cannot decide between nursing, carpentry and office work, and wants to spend a day with someone who does each job before choosing a training place.",
+    "Newly qualified doctors start on the hospital wards in August, and before they carry their own patients each one should spend several days alongside the doctor whose post they are taking over, learning the ward's routines, computer systems and people."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 3
+  },
+  "audience": [
+    "new employees",
+    "successors in a handover",
+    "line managers",
+    "human resources",
+    "hospital staff",
+    "teachers and school staff",
+    "school pupils choosing a career",
+    "public administration"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-30"
+}

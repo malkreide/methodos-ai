@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Swimlane_Diagram",
+  "name": "Swimlane Diagram (Cross-Functional Process Map)",
+  "category": "analysis",
+  "use_case": "Work on one case passes back and forth between several roles or units. Each role or unit gets its own horizontal lane, and the steps of the process are drawn in the lane of whoever performs them, in the order they happen, with an arrow at every hand-off. The drawing shows how often the case changes hands, where it loops back between the same two parties, where steps are duplicated and where it waits for the next one to act, so the sequence of hand-offs can be redesigned.",
+  "strengths": [
+    "puts the parts that different offices know separately onto one sheet in the order they really happen",
+    "makes every hand-off visible as an arrow between lanes, so the number of crossings can simply be counted",
+    "loops that send a file back to a previous lane, and checks done twice in different lanes, stand out at a glance",
+    "needs only a wall, tape and sticky notes, and people who have never drawn a process map understand it immediately",
+    "the finished drawing doubles as training material for newcomers who need to see how their step fits into the whole",
+    "widely used in public administration, health care and higher education, and supported by the lanes of the BPMN notation when a formal model is needed later"
+  ],
+  "weaknesses": [
+    "drawn from memory or by managers alone it records how the process is supposed to run, not how it actually runs",
+    "a process with many variants or exceptions turns into a tangle of arrows unless it is split into one map per main case",
+    "shows where the item changes hands and loops, but not how long it waits there unless times are measured and added",
+    "more than six or seven lanes make the drawing hard to read and the workshop hard to run",
+    "shows the sequence but does not explain why a loop exists; that needs a separate cause analysis",
+    "evidence for its benefit is practitioner experience in quality-improvement programmes rather than controlled studies"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 90,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Swimlane",
+    "https://www.health.state.mn.us/communities/practice/resources/phqitoolbox/swimlanemap.html",
+    "https://sc.edu/about/offices_and_divisions/organizational_excellence/resources/facilitation/swim_lane_map.php",
+    "https://showmeexcellence.mo.gov/wp-content/uploads/Swim-Lane.pdf"
+  ],
+  "use_cases": [
+    "An application for housing benefit goes from the reception counter to a caseworker, on to the finance office, back to the caseworker with questions and out to the applicant for another document, and I would like to lay out each office's part side by side to see how many times the file is passed on.",
+    "A request for a support assessment passes from the class teacher to the school office, on to the head teacher and out to the school psychology service, and comes back several times for missing papers; we want to draw each party's steps side by side in sequence.",
+    "Discharging a patient from our ward involves the doctor, the nurses, the pharmacy, social services and patient transport, and the steps between them keep crossing each other; we want to put each group's actions next to each other in sequence.",
+    "Getting a laptop for a new colleague means emails going to and fro between the requester, the line manager, purchasing and IT support, and we want to draw who acts at each point so we can cut out the ping-pong.",
+    "When a customer sends a faulty device back, the claim moves from the service desk to the technicians to finance and often back again, and we want to see every step and every hand-over in one drawing.",
+    "A case file keeps travelling between three offices, back and forth, and each of us only sees it while it lies on our own desk.",
+    "A university wants to show new staff how a research grant payment really runs across the research office, the faculty, the finance department and the funder, with each party's actions in its own band and the passing points between them marked."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 4,
+    "max_people": 10
+  },
+  "audience": [
+    "process improvement teams",
+    "public administration",
+    "school administration",
+    "hospital quality teams",
+    "university administration",
+    "operations managers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-30"
+}

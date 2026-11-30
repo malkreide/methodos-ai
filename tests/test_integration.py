@@ -853,6 +853,23 @@ PROBES = [
         "what each of them expects and worries about.",
         "Stakeholder_Interviews",
     ),
+    (
+        "We want a single quick number every quarter that tells us whether the people using "
+        "our service would tell their friends about it, and why they would or would not.",
+        "Net_Promoter_Score",
+    ),
+    (
+        "A customer complaint passes from reception to accounting to the workshop and back "
+        "again, and each of us only knows our own piece, so nobody can see the whole route "
+        "it takes.",
+        "Swimlane_Diagram",
+    ),
+    (
+        "The woman who has run our payroll for twenty years retires in two months, and her "
+        "successor has only her written notes; he needs to see how she actually gets through "
+        "a month-end, not just read about it.",
+        "Job_Shadowing",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1602,6 +1619,23 @@ PROBES_DE = [
         "sprechen, jeweils mit denselben Fragen, um zu erfahren, was sie erwarten und was ihnen "
         "Sorgen macht.",
         "Stakeholder_Interviews",
+    ),
+    (
+        "Wir möchten regelmässig mit einer einzigen kurzen Frage messen, ob unsere Kundinnen "
+        "und Kunden im Bekanntenkreis gut über uns reden würden, und danach mit den "
+        "Unzufriedenen nachfassen.",
+        "Net_Promoter_Score",
+    ),
+    (
+        "Ein Gesuch geht zwischen Sekretariat, Bauamt und Feuerpolizei mehrmals hin und her, "
+        "und niemand von uns hat je gesehen, welchen Weg es insgesamt durch die Ämter nimmt.",
+        "Swimlane_Diagram",
+    ),
+    (
+        "Die Leute in der Disposition und unsere Chauffeure werfen sich gegenseitig vor, keine "
+        "Ahnung von der Arbeit der anderen zu haben, und tatsächlich hat noch keiner aus dem "
+        "Büro je erlebt, wie eine Tour draussen abläuft.",
+        "Job_Shadowing",
     ),
 ]
 
