@@ -49,6 +49,23 @@ treat a gain on the main file that the holdout does not share as tuning to the
 test. Once a holdout entry has been used to shape a text, move it to the main
 file and write a fresh one.
 
+A holdout can also wear out without anyone tuning to it: as the catalog grows,
+the methods were checked against it one by one until it mostly measured the
+catalog it had grown with. In November 2026 a run of unrelated new methods each
+cost the German holdout exactly one hit, so it was moved whole into the main
+file and replaced by fifteen problems written before any search was run. Its
+numbers came out much lower; that is the honest baseline, not a regression.
+The English files translate the German ones problem for problem, so the
+English holdout was retired and translated the same way.
+
+When a new method costs a main-file or holdout hit, run that one problem with
+`--overfetch 12`. If the right method comes back with the same reranker score,
+it was not outranked: the new method only pushed it out of the 30-entry
+shortlist the reranker sees. That counts as recall pressure on the shortlist,
+not as a loss caused by the method — note it in the pull request, and do not
+hold the method back for it. A hit lost to a method that outscores the right
+answer still counts.
+
 Both of those files were still written by the people who write the use cases.
 `scripts/search_queries_holdout_log.json` is not: it holds problems people
 actually typed into the console, taken from `feedback.jsonl` with

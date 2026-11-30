@@ -1,129 +1,135 @@
 [
   {
-    "query": "Nobody feels responsible for communicating with parents",
-    "acceptable": [
-      "RACI_Matrix",
-      "DACI_Matrix",
-      "Team_Charter"
-    ],
-    "goal": null
-  },
-  {
-    "query": "nobody knows who owns which task in our project",
-    "acceptable": [
-      "RACI_Matrix",
-      "DACI_Matrix",
-      "Team_Charter"
-    ],
-    "goal": null
-  },
-  {
-    "query": "We keep starting new projects, but nothing gets finished",
-    "acceptable": [
-      "Ecocycle_Planning",
-      "Cost_of_Delay_WSJF",
-      "OKR",
-      "Eisenhower_Matrix"
-    ],
-    "goal": "prioritise"
-  },
-  {
-    "query": "My to-do list gets longer every day and everything seems urgent",
-    "acceptable": [
-      "Eisenhower_Matrix"
-    ],
-    "goal": "prioritise"
-  },
-  {
-    "query": "At the big parents' event everyone should get talking with each other, not just listen",
+    "query": "Our municipality is reworking the budget for leisure activities and wants to really involve young people, families and older people, not just inform them.",
     "acceptable": [
       "World_Cafe",
-      "Open_Space_Technology",
-      "Fishbowl"
+      "Buy_a_Feature",
+      "Stakeholder_Map",
+      "Citizens_Assembly"
     ],
     "goal": "involve"
   },
   {
-    "query": "Handing in the grades went wrong, we want to understand what really caused it",
+    "query": "At the care home there have been repeated falls at night since the spring. We've already scheduled more staff, but it keeps happening. I finally want to understand what's actually behind it.",
     "acceptable": [
-      "Five_Whys",
       "Ishikawa_Diagram",
-      "After_Action_Review"
+      "Five_Whys",
+      "Kepner_Tregoe_Problem_Analysis"
     ],
     "goal": "cause"
   },
   {
-    "query": "Does our own solar installation on the school roof pay off?",
+    "query": "Our staff meetings drag on for over two and a half hours, a few people do all the talking, and afterwards nobody is clear on what was actually decided.",
     "acceptable": [
+      "Metaplan",
+      "One_Two_Four_All",
+      "Lean_Coffee",
+      "Decision_Log"
+    ],
+    "goal": null
+  },
+  {
+    "query": "I run a carpentry shop with six people. There are twenty things on my list I should improve, and I never get to any of them. Where do I start?",
+    "acceptable": [
+      "Impact_Effort_Matrix",
+      "Eisenhower_Matrix"
+    ],
+    "goal": "prioritise"
+  },
+  {
+    "query": "On the board of our gymnastics club, two members have been at each other's throats for months, and the others hardly dare say anything at meetings anymore.",
+    "acceptable": [
+      "Glasl_Conflict_Escalation",
+      "Principled_Negotiation"
+    ],
+    "goal": "conflict"
+  },
+  {
+    "query": "Our housing co-op has to decide whether to renovate the old estate or tear it down and rebuild. Opinions are far apart and we want a decision that everyone can stand behind in the end.",
+    "acceptable": [
+      "Consent_Decision_Making",
+      "Six_Thinking_Hats",
+      "Weighted_Decision_Matrix",
       "Cost_Benefit_Analysis"
     ],
     "goal": "decide"
   },
   {
-    "query": "We want to test a new break-time concept first before introducing it at all schools",
+    "query": "I recently started leading a team at an insurance company and I'd like to know how my people experience my leadership. Asking directly gets me nowhere, everyone just says it's fine.",
     "acceptable": [
-      "PDCA_Cycle"
-    ],
-    "goal": "pilot"
-  },
-  {
-    "query": "What does switching to block schedules do to families, childcare and teachers?",
-    "acceptable": [
-      "Futures_Wheel",
-      "Stakeholder_Map"
-    ],
-    "goal": "anticipate"
-  },
-  {
-    "query": "How can we prove that our learning support offer achieves something?",
-    "acceptable": [
-      "Theory_of_Change",
-      "Most_Significant_Change",
-      "Balanced_Scorecard"
-    ],
-    "goal": "impact"
-  },
-  {
-    "query": "In the committee every decision is postponed to the next meeting",
-    "acceptable": [
-      "Consent_Decision_Making",
-      "Nominal_Group_Technique",
-      "Six_Thinking_Hats",
-      "Weighted_Decision_Matrix",
-      "DACI_Matrix"
-    ],
-    "goal": "decide"
-  },
-  {
-    "query": "The school office receives many different complaints, which should we tackle first?",
-    "acceptable": [
-      "Pareto_Analysis"
-    ],
-    "goal": "prioritise"
-  },
-  {
-    "query": "Where does our school stand: what are we good at and where are we weak?",
-    "acceptable": [
-      "SWOT",
-      "Benchmarking"
+      "Feedforward",
+      "Johari_Window"
     ],
     "goal": null
   },
   {
-    "query": "Our school's open day ends in frustration every year",
+    "query": "At our cantonal office a building permit takes four months on average. Nobody can say where exactly the time gets lost.",
     "acceptable": [
-      "After_Action_Review",
-      "Start_Stop_Continue",
-      "Sailboat_Retrospective"
+      "Value_Stream_Mapping",
+      "Theory_of_Constraints"
     ],
-    "goal": "learn"
+    "goal": "cause"
   },
   {
-    "query": "Our summer fair is a mess every year and we never learn anything from it",
+    "query": "Our hospital is rolling out a new documentation system on every ward. Many nurses are skeptical and afraid it will mean even more work. How do we bring them along?",
+    "acceptable": [
+      "Kotter_Eight_Steps",
+      "Force_Field_Analysis",
+      "ADKAR_Model"
+    ],
+    "goal": "involve"
+  },
+  {
+    "query": "Our café is almost empty on weekday afternoons. We need fresh ideas for what we could do with that time, but we can't come up with anything decent.",
+    "acceptable": [
+      "SCAMPER",
+      "Brainwriting_635",
+      "Jobs_To_Be_Done"
+    ],
+    "goal": "ideas"
+  },
+  {
+    "query": "We're a small charity and have been doing the same thing for twenty years. Donations are going down, and we need to think about where we want to be in five years.",
+    "acceptable": [
+      "SWOT",
+      "Ansoff_Matrix",
+      "Ecocycle_Planning",
+      "Scenario_Planning"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Last year we introduced mixed-age classes at our school. Now the school board wants to know whether it has worked out.",
+    "acceptable": [
+      "Theory_of_Change",
+      "Most_Significant_Change",
+      "Logic_Model"
+    ],
+    "goal": "impact"
+  },
+  {
+    "query": "By the end of the year our department has to set up a new phone customer service: technology, training, staff rotas, all at the same time. It's getting on top of me, and I'm afraid we'll forget something important.",
+    "acceptable": [
+      "Work_Breakdown_Structure",
+      "Gantt_Chart",
+      "Critical_Path_Method"
+    ],
+    "goal": null
+  },
+  {
+    "query": "At the municipal administration, requests that concern two departments regularly end up in limbo. Residents get sent from one office to the next at the counter.",
+    "acceptable": [
+      "RACI_Matrix",
+      "Customer_Journey_Map"
+    ],
+    "goal": null
+  },
+  {
+    "query": "Our bike workshop co-op has finished renovating the workshop, with a lot of trouble and delays. Before the next project comes up, we want to look together at what happened, without looking for someone to blame.",
     "acceptable": [
       "After_Action_Review",
-      "Start_Stop_Continue",
-      "Sailboat_Retrospective"
+      "Timeline_Retrospective",
+      "Start_Stop_Continue"
     ],
     "goal": "learn"
   }

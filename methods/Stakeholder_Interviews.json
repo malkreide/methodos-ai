@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Stakeholder_Interviews",
+  "name": "Stakeholder Interviews",
+  "category": "analysis",
+  "use_case": "A project is about to start, and the people running it only know from hearsay what the sponsor, the managers, the specialists, the partner organisations and the staff who will work with the result each expect from it, what concerns them and which limits of budget, rules or timing they will insist on. So that the first planning workshop does not start from guesses, the project lead first meets each of these people on their own for a short conversation, asks everyone the same few open core questions plus follow-ups, groups the notes into shared themes, conflicting expectations and open questions, and sends the summary back to the interviewees as the common starting point for planning.",
+  "strengths": [
+    "people say in private what they would not say in a group meeting with their superiors present",
+    "the same core questions make answers from very different roles comparable",
+    "surfaces constraints and past failed attempts early, while the plan can still change",
+    "each interviewee has been heard individually, which builds goodwill before the work starts",
+    "cheap: a question guide, a note template and a few hours of calendar time",
+    "the closing question about whom else to talk to often finds people the project had overlooked"
+  ],
+  "weaknesses": [
+    "time-consuming once there are more than about a dozen people to talk to",
+    "the interviewer's own view of the project can steer questions and the reading of answers",
+    "interviewees may tell the interviewer what they think is expected, especially across hierarchy",
+    "contradictions between interviewees are revealed but not resolved; that needs a later joint step",
+    "raises expectations of influence that the project must then honour or explain",
+    "notes can be sensitive; attributing quotes carelessly damages trust"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 30,
+    "max_minutes": 60
+  },
+  "references": [
+    "https://www.nngroup.com/articles/stakeholder-interviews/",
+    "https://www.epa.gov/international-cooperation/public-participation-guide-stakeholder-interviews",
+    "https://fws.gov/stakeholder-engagement/technique/key-stakeholder-interviews",
+    "https://www.gla.ac.uk/myglasgow/ux/discover/stakeholderinterviews",
+    "https://guides.18f.org/methods/discover/stakeholder-and-user-interviews/",
+    "https://books.google.com/books?vid=ISBN9780470229101"
+  ],
+  "use_cases": [
+    "The sponsor, the department managers and our partners each expect different things from this project; before the plan is agreed I want to talk with each of them privately about their expectations and concerns.",
+    "Each manager who asked for this project describes its goal differently; before any plan is agreed I need a frank one-to-one conversation with every one of them about their hopes and their concerns.",
+    "The kick-off workshop would be dominated by the two loudest directors, so before it I want a one-to-one conversation with every person who has a stake in the project to collect their expectations and concerns.",
+    "We are consultants starting an assignment for a new client, and before recommending anything we want short individual conversations with the client's leaders and key staff about their goals, history and constraints.",
+    "Before our school changes the start and end times of the school day, the principal wants to talk one by one with the caretaker, the school bus operator, several teachers, the lunch-time supervisors and the chair of the school board, so that each person's conditions and worries are known early.",
+    "A municipal department is preparing a new grant scheme for local sports and culture clubs and wants to learn at the outset from the finance office, the legal service, the clubs' umbrella association and the responsible councillor what each needs from the scheme and what they would refuse to accept.",
+    "An evaluation team has been commissioned to look at a youth programme and, before writing its evaluation questions, needs to understand from the programme managers, partner organisations and staff what they hope the evaluation will answer and what they fear it might be used for."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 3
+  },
+  "audience": [
+    "project managers",
+    "service designers and user researchers",
+    "public administration",
+    "school leadership",
+    "evaluators",
+    "consultants"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-24"
+}

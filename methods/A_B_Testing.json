@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "A_B_Testing",
+  "name": "A/B Testing (Split Test)",
+  "category": "analysis",
+  "use_case": "Colleagues disagree about which of two versions of something sent to many recipients works better: two wordings of a letter, two layouts of a web page or form, two subject lines for a mailing, two texts for an appointment reminder. Each side has opinions but no evidence, and enough people receive it that a difference could be counted. Instead of settling it by seniority or taste, the recipients are split at random into two groups, each group gets one version during the same weeks, and a single outcome fixed in advance, such as replies, completed sign-ups, payments or attendance, is counted for both groups to see which version actually does better.",
+  "strengths": [
+    "replaces a debate about taste with a count of what real recipients did, so the decision no longer depends on who argues hardest",
+    "random allocation and running both versions at the same time rule out the season, the news or a change in who happens to apply as an explanation for the difference",
+    "often costs almost nothing when the letter or page goes out anyway and the outcome is already recorded, such as payments received or forms returned",
+    "a fixed outcome and a planned number of recipients, both written down before the start, make the result hard to talk away afterwards",
+    "small wording or layout changes can be tested one after another, so a service improves step by step on evidence",
+    "works for paper letters and phone messages as well as for websites, as long as each recipient can be assigned to one version"
+  ],
+  "weaknesses": [
+    "needs enough recipients and a large enough difference; with a few dozen cases chance swamps the result and the test proves nothing",
+    "answers which of the tested versions did better, not why, and not whether a third version nobody wrote would beat both",
+    "looking at the figures every day and stopping as soon as one version is ahead produces false winners",
+    "measuring only one outcome can hide harm elsewhere, for example more replies but also more complaints or more calls",
+    "giving different people different treatment raises fairness and consent questions, especially in public services; versions must both be acceptable to send",
+    "a winner found with one group, one season or one channel does not automatically carry over to another"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 600
+  },
+  "references": [
+    "https://www.gov.uk/guidance/ab-testing-comparative-studies",
+    "https://www.gov.uk/government/publications/test-learn-adapt-developing-public-policy-with-randomised-controlled-trials",
+    "https://assets.publishing.service.gov.uk/media/5a7488c8e5274a7f9c586c23/TLA-1906126.pdf",
+    "https://www.cambridge.org/core/books/trustworthy-online-controlled-experiments/D97B26382EB0EB2DC2019A7A7B518F59",
+    "https://experimentguide.com/",
+    "https://en.wikipedia.org/wiki/A/B_testing"
+  ],
+  "use_cases": [
+    "My manager prefers the long, detailed version of our letter and I am convinced a short one would get more answers. Instead of arguing about taste, we want to send each version to a random half of this month's recipients and count which half replies more often.",
+    "The people in our billing team are divided: some say a warm, understanding reminder gets overdue bills settled sooner, others say only a firm one works. Rather than argue on, we want to send each version to a random half of the late payers and see which half pays more.",
+    "Our hospital texts patients the day before they are due to come in, and we have written new wording that we think would get more of them to show up. Before switching for everyone, we want chance to decide who gets the old text and who gets the new one for a couple of months, then compare attendance in the two groups.",
+    "We have rewritten the invitation for our free check-up, but some colleagues trust the old text more. Before we print thousands, we want to send the old and the new text to two groups picked by chance and see which group books more appointments.",
+    "A university wants more students to fill in course evaluations and has two versions of the invitation e-mail. It sends one version to a random half of the students on each course and the other to the rest, and compares the response rates before choosing which to use next term.",
+    "Every time we change the headline or the sign-up button on our website, the numbers go up or down and we never know whether it was our change or just the time of year. I want the old and the new version to run side by side over the same period so the comparison is fair.",
+    "Two fundraising mailings are ready, one opening with a personal story and the other with figures, and we cannot agree which will raise more. Can we print both, send each to half of the address list drawn by lot, and let the returned donations decide?",
+    "Is our new version actually better, or does it only look better to us? We want to compare it with the current one on real recipients over the same weeks, with the groups chosen by chance so the comparison is fair."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 8
+  },
+  "audience": [
+    "communications teams",
+    "digital and web teams",
+    "public administration",
+    "fundraising teams",
+    "marketing teams",
+    "university administration",
+    "service design team"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-27"
+}

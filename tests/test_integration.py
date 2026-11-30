@@ -819,6 +819,40 @@ PROBES = [
         "things up and show me what they would actually spend on together?",
         "Buy_a_Feature",
     ),
+    (
+        "Everyone works overtime and each department has made its own part faster, yet total "
+        "output hasn't gone up at all because work piles up in front of one single spot.",
+        "Theory_of_Constraints",
+    ),
+    (
+        "Half our staff think the friendlier payment reminder gets more people to pay on time, "
+        "the other half swear by the strict one; we'd rather find out than keep debating.",
+        "A_B_Testing",
+    ),
+    (
+        "When Marta is on holiday nobody else can run the monthly payroll, and two other jobs "
+        "only work because one colleague knows them. I want an overview of who can do what so "
+        "we can plan who should pick up which job.",
+        "Skills_Matrix",
+    ),
+    (
+        "Every small decision here has to go up to the director and waits weeks for an "
+        "answer. We want staff to be allowed to decide things themselves, without people "
+        "going off on their own and ignoring the colleagues it lands on.",
+        "Advice_Process",
+    ),
+    (
+        "Our whole sector senses the current way of working will not survive another decade, "
+        "a few pilot projects show what might come next, and we need to talk about what to "
+        "hold on to, what to phase out and how to get from one to the other.",
+        "Three_Horizons",
+    ),
+    (
+        "Before we commit to a plan for the new library building, I want to sit down separately "
+        "with the head librarian, the facilities people, the funders and the neighbours to hear "
+        "what each of them expects and worries about.",
+        "Stakeholder_Interviews",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1534,6 +1568,40 @@ PROBES_DE = [
         "aber zehnmal so viel. Wie bringe ich sie dazu, gemeinsam abzuwägen, wofür das Geld "
         "wirklich reicht, statt dass jeder einfach alles fordert?",
         "Buy_a_Feature",
+    ),
+    (
+        "Alle sind voll ausgelastet und jede Abteilung hat ihren Teil verbessert, trotzdem "
+        "kommen am Ende nicht mehr Aufträge raus, es staut sich immer an derselben Stelle.",
+        "Theory_of_Constraints",
+    ),
+    (
+        "Wir streiten seit Wochen, ob die kürzere Version unseres Anmeldeschreibens mehr "
+        "Rücksendungen bringt als die lange - wie finden wir das verlässlich heraus?",
+        "A_B_Testing",
+    ),
+    (
+        "In der Montage kennt nur eine Mitarbeiterin alle Arbeitsschritte an Linie 3; fällt "
+        "sie aus, stockt die Produktion. Wir wollen sehen, wer welche Tätigkeiten beherrscht "
+        "und wen wir als Nächstes anlernen.",
+        "Skills_Matrix",
+    ),
+    (
+        "Bei uns entscheidet am Ende immer die Geschäftsleitung, selbst wenn es nur die Arbeit "
+        "eines einzelnen Teams betrifft. Wie können wir regeln, dass eine Fachperson eine "
+        "Sache selbst entscheidet, ohne dass die Betroffenen übergangen werden?",
+        "Advice_Process",
+    ),
+    (
+        "Wir spüren, dass unser bisheriges Modell in zehn Jahren nicht mehr trägt, es gibt "
+        "erste Ansätze für etwas Neues, und wir wollen gemeinsam klären, was wir behalten, "
+        "was wir loslassen und was den Übergang schafft.",
+        "Three_Horizons",
+    ),
+    (
+        "Bevor wir das Projekt festzurren, möchte ich mit den wichtigsten Beteiligten einzeln "
+        "sprechen, jeweils mit denselben Fragen, um zu erfahren, was sie erwarten und was ihnen "
+        "Sorgen macht.",
+        "Stakeholder_Interviews",
     ),
 ]
 

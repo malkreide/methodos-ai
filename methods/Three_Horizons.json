@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "Three_Horizons",
+  "name": "Three Horizons",
+  "category": "strategy",
+  "use_case": "A sector, a public service or a community senses that its dominant pattern of working is losing its fit with a changing world and cannot last, while early signs of a quite different pattern are already visible at the margins. Conversations get stuck between defending the present and sketching an ideal future, with nothing said about the passage between them. The group maps the declining current pattern, the emerging pattern of a viable future and the transitional innovations in between, sorts which of those merely prop up the old and which open the way to the new, and names what of today is worth carrying forward.",
+  "strengths": [
+    "gives people defending the present, people experimenting and people holding a long-term vision a shared picture in which each of their views has a place",
+    "takes the present seriously: it asks explicitly what of today's arrangements must be kept, not only what must go",
+    "separates innovations that only prolong the declining pattern from those that make room for a new one",
+    "starts from concrete examples of the future already practised somewhere today, which keeps visions grounded",
+    "simple enough to introduce in a few minutes and draw on a flip chart, yet open to deep and repeated conversations",
+    "documented in free, openly licensed guides and used in public health, local government, food systems and education"
+  ],
+  "weaknesses": [
+    "produces a shared framing and a conversation, not a plan: concrete actions, owners and dates need a further step or another method",
+    "the horizons are patterns of change, not time periods, and groups easily misread them as short, medium and long term",
+    "groups gravitate to the inspiring future and neglect what is still valuable in the present and the messy work in between",
+    "quality of the result depends heavily on the facilitator and on having people from all three perspectives in the room",
+    "a like-minded group can label its own favourite projects as transformative without testing that claim",
+    "often confused with an unrelated business-portfolio model of the same name, which leads to mismatched expectations"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 90,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://www.ecologyandsociety.org/vol21/iss2/art47/",
+    "https://doi.org/10.5751/ES-08388-210247",
+    "https://www.h3uni.org/tutorial/three-horizons/",
+    "https://jfsdigital.org/articles-and-essays/2008-2/vol-13-no-1-august/articles/seeing-in-multiple-horizons-connecting-futures-to-strategy/",
+    "https://www.triarchypress.net/three-horizons.html",
+    "https://www.futuregenerations.wales/resources_posts/three-horizons-toolkit/",
+    "https://www.open.edu/openlearn/money-business/hybrid-working-planning-the-future/content-section-5.1",
+    "https://en.wikipedia.org/wiki/Three_Horizons"
+  ],
+  "use_cases": [
+    "Everyone here feels our familiar model has had its day, and we can already spot early signs of something new, yet when we talk about it we jump straight from today's problems to an ideal future and never discuss the passage between them.",
+    "In our region the hospital-centred care of older people is clearly reaching its limits, while a few neighbourhood nursing teams and community groups already work in a completely different way; we want staff, patients and those pioneers to see the whole shift together and agree which of today's strengths must survive it.",
+    "Our farmers' cooperative depends on a way of producing food that fits less and less with the soil, the climate and what buyers ask for; a handful of members farm regeneratively and sell directly, and we need a conversation that respects both the people running today's system and those trying out its successor.",
+    "A regional council wants residents and local firms to look together at the regional economy three decades ahead: which industries are already losing their footing, where a different kind of local economy can be seen in small firms today, and which current subsidies only prop up the declining pattern.",
+    "A city transport department sees car-centred planning losing its grip while car sharing, cycle streets and buses on demand appear at the margins, and wants to see which of its current measures lead towards a different pattern of urban mobility and which merely keep the old one going a little longer.",
+    "An education authority senses that its school system, organised by age groups, subjects and final exams, is a pattern that will not see out the century, notices a few schools already working in an utterly different way, and wants a shared map of which current reforms are bridges and which are cosmetic.",
+    "In our association the older members guard the traditions that made it strong, newer members describe an entirely different association they would like to build, and nobody asks which traditions deserve a place in that future or which first steps could link the two."
+  ],
+  "contexts": [
+    "public-sector",
+    "nonprofit",
+    "education",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 4,
+    "max_people": 40
+  },
+  "audience": [
+    "foresight and policy teams",
+    "public bodies and local government",
+    "health and social care leaders",
+    "community and civil-society groups",
+    "education authorities",
+    "sustainability and transition initiatives"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-27"
+}
