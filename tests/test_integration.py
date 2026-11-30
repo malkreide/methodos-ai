@@ -883,6 +883,12 @@ PROBES = [
         "the mistake simply can't happen?",
         "Poka_Yoke",
     ),
+    (
+        "Half the people in our steering meetings haven't looked at the documents beforehand, "
+        "and the person presenting clicks through bullet points that hide whether the idea "
+        "has actually been thought through.",
+        "Narrative_Memo",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1662,6 +1668,12 @@ PROBES_DE = [
         "Angaben, und Ermahnungen bringen nichts. Wie richten wir den Ablauf so ein, dass "
         "der Fehler gar nicht erst passieren kann?",
         "Poka_Yoke",
+    ),
+    (
+        "In unseren Sitzungen hat die Hälfte die Unterlagen nicht gelesen, und wer etwas "
+        "einbringt, zeigt Folien mit Stichworten, hinter denen man nicht erkennt, ob die "
+        "Sache durchdacht ist.",
+        "Narrative_Memo",
     ),
 ]
 
