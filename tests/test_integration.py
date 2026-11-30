@@ -864,6 +864,12 @@ PROBES = [
         "it takes.",
         "Swimlane_Diagram",
     ),
+    (
+        "The woman who has run our payroll for twenty years retires in two months, and her "
+        "successor has only her written notes; he needs to see how she actually gets through "
+        "a month-end, not just read about it.",
+        "Job_Shadowing",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1624,6 +1630,12 @@ PROBES_DE = [
         "Ein Gesuch geht zwischen Sekretariat, Bauamt und Feuerpolizei mehrmals hin und her, "
         "und niemand von uns hat je gesehen, welchen Weg es insgesamt durch die Ämter nimmt.",
         "Swimlane_Diagram",
+    ),
+    (
+        "Die Leute in der Disposition und unsere Chauffeure werfen sich gegenseitig vor, keine "
+        "Ahnung von der Arbeit der anderen zu haben, und tatsächlich hat noch keiner aus dem "
+        "Büro je erlebt, wie eine Tour draussen abläuft.",
+        "Job_Shadowing",
     ),
 ]
 
