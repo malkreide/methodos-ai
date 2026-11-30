@@ -858,6 +858,12 @@ PROBES = [
         "our service would tell their friends about it, and why they would or would not.",
         "Net_Promoter_Score",
     ),
+    (
+        "A customer complaint passes from reception to accounting to the workshop and back "
+        "again, and each of us only knows our own piece, so nobody can see the whole route "
+        "it takes.",
+        "Swimlane_Diagram",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1613,6 +1619,11 @@ PROBES_DE = [
         "und Kunden im Bekanntenkreis gut über uns reden würden, und danach mit den "
         "Unzufriedenen nachfassen.",
         "Net_Promoter_Score",
+    ),
+    (
+        "Ein Gesuch geht zwischen Sekretariat, Bauamt und Feuerpolizei mehrmals hin und her, "
+        "und niemand von uns hat je gesehen, welchen Weg es insgesamt durch die Ämter nimmt.",
+        "Swimlane_Diagram",
     ),
 ]
 
