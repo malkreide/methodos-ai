@@ -877,6 +877,12 @@ PROBES = [
         "regularly for a few months.",
         "Reverse_Mentoring",
     ),
+    (
+        "Staff keep making the same small slips when they fill in our forms and we keep "
+        "telling them to be more careful, but it doesn't help. How do we set things up so "
+        "the mistake simply can't happen?",
+        "Poka_Yoke",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1650,6 +1656,12 @@ PROBES_DE = [
         "von einer Schülerin oder einem Schüler aus der Oberstufe unterrichtet wird, unter vier "
         "Augen.",
         "Reverse_Mentoring",
+    ),
+    (
+        "Beim Erfassen der Anmeldungen vertippen sich die Leute immer wieder bei denselben "
+        "Angaben, und Ermahnungen bringen nichts. Wie richten wir den Ablauf so ein, dass "
+        "der Fehler gar nicht erst passieren kann?",
+        "Poka_Yoke",
     ),
 ]
 
