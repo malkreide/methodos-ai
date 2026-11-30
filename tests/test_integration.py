@@ -853,6 +853,11 @@ PROBES = [
         "what each of them expects and worries about.",
         "Stakeholder_Interviews",
     ),
+    (
+        "We want a single quick number every quarter that tells us whether the people using "
+        "our service would tell their friends about it, and why they would or would not.",
+        "Net_Promoter_Score",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1602,6 +1607,12 @@ PROBES_DE = [
         "sprechen, jeweils mit denselben Fragen, um zu erfahren, was sie erwarten und was ihnen "
         "Sorgen macht.",
         "Stakeholder_Interviews",
+    ),
+    (
+        "Wir möchten regelmässig mit einer einzigen kurzen Frage messen, ob unsere Kundinnen "
+        "und Kunden im Bekanntenkreis gut über uns reden würden, und danach mit den "
+        "Unzufriedenen nachfassen.",
+        "Net_Promoter_Score",
     ),
 ]
 

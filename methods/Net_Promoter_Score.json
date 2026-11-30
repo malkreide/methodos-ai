@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "Net_Promoter_Score",
+  "name": "Net Promoter Score (NPS)",
+  "category": "analysis",
+  "use_case": "An organisation wants to know, regularly and cheaply, whether the people it serves are content enough to recommend it to others, and for what reasons, but its long satisfaction questionnaires go unanswered, arrive once a year and end in averages that nobody acts on. After a contact or at fixed intervals, people are asked one question: how likely they are, on a scale from 0 to 10, to recommend the service, product or organisation to a friend or colleague, followed by one open question about why. The share of 9s and 10s minus the share of 0 to 6 gives a score that is followed over time and by unit, the comments are sorted into recurring themes, and the staff responsible contact critical respondents to hear their side and put things right, while everyone keeps in mind what a single figure cannot show.",
+  "strengths": [
+    "one rating plus one comment takes respondents under a minute, so far more people answer than a long questionnaire",
+    "the same question asked the same way makes results comparable across months, sites, services and products",
+    "the open 'why' answers point to concrete causes in the respondents' own words, which a number alone never does",
+    "calling back critical respondents can repair the individual relationship and teaches staff more than any report",
+    "easy to run with free survey tools, a text message or a card at the counter; no statistics needed for the basic figure",
+    "widely used, so staff and boards grasp the score quickly"
+  ],
+  "weaknesses": [
+    "independent studies have not confirmed the original claim that this one question predicts growth better than other loyalty or satisfaction measures",
+    "grouping 0 to 6 together throws information away: a move from 2 to 6 is invisible, and very different response patterns can give the same score",
+    "as a difference of two percentages the score swings a lot with small samples, so month-to-month changes in a small unit are often noise",
+    "answers depend on culture, channel and timing; comparing with other sectors or countries, or with published benchmarks, is unreliable",
+    "once tied to targets or pay, staff start asking only happy customers, coaching respondents or explaining away low scores",
+    "it says nothing useful where people cannot choose or would never recommend a service anyway, such as tax or enforcement",
+    "without reading the comments and following up with critics it becomes a number on a dashboard that changes nothing"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 180
+  },
+  "references": [
+    "https://hbr.org/2003/12/the-one-number-you-need-to-grow",
+    "https://www.netpromotersystem.com/about/measuring-your-net-promoter-score/",
+    "https://www.bain.com/insights/the-net-promoter-systems-inner-loop/",
+    "https://www.bain.com/insights/the-net-promoter-systems-outer-loop/",
+    "https://www.ipsos.com/en-us/net-promoter-debate",
+    "https://cambridgeservicealliance.eng.cam.ac.uk/system/files/documents/2016OctoberPaper_FallacyoftheNetPromoterScore.pdf",
+    "https://measuringu.com/nps-discredited/",
+    "https://en.wikipedia.org/wiki/Net_promoter_score",
+    "https://de.wikipedia.org/wiki/Net_Promoter_Score"
+  ],
+  "use_cases": [
+    "Our annual satisfaction questionnaire is so long that answers trickle in for months, and by the time the results are presented nobody remembers what happened. I would rather ask a short rating and one comment after every order and look at how it develops month by month.",
+    "We would like a simple figure, measured the same way each quarter, of how likely the people we serve are to recommend us to friends or colleagues, plus a short note on why they gave that rating.",
+    "We want a regular, very short check of how our library is talked about: would visitors suggest it to people they know, and why or why not?",
+    "We collect ratings after every repair visit, but the low scorers never hear from us again. I want each of them to get a call within a few days from the team that did the job, to listen, sort out their case and keep them as customers.",
+    "The citizens' service centre has switched from walk-in queues to booked appointments, and the head of service wants visitors to say on leaving whether they would point a neighbour or relative to the centre and why, so the effect can be followed from one quarter to the next.",
+    "An adult education centre asks participants at the end of each course whether they would suggest it to someone they know, with a line on the reason, so course leaders can compare terms and get in touch with those who were disappointed.",
+    "A physiotherapy group with five practices wants patients to answer one question on how likely they are to send family or friends to the practice, plus a reason, and to see which site improves over the year and what patients mention most.",
+    "Each of our regional sales managers says their business clients are perfectly happy. Head office wants one loyalty figure per region, collected the same way every few months, together with a line from each client on what keeps them with us or puts them off.",
+    "The board wants to tie managers' bonuses to how many customers say they would recommend us. Before we do that, we need to understand how reliable this figure is, how much it moves by chance and how easily it can be gamed."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "async",
+    "remote",
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 12
+  },
+  "audience": [
+    "customer service management",
+    "product and marketing teams",
+    "public service managers",
+    "adult and continuing education",
+    "healthcare practices",
+    "nonprofit management",
+    "quality management"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-30"
+}
