@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "Reverse_Mentoring",
+  "name": "Reverse Mentoring",
+  "category": "facilitation",
+  "use_case": "Senior leaders have lost touch with things their youngest staff know first-hand: the digital tools and social media that customers, pupils or colleagues now use, or what it is like to be young, a woman or from a minority in the organisation. Courses and surveys do not close that gap. A junior employee is paired with one senior leader and becomes that leader's mentor for several months; at the start the pair agree goals, ground rules and confidentiality, then meet every few weeks with the junior steering the conversation, and the leader tries out what they learn between meetings.",
+  "strengths": [
+    "the leader learns from someone who lives the topic every day, not from a course or a report about it",
+    "regular meetings over months let a leader practise and come back with questions, so new habits have time to form",
+    "junior staff gain direct contact with the top of the organisation, which many say makes them more likely to stay",
+    "it brings voices to the leadership that rarely reach it through the usual channels, for example on diversity and inclusion",
+    "it costs little: a few hours a month per pair, a short briefing and someone to coordinate the pairs"
+  ],
+  "weaknesses": [
+    "the difference in rank is real: a junior mentor may hold back criticism, and the leader may slip back into teaching or directing",
+    "it depends on the leader's commitment; cancelled meetings quickly signal that the scheme is for show",
+    "confidentiality has to be protected, or what a junior says about colleagues or managers can come back to hurt them",
+    "a programme set up for appearances, with a launch photo and no change afterwards, can leave young staff more cynical than before",
+    "one pair changes one leader; effects on the wider organisation are hard to show",
+    "the research consists mostly of programme reports and small qualitative studies, with few controlled comparisons"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 360,
+    "max_minutes": 1440
+  },
+  "references": [
+    "https://onr.org.uk/media/f34h2koc/202402062-14.pdf",
+    "https://www.dovepress.com/the-role-of-reverse-mentoring-in-medical-education-current-insights-peer-reviewed-article-AMEP",
+    "https://doi.org/10.1002/hrm.21489",
+    "https://doi.org/10.1177/1534484311417562",
+    "https://www.computerworld.com/article/1634760/it-can-score-with-reverse-mentoring.html",
+    "https://www.emjreviews.com/en-us/amj/emj-gold/article/reverse-mentoring-a-how-to-guide/",
+    "https://hbr.org/2019/10/why-reverse-mentoring-works-and-how-to-do-it-right"
+  ],
+  "use_cases": [
+    "I run the company and no longer understand how our customers under thirty find us, talk about us and buy from us online. I would like one of our young employees to show me, step by step and over several months, how they use those channels.",
+    "The people at the top of our firm barely touch a smartphone, while our trainees live on messaging apps and video platforms. We would like every manager to have a trainee as a personal tutor, an hour every couple of weeks, until they feel at home there.",
+    "Our board decides on digital projects, yet hardly any of its members use the tools themselves. We want each board member paired with a junior colleague who, in confidence, gets them comfortable with the tools until they can judge the projects properly.",
+    "As head teacher I want to understand how my pupils experience our school: their group chats, the pressure online and what they really think of us. I am considering asking a pupil from the student council to meet me every few weeks during the school year and teach me.",
+    "Our senior managers are almost all white men in their fifties. We want each of them to hear directly and privately, again and again over a year, from a younger colleague with a different background what it is like to work here and which barriers they run into.",
+    "In our town hall the heads of department are close to retirement and the young trainees know far more about digital services than they do. We would like to turn the usual roles round so that a trainee guides a head of department for a few months.",
+    "Bright young recruits leave us after two years, saying the executives have no idea what their working life is like. We want to give our juniors a real line to the top by making them the ones who do the teaching."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 2
+  },
+  "audience": [
+    "executives and board members",
+    "senior managers",
+    "junior staff and trainees",
+    "school leadership",
+    "pupils and student councils",
+    "human resources",
+    "diversity and inclusion teams",
+    "public administration"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-30"
+}

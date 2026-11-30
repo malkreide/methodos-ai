@@ -870,6 +870,13 @@ PROBES = [
         "a month-end, not just read about it.",
         "Job_Shadowing",
     ),
+    (
+        "Our directors have little feel for how the apprentices and younger staff actually use "
+        "apps and online platforms, and the young ones feel nobody at the top hears them. We are "
+        "thinking of letting each director be taught one-to-one by a young employee, meeting "
+        "regularly for a few months.",
+        "Reverse_Mentoring",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1636,6 +1643,13 @@ PROBES_DE = [
         "Ahnung von der Arbeit der anderen zu haben, und tatsächlich hat noch keiner aus dem "
         "Büro je erlebt, wie eine Tour draussen abläuft.",
         "Job_Shadowing",
+    ),
+    (
+        "Unsere Schulleitung versteht kaum, wie Jugendliche heute soziale Medien und Chats "
+        "nutzen. Wir überlegen, dass jede Person aus der Leitung ein halbes Jahr lang regelmässig "
+        "von einer Schülerin oder einem Schüler aus der Oberstufe unterrichtet wird, unter vier "
+        "Augen.",
+        "Reverse_Mentoring",
     ),
 ]
 
