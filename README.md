@@ -236,7 +236,8 @@ right method had slipped to the 25th slot — and 9 brought it back; at 87,
 9 lost one holdout problem the same way and 10 brought it back; at 91, 95, 98, 101, 105, 109, 112, 116, 121, 124 and
 126, 10 still held every guard. At 130 it lost one English and one German
 problem the same way — the right method pushed out of the shortlist, not
-outscored — and 12 brought both back; 10 stays the default for now. The slot
+outscored — and 12 brought both back; at 133 one more German holdout problem
+went the same way and 12 brought it back too. 10 stays the default for now. The slot
 count is fixed while the catalog grows, so re-measure as it does.
 
 ## MCP server
