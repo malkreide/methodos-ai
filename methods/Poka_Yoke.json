@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Poka_Yoke",
+  "name": "Poka-Yoke (Mistake-Proofing)",
+  "category": "change-management",
+  "use_case": "Routine slips such as a missing entry, a mistyped number, a forgotten attachment or a part put in backwards get past people however often they are told to pay attention. Rather than relying on vigilance, the task is set up so that the wrong action is blocked or signalled immediately, for instance by a field that refuses to save while empty, a plug that only fits one way or a light that comes on when a piece is missing.",
+  "strengths": [
+    "fixes the step instead of blaming the person, which takes the shame out of reporting slips and makes them easier to talk about",
+    "works every time, including on a busy or tired day, where training and reminders fade",
+    "most solutions are cheap and small: a required field, a shaped holder, a colour code, a counter, a guard",
+    "catches the error at the step where it happens, before it travels to the next person, the customer or the patient",
+    "the same idea applies to paperwork, software, equipment, buildings and manual work",
+    "a well-chosen device makes the right way the easy way, so the work often gets faster as well as safer"
+  ],
+  "weaknesses": [
+    "only addresses slips and omissions at a known step; it does not help when people lack knowledge or disagree about the right way",
+    "each device covers one specific error, so a process with many different failure points needs many of them",
+    "badly designed blocks provoke workarounds: people learn to click through warnings, fill fields with dummy values or bypass the guard",
+    "too many warnings breed alarm fatigue, so the one that matters is ignored",
+    "a device can itself fail or drift out of adjustment and then gives false reassurance unless it is checked",
+    "published evidence is mostly case examples from manufacturing and health care rather than controlled comparisons"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Poka-yoke",
+    "https://www.lean.org/lexicon-terms/poka-yoke/",
+    "https://www.routledge.com/product/isbn/9780915299072",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2464876/",
+    "https://psnet.ahrq.gov/issue/mistake-proofing-design-health-care-processes"
+  ],
+  "use_cases": [
+    "We keep reminding colleagues to double-check, yet the same slip happens over and over. We would rather fix the form or the equipment so the slip is simply impossible.",
+    "Whenever we enter records, the same typos turn up, no matter how often we remind people. We want the entry to check itself so that a wrong or missing value is refused at once.",
+    "In the residents' office applications are regularly keyed in with a date in the wrong box, a mistyped reference number or a required document not ticked, and the case comes back weeks later. Staff want the system to refuse an incomplete or implausible entry while it is being typed.",
+    "Each term a few marks end up entered under the wrong class, or a pupil is left without a grade, and it only comes to light when the reports are printed. The school office wants the grade entry to flag a blank or out-of-range mark immediately.",
+    "On our ward a feeding tube could be connected to the wrong line, and two look-alike vials sit next to each other in the medicine cupboard. The nurses want connectors that physically do not fit the wrong port and storage that keeps look-alikes apart.",
+    "On the assembly line a bracket is now and then mounted backwards or a screw is left out, and the customer finds it. We want a jig that only takes the bracket the right way round and a tray that shows at a glance when a screw is left over.",
+    "Every few months someone overwrites the wrong file, sends a mass email to the wrong distribution list or deletes a live record by mistake. We want a lock, a separate confirmation step or a visible warning that makes the wrong click impossible or obvious before damage is done.",
+    "When orders are packed, an item is regularly missing from the box or the wrong size goes in, and it is the customer who notices. We want a packing tray with one marked slot per item, so that an empty slot shows straight away that something was left out.",
+    "Before every practical exam the same piece of kit is set up wrongly at one of the stations, even though the instructions are taped to the bench. We want the cables and parts made so that they can only go together the right way."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 8
+  },
+  "audience": [
+    "process owners",
+    "administrative and clerical teams",
+    "school office staff",
+    "ward and clinic teams",
+    "production and assembly teams",
+    "IT and system administrators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-30"
+}

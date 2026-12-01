@@ -870,6 +870,25 @@ PROBES = [
         "a month-end, not just read about it.",
         "Job_Shadowing",
     ),
+    (
+        "Our directors have little feel for how the apprentices and younger staff actually use "
+        "apps and online platforms, and the young ones feel nobody at the top hears them. We are "
+        "thinking of letting each director be taught one-to-one by a young employee, meeting "
+        "regularly for a few months.",
+        "Reverse_Mentoring",
+    ),
+    (
+        "Staff keep making the same small slips when they fill in our forms and we keep "
+        "telling them to be more careful, but it doesn't help. How do we set things up so "
+        "the mistake simply can't happen?",
+        "Poka_Yoke",
+    ),
+    (
+        "Half the people in our steering meetings haven't looked at the documents beforehand, "
+        "and the person presenting clicks through bullet points that hide whether the idea "
+        "has actually been thought through.",
+        "Narrative_Memo",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1636,6 +1655,25 @@ PROBES_DE = [
         "Ahnung von der Arbeit der anderen zu haben, und tatsächlich hat noch keiner aus dem "
         "Büro je erlebt, wie eine Tour draussen abläuft.",
         "Job_Shadowing",
+    ),
+    (
+        "Unsere Schulleitung versteht kaum, wie Jugendliche heute soziale Medien und Chats "
+        "nutzen. Wir überlegen, dass jede Person aus der Leitung ein halbes Jahr lang regelmässig "
+        "von einer Schülerin oder einem Schüler aus der Oberstufe unterrichtet wird, unter vier "
+        "Augen.",
+        "Reverse_Mentoring",
+    ),
+    (
+        "Beim Erfassen der Anmeldungen vertippen sich die Leute immer wieder bei denselben "
+        "Angaben, und Ermahnungen bringen nichts. Wie richten wir den Ablauf so ein, dass "
+        "der Fehler gar nicht erst passieren kann?",
+        "Poka_Yoke",
+    ),
+    (
+        "In unseren Sitzungen hat die Hälfte die Unterlagen nicht gelesen, und wer etwas "
+        "einbringt, zeigt Folien mit Stichworten, hinter denen man nicht erkennt, ob die "
+        "Sache durchdacht ist.",
+        "Narrative_Memo",
     ),
 ]
 

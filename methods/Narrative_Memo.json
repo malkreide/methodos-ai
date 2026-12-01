@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Narrative_Memo",
+  "name": "Narrative Memo (Silent-Reading Meeting, Six-Page Memo)",
+  "category": "facilitation",
+  "use_case": "Papers go out before our meetings but most people arrive without having read them, so the first half hour goes on someone walking the room through slides, the discussion stays on the surface, and a weak idea can hide behind headings and arrows. Whoever brings a matter writes it up as a few pages of connected prose in full sentences, with the reasoning, the data and the open questions, and the meeting opens with everyone reading that text in silence before anyone speaks; only then does the group discuss it.",
+  "strengths": [
+    "everyone starts the discussion from the same text, read in full and fresh in mind, instead of from what they half remember or skimmed on the way in",
+    "writing connected sentences exposes gaps in the logic that a slide of bullet points lets pass, so the author does much of the thinking before the meeting",
+    "a question that occurs on the second page is often answered on the fourth, so the reading time removes many interruptions that a live presentation invites",
+    "the discussion starts at the substance rather than at a recap, and the most senior person cannot steer the room before the others have formed a view",
+    "the memo remains afterwards as a record of what was argued and why, which slides without a speaker rarely are",
+    "needs nothing but a document and protected time; it works in a meeting room and, with care, in a video call"
+  ],
+  "weaknesses": [
+    "a good memo takes days of drafting and rewriting; authors who are given an afternoon produce thin prose and blame the format",
+    "favours people who write fluently in the meeting's language and can disadvantage colleagues with dyslexia or who work in a second language unless support and extra reading time are given",
+    "reading time eats into the meeting; a meeting that was already too short for the topic gets shorter still, so it has to be scheduled longer",
+    "a long memo for a small or routine matter is waste; the practice pays off for consequential or contested matters, not status updates",
+    "the evidence for it rests on company practice and practitioners' accounts, largely from Amazon, rather than on controlled studies",
+    "people may still skim under time pressure, chat during the reading or open the discussion by summarising what they wrote, unless the chair holds the norms"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 45,
+    "max_minutes": 90
+  },
+  "references": [
+    "https://www.sec.gov/Archives/edgar/data/1018724/000119312518121161/d456916dex991.htm",
+    "https://www.edwardtufte.com/notebook/powerpoint-does-rocket-science-and-better-techniques-for-technical-reports/",
+    "https://www.edwardtufte.com/book/the-cognitive-style-of-powerpoint-pitching-out-corrupts-within-ebook/",
+    "https://jasoncrawford.org/the-silent-reading-technique",
+    "https://experience.dropbox.com/virtual-first-toolkit/communication/set-your-pre-meeting-up-for-success"
+  ],
+  "use_cases": [
+    "People turn up to our meetings without having read the papers we circulated, so the first part is spent catching them up and the discussion never gets past first impressions.",
+    "Most of the people around the table at our leadership meetings have not read the material sent out in advance, and whoever owns the item talks us through a slide deck, so nobody can judge whether the reasoning behind it is sound.",
+    "Every meeting here starts with a deck of thirty slides, questions begin on slide three, and by the end nobody can say whether the plan hangs together, because the reasoning between the bullet points was never written down anywhere.",
+    "I prepare a background paper for each committee session and send it out a week ahead, yet the questions show that most members skimmed it at best, and the session is spent repeating what was already in it.",
+    "At our council committee the officers introduce each item with a few slides that repeat the headlines, many members have not opened the papers, and the questions that matter come up only after the vote.",
+    "A university department's board approves new study programmes on the strength of a slide presentation that most members see for the first time in the room, and the reasoning behind the programme is never set down in writing.",
+    "In video calls about a new plan, people half-listen to whoever is presenting while answering e-mail; we want everyone to take in the same text at the same time, quietly, and only then talk about it."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 15
+  },
+  "audience": [
+    "leadership and management teams",
+    "school leadership",
+    "boards and committees",
+    "public administration",
+    "product and project teams",
+    "anyone bringing a matter to a decision meeting"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-11-30"
+}
