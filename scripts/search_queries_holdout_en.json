@@ -132,5 +132,25 @@
       "Start_Stop_Continue"
     ],
     "goal": "learn"
+  },
+  {
+    "query": "Every department thinks its own initiative is the most important, and we cannot do everything at once",
+    "acceptable": [
+      "Cost_of_Delay_WSJF",
+      "RICE_Scoring",
+      "Pairwise_Comparison",
+      "Impact_Effort_Matrix"
+    ],
+    "goal": "prioritise"
+  },
+  {
+    "query": "Every year the school leadership argues about which school development project goes next",
+    "acceptable": [
+      "Cost_of_Delay_WSJF",
+      "RICE_Scoring",
+      "Pairwise_Comparison",
+      "Impact_Effort_Matrix"
+    ],
+    "goal": "prioritise"
   }
 ]

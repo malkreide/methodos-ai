@@ -132,5 +132,25 @@
       "Start_Stop_Continue"
     ],
     "goal": "learn"
+  },
+  {
+    "query": "Jede Abteilung hält ihr eigenes Vorhaben für das wichtigste, und wir können nicht alles gleichzeitig machen",
+    "acceptable": [
+      "Cost_of_Delay_WSJF",
+      "RICE_Scoring",
+      "Pairwise_Comparison",
+      "Impact_Effort_Matrix"
+    ],
+    "goal": "prioritise"
+  },
+  {
+    "query": "In der Schulleitung gibt es jedes Jahr Streit, welches Schulentwicklungsprojekt als nächstes drankommt",
+    "acceptable": [
+      "Cost_of_Delay_WSJF",
+      "RICE_Scoring",
+      "Pairwise_Comparison",
+      "Impact_Effort_Matrix"
+    ],
+    "goal": "prioritise"
   }
 ]

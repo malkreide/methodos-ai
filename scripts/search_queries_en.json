@@ -466,5 +466,25 @@
       "Sailboat_Retrospective"
     ],
     "goal": "learn"
+  },
+  {
+    "query": "Our team keeps arguing about which projects come first",
+    "acceptable": [
+      "Cost_of_Delay_WSJF",
+      "RICE_Scoring",
+      "Pairwise_Comparison",
+      "Impact_Effort_Matrix"
+    ],
+    "goal": "prioritise"
+  },
+  {
+    "query": "We cannot agree which project takes priority",
+    "acceptable": [
+      "Cost_of_Delay_WSJF",
+      "RICE_Scoring",
+      "Pairwise_Comparison",
+      "Impact_Effort_Matrix"
+    ],
+    "goal": "prioritise"
   }
 ]
