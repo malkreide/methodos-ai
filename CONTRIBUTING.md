@@ -13,9 +13,13 @@ work is licensed like the part of the repository it goes into:
 Sign off every commit (`git commit -s`), which adds
 `Signed-off-by: Your Name <you@example.org>`. That line is your statement under
 the [Developer Certificate of Origin](https://developercertificate.org/) that
-you wrote the change or otherwise have the right to submit it. The `dco` check
-on pull requests enforces it. Forgot? `git rebase --signoff origin/main` and
-push again.
+you wrote the change or otherwise have the right to submit it.
+
+On pull requests from outside contributors, the `sign-off` check (workflow
+`dco`) fails for every commit without a `Signed-off-by` line that matches the
+commit's author email. The repository owner, members, collaborators and bots
+are exempt: their right to submit is not in question. Forgot?
+`git rebase --signoff origin/main`, then `git push --force-with-lease`.
 
 Write method text in your own words. Link sources in `references`; do not paste
 from books, articles or websites — copied prose cannot be relicensed and will

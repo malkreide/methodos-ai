@@ -4,7 +4,7 @@
 
 ## Checklist
 
-- [ ] Commits are signed off (`git commit -s`) — see CONTRIBUTING.md
+- [ ] Commits are signed off (`git commit -s`) — checked for outside contributors, see CONTRIBUTING.md
 - [ ] Method text is in my own words; sources are in `references`
 - [ ] `python scripts/validate_methods.py` and `pytest` pass
 - [ ] New method: English and German probe added to `tests/test_integration.py`
