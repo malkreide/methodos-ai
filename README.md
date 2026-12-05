@@ -208,9 +208,9 @@ echo 'METHODOS_RERANK_PROVIDER=none' >> .env
 
 It reuses sentence-transformers from the `local` extra and downloads
 `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1` (~470MB) on first use. Cost
-grows with the number of texts on the shortlist — about 175 for the default
-30-method shortlist of the current 136-method catalog, up from 6 when only one
-text per method was scored.
+grows with the number of texts on the shortlist — about 220 for the default
+36-method shortlist of the current 136-method catalog (843 texts in all), up
+from 6 when only one text per method was scored.
 
 If sentence-transformers is not installed — an OpenAI-embeddings setup, say —
 queries do **not** fail. Reranking is a quality enhancement, so it degrades to
