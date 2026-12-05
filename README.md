@@ -223,8 +223,8 @@ German probes first, but puts the right method within the top four every time;
 the cross-encoder then ranks all 46 first. Turning reranking off still works
 and still degrades gracefully, but expect noticeably worse ordering.
 
-`METHODOS_OVERFETCH_FACTOR` controls the shortlist length (default 10, i.e.
-`top_k × 10`). The pinned probes all rank first at 3, but they were written in
+`METHODOS_OVERFETCH_FACTOR` controls the shortlist length (default 12, i.e.
+`top_k × 12`). The pinned probes all rank first at 3, but they were written in
 each method's own vocabulary, and several were reworded until this reranker
 put them first. Problems phrased the way people type them
 (`scripts/search_queries.json`, measured with `scripts/audit_search.py`) tell
@@ -238,8 +238,11 @@ right method had slipped to the 25th slot — and 9 brought it back; at 87,
 problem the same way — the right method pushed out of the shortlist, not
 outscored — and 12 brought both back; at 133 one more German holdout problem
 went the same way and 12 brought it back too; at 136 the German main file
-lost one problem the same way (FMEA), and 12 brought it back. 10 stays the default for now. The slot
-count is fixed while the catalog grows, so re-measure as it does.
+lost one problem the same way (FMEA), and 12 brought it back. 12 has been the
+default since then, after two lines that only won at 12 were reworded (A/B
+Testing and Advice Process): both main files and the German holdout gained,
+nothing was lost, for about 18 % more rerank time. The slot count is fixed
+while the catalog grows, so re-measure as it does.
 
 ## MCP server
 

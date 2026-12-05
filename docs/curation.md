@@ -59,9 +59,9 @@ The English files translate the German ones problem for problem, so the
 English holdout was retired and translated the same way.
 
 When a new method costs a main-file or holdout hit, run that one problem with
-`--overfetch 12`. If the right method comes back with the same reranker score,
-it was not outranked: the new method only pushed it out of the 30-entry
-shortlist the reranker sees. That counts as recall pressure on the shortlist,
+`--overfetch 14`, two above the default. If the right method comes back with
+the same reranker score, it was not outranked: the new method only pushed it
+out of the 36-entry shortlist the reranker sees. That counts as recall pressure on the shortlist,
 not as a loss caused by the method — note it in the pull request, and do not
 hold the method back for it. A hit lost to a method that outscores the right
 answer still counts.
