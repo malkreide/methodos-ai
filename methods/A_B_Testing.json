@@ -34,8 +34,8 @@
     "https://en.wikipedia.org/wiki/A/B_testing"
   ],
   "use_cases": [
-    "My manager prefers the long, detailed version of our letter and I am convinced a short one would get more answers. Instead of arguing about taste, we want to send each version to a random half of this month's recipients and count which half replies more often.",
-    "The people in our billing team are divided: some say a warm, understanding reminder gets overdue bills settled sooner, others say only a firm one works. Rather than argue on, we want to send each version to a random half of the late payers and see which half pays more.",
+    "My manager prefers the long, detailed version of our sign-up letter and I am convinced a short one would get more forms sent back. Instead of arguing about taste, we want to send each version to a random half of this month's recipients and count which half returns more.",
+    "The people in our billing team are divided: some say a warm, understanding reminder gets more invoices paid, others say only a firm one works. This month each draft goes to a random half of the reminder list, and the payments received decide.",
     "Our hospital texts patients the day before they are due to come in, and we have written new wording that we think would get more of them to show up. Before switching for everyone, we want chance to decide who gets the old text and who gets the new one for a couple of months, then compare attendance in the two groups.",
     "We have rewritten the invitation for our free check-up, but some colleagues trust the old text more. Before we print thousands, we want to send the old and the new text to two groups picked by chance and see which group books more appointments.",
     "A university wants more students to fill in course evaluations and has two versions of the invitation e-mail. It sends one version to a random half of the students on each course and the other to the rest, and compares the response rates before choosing which to use next term.",
@@ -69,5 +69,5 @@
   ],
   "language": "en",
   "owner": "Hayal Özkan",
-  "last_reviewed": "2026-11-27"
+  "last_reviewed": "2026-12-05"
 }
