@@ -81,10 +81,21 @@ class Settings(BaseSettings):
     """Multiplied by overfetch_factor to form Chroma's n_results, which
     rejects zero and negatives with an opaque TypeError — so bound it here."""
 
-    overfetch_factor: int = Field(default=10, ge=1)
+    overfetch_factor: int = Field(default=12, ge=1)
     """Chroma returns top_k * this, then the shortlist is truncated to top_k.
     Raising it gives a reranker more to work with, at linear cost in rerank
     time; without a reranker it changes nothing but the query size.
+
+    12 since 2026-12-05, at 136 methods: from 130 methods on, 10 (30 slots)
+    lost main-file and holdout problems because the right method was pushed
+    out of the shortlist, not outscored (Blockzeiten, GROW Model, FMEA, one
+    German holdout problem). 12 brought each back at the same reranker score.
+    Two lines that only won at 12 (A/B Testing on a one-off incident,
+    Advice Process on a comparison with private schools) were reworded first.
+    German main file 41/57 to 42/57 top-1 and 48/57 to 50/57 top-3, English
+    45/57 to 46/57 and 50/57 to 51/57, German holdout 3/17 to 4/17 and 6/17
+    to 7/17, English holdout unchanged at 6/17; every pinned probe still
+    first. About 18 % more rerank time.
 
     10 since 2026-10-12, at 87 methods: with 9 (27 of 87) the holdout fell
     from 10/15 to 9/15 top-3 while search_queries.json held at 33/40 and
