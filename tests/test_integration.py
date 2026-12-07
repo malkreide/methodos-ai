@@ -895,6 +895,12 @@ PROBES = [
         "Friday, not a survey in six months.",
         "Fermi_Estimation",
     ),
+    (
+        "Patients leave our ward saying they've got it all, and a few days later they're "
+        "taking their tablets at the wrong times or not at all. How can the nurse be sure, "
+        "before they go home, that what she told them actually stuck?",
+        "Teach_Back",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1685,6 +1691,12 @@ PROBES_DE = [
         "Wie viele Tonnen Papier verbraucht unser Kanton eigentlich pro Jahr? Es gibt keine "
         "Zahlen dazu, aber ich brauche bis morgen eine grobe, nachvollziehbare Grössenordnung.",
         "Fermi_Estimation",
+    ),
+    (
+        "Am Schalter erkläre ich genau, welche Unterlagen für den Antrag nötig sind, die Leute "
+        "sagen «ja, klar», und beim nächsten Termin fehlt trotzdem die Hälfte. Wie merke ich "
+        "schon während des Gesprächs, ob meine Erklärung wirklich angekommen ist?",
+        "Teach_Back",
     ),
 ]
 
