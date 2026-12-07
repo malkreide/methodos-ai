@@ -889,6 +889,12 @@ PROBES = [
         "has actually been thought through.",
         "Narrative_Memo",
     ),
+    (
+        "The council wants to know roughly how many residents would actually use a new "
+        "bike-sharing scheme, and we have no figures at all - I need a credible ballpark by "
+        "Friday, not a survey in six months.",
+        "Fermi_Estimation",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1674,6 +1680,11 @@ PROBES_DE = [
         "einbringt, zeigt Folien mit Stichworten, hinter denen man nicht erkennt, ob die "
         "Sache durchdacht ist.",
         "Narrative_Memo",
+    ),
+    (
+        "Wie viele Tonnen Papier verbraucht unser Kanton eigentlich pro Jahr? Es gibt keine "
+        "Zahlen dazu, aber ich brauche bis morgen eine grobe, nachvollziehbare Grössenordnung.",
+        "Fermi_Estimation",
     ),
 ]
 

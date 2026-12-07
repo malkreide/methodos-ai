@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Fermi_Estimation",
+  "name": "Fermi Estimation",
+  "category": "analysis",
+  "use_case": "Someone needs a number now, such as how many people a new service would reach, how much of something a whole region consumes in a year, or whether an idea is even big enough to matter, and there are no data or collecting them would take months. Instead of guessing a single figure or declining to answer, the quantity is split into factors that can each be reasoned about (population times share times frequency times amount), the factors are multiplied, every assumption is written down with a low and a high value, and the result is checked against any figure already known. The aim is an answer that is right to within a small factor, with the reasoning in plain view so that others can challenge each step.",
+  "strengths": [
+    "gives a usable order of magnitude in minutes with nothing more than a pen, paper and general knowledge",
+    "makes every assumption explicit, so a discussion can target the one factor people disagree about instead of the final figure",
+    "errors in individual factors tend to partly cancel when they are multiplied, so the result is often closer than any single guess would be",
+    "a low and a high value per factor yields a plausible range, which shows how much the uncertainty actually matters for the question at hand",
+    "shows which factor drives the result, which tells you where it is worth collecting real data later",
+    "a well-known exercise in school and university teaching for practising modelling and estimation, so it transfers easily into a classroom"
+  ],
+  "weaknesses": [
+    "the result is only as good as the decomposition; a missing or double-counted factor can put it off by far more than the stated range",
+    "a systematic bias, such as optimism running through every factor, does not cancel out but compounds",
+    "a precise-looking figure invites people to quote it later as if it had been measured, without its assumptions",
+    "it answers how large something is, not whether a course of action is worth taking or what people will actually do",
+    "people uneasy with numbers may find the multiplication chain intimidating unless the factors are kept few and concrete",
+    "evidence for its accuracy comes mainly from physics and teaching practice; there is little systematic study of its use in organisational decisions"
+  ],
+  "complexity_score": 1,
+  "estimated_duration": {
+    "min_minutes": 15,
+    "max_minutes": 60
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Fermi_problem",
+    "https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation",
+    "https://ocw.mit.edu/courses/18-098-street-fighting-mathematics-january-iap-2008/",
+    "https://press.princeton.edu/books/paperback/9780691129495/guesstimation",
+    "https://scholarworks.umt.edu/tme/vol6/iss3/4"
+  ],
+  "use_cases": [
+    "A municipality wants a rough idea of how many people would use a planned service, long before any usage figures or surveys exist.",
+    "An official has to estimate the yearly consumption of a whole canton or region, such as paper, water or fuel, without any statistics and without time for a survey.",
+    "A founder wants to know whether the possible customers for her app number in the thousands or in the millions before she writes a business plan, and no market report covers her niche.",
+    "A newspaper article claims that the city throws away a million coffee cups a day, and a policy adviser wants to check within a few minutes whether that figure is even plausible before it gets repeated in a speech.",
+    "A maths teacher wants pupils to work on open questions such as how many hairdressers a town of twenty thousand needs, where there is no answer to look up and the class has to agree on what to assume and justify its result.",
+    "Before a detailed model is built or a study is commissioned, an analyst wants a rough figure to know what result to expect, so that an output that is off by a factor of a hundred stands out at once.",
+    "We have to put a number on something that has never been counted, such as how many charging points the town will need by the end of the decade, and I want to show how I got there so colleagues can question each assumption."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit",
+    "personal"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 8
+  },
+  "audience": [
+    "analysts",
+    "public administration",
+    "policy advisers",
+    "founders",
+    "product managers",
+    "teachers",
+    "students",
+    "journalists"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-07"
+}
