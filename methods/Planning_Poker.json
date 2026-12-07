@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "Planning_Poker",
+  "name": "Planning Poker",
+  "category": "analysis",
+  "use_case": "The people who will carry out a piece of work keep misjudging how much effort its individual items take: one confident or senior voice names a figure and the others fall in line, quieter colleagues keep their doubts to themselves, and two guesses for the same item can be five times apart without anyone learning why. Every person who will do the work privately picks a card from a coarse, widening scale of effort values, all cards are turned over together, the holders of the highest and the lowest card explain what they had in mind, and the group picks again until the figures converge, so that hidden assumptions about the work come out before anyone commits to it.",
+  "strengths": [
+    "the hidden, simultaneous choice keeps the first figure spoken from pulling everyone else's estimate towards it",
+    "a wide spread of cards points straight at the item where people picture different work, so discussion time goes where it is needed and agreed items take a minute",
+    "everyone who will do the work has to commit to a figure, so the testers', designers' or newcomers' view of the effort is heard, not only the most vocal person's",
+    "the coarse scale stops a group from arguing over false precision on large, uncertain items and signals when an item is too big to judge and should be split",
+    "cheap to run: a deck of cards or any free online tool and one facilitator are enough"
+  ],
+  "weaknesses": [
+    "only works for effort the participants will deliver themselves and understand well enough to compare; it does not estimate quantities, markets or other people's work",
+    "slow for long lists; a backlog of many items can take several sessions unless it is first sorted roughly onto the scale",
+    "relative units such as story points are easily misread by managers as days or used to compare teams, which corrupts later rounds",
+    "if the senior person's card is reliably followed after the reveal, or people fear being the outlier, the anchoring returns in the discussion",
+    "evidence on accuracy is thin and mixed: a controlled study with student teams found it no more accurate than faster techniques that sort many items at once, while taking about twice as long"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 30,
+    "max_minutes": 120
+  },
+  "references": [
+    "https://wingman-sw.com/papers/PlanningPoker-v1.1.pdf",
+    "https://www.mountaingoatsoftware.com/agile/planning-poker",
+    "https://www.mountaingoatsoftware.com/books/agile-estimating-and-planning",
+    "https://arxiv.org/abs/2401.16152"
+  ],
+  "use_cases": [
+    "When we estimate the effort of our tasks together, the first number spoken is the one that sticks, and the colleagues who privately expected far more effort stay silent.",
+    "Our testers say their share of a user story is always forgotten when the developers put a figure on it, so the story points look fine until testing starts and the sprint overruns.",
+    "Each ticket gets a time estimate in our planning meeting, but really the senior developer decides it alone, and the juniors who expect more effort keep it to themselves.",
+    "When one developer reckons a backlog item is a day's job and another says a fortnight, we just split the difference instead of finding out what each of them was picturing.",
+    "The IT unit of a municipal administration has to tell a department how long a batch of changes to its permit software will take, and the head of unit wants each change sized by the whole crew who will build it, not by his own gut feeling.",
+    "In a university course where student teams build software, the instructor sees that in every team the strongest programmer decides all the effort figures alone, and wants each member to commit to a figure of their own for every task before the team discusses it.",
+    "Our agency quotes every client job by asking the creative director how many hours it needs, and we keep blowing the budget because the people who actually produce the artwork and the code were never asked."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 10
+  },
+  "audience": [
+    "agile software teams",
+    "product owners and scrum masters",
+    "IT units in public administration",
+    "agencies and project teams quoting their own work",
+    "students in team software projects"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-07"
+}

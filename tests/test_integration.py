@@ -901,6 +901,12 @@ PROBES = [
         "before they go home, that what she told them actually stuck?",
         "Teach_Back",
     ),
+    (
+        "Whenever we size up how long each ticket will take, the most senior developer says "
+        "a number first and the rest just nod, and then the work takes three times as long "
+        "as we said.",
+        "Planning_Poker",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1697,6 +1703,11 @@ PROBES_DE = [
         "sagen «ja, klar», und beim nächsten Termin fehlt trotzdem die Hälfte. Wie merke ich "
         "schon während des Gesprächs, ob meine Erklärung wirklich angekommen ist?",
         "Teach_Back",
+    ),
+    (
+        "Bei der Aufwandschätzung für unsere Aufgaben nennt immer der Erfahrenste zuerst eine "
+        "Zahl, alle schliessen sich an, und hinterher dauert es doppelt so lange wie geschätzt.",
+        "Planning_Poker",
     ),
 ]
 
