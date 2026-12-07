@@ -907,6 +907,12 @@ PROBES = [
         "as we said.",
         "Planning_Poker",
     ),
+    (
+        "We buy everything the same way, from paper clips to the one machine part only a "
+        "single firm makes. How do we decide which purchases need careful attention and "
+        "which we can simply order in bulk?",
+        "Kraljic_Matrix",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1708,6 +1714,12 @@ PROBES_DE = [
         "Bei der Aufwandschätzung für unsere Aufgaben nennt immer der Erfahrenste zuerst eine "
         "Zahl, alle schliessen sich an, und hinterher dauert es doppelt so lange wie geschätzt.",
         "Planning_Poker",
+    ),
+    (
+        "Wir kaufen alles gleich ein, vom Büromaterial bis zum Spezialteil, das nur eine "
+        "einzige Firma liefert. Wie unterscheiden wir, welche Einkäufe Sorgfalt brauchen und "
+        "welche wir einfach sammeln und ausschreiben können?",
+        "Kraljic_Matrix",
     ),
 ]
 
