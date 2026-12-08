@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Spaghetti_Diagram",
+  "name": "Spaghetti Diagram",
+  "category": "analysis",
+  "use_case": "During a routine piece of work, staff, patients, materials or paper files cover long distances on foot: people fetch supplies from distant rooms, double back for something forgotten and cross one another's routes, yet nobody knows how far they really go or why, because the rooms, shelves and machines were placed one at a time over the years. An observer follows one person or item through a real work cycle and draws every movement as one continuous line on a plan of the floor, numbering the stops and noting the reason for each trip. The tangle of lines shows the long hauls, the repeated returns and the crossings, and the team uses it to bring rooms, storage and workstations closer to where they are needed.",
+  "strengths": [
+    "makes wasted walking visible in a picture anyone can read without training",
+    "needs only a floor plan, a pencil, a watch and a few hours of observation",
+    "rests on what people actually did, not on how they believe the work runs",
+    "uncovers detours and workarounds that staff no longer notice themselves",
+    "gives a before-and-after measure: count the trips and the metres, then redraw after the change",
+    "works for people, patients, goods and paperwork, and several flows can be drawn in different colours"
+  ],
+  "weaknesses": [
+    "shows where people go, not how long things wait between steps or who is responsible for them",
+    "a single observed shift may be untypical; busy and quiet days produce different tangles",
+    "being followed with a clipboard can feel like surveillance unless the purpose is explained and names are left out",
+    "walls, fire exits, plumbing and listed buildings limit how much of the layout can actually be moved",
+    "easily ends as an impressive drawing if nobody has the authority or budget to relocate anything",
+    "published evidence is mostly case reports from hospitals and factories rather than controlled studies"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://www.lean.org/lexicon-terms/spaghetti-chart/",
+    "https://www.england.nhs.uk/commissioning/wp-content/uploads/sites/44/2017/11/the_handbook_of_quality_and_service_improvement_tools_2010-2.pdf",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128958",
+    "https://www.planet-lean.com/articles/lean-healthcare-guangdong-hospital",
+    "https://www.hfmmagazine.com/articles/1539-designing-for-hospital-efficiency"
+  ],
+  "use_cases": [
+    "My staff are on their feet the whole day, walking much more than the job ought to need, and I suspect the way our rooms and shelves are laid out is the cause.",
+    "On our ward the linen store is at one end, the medicine room at the other and each nurse's patients are spread along the whole corridor; before relocating anything we want to trace on the ward plan the routes a nurse covers during one shift.",
+    "Our pickers cross the warehouse dozens of times an hour because the fast-moving goods sit on the furthest racks, and I want to draw their real routes on a plan of the building before deciding which stock goes next to the packing bench.",
+    "In our outpatient clinic a patient goes from reception to the scales, to a consulting room, down a floor for a blood test and up again; we want to mark every trip on the floor plan to see whether the rooms are in the wrong order.",
+    "In the municipal citizens' office a single request sends the clerk from the desk to the printer, the records room, the cash point and the supervisor's office for a signature, and we want those trips drawn on a plan of the floor to see which desks and machines belong side by side.",
+    "The caretaker and the cleaning team of our school criss-cross the building several times a day because keys, cleaning materials and spare parts are kept in three different wings, and we want to map their daily rounds on the building plan before deciding where to store things.",
+    "We are moving into a new production hall and want to record the paths that parts and operators take on the old shop floor today, so that the new arrangement of machines does not repeat the long carries and the doubling back."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 10
+  },
+  "audience": [
+    "ward and clinic teams",
+    "warehouse and workshop teams",
+    "production and operations managers",
+    "office and administrative teams",
+    "facility managers",
+    "school caretakers and support staff",
+    "quality improvement leads"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-08"
+}

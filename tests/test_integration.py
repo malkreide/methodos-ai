@@ -913,6 +913,12 @@ PROBES = [
         "which we can simply order in bulk?",
         "Kraljic_Matrix",
     ),
+    (
+        "Our nurses seem to cover kilometres every shift fetching supplies and going back and "
+        "forth between rooms; I want to see exactly where they walk so we can move things "
+        "closer.",
+        "Spaghetti_Diagram",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1720,6 +1726,12 @@ PROBES_DE = [
         "einzige Firma liefert. Wie unterscheiden wir, welche Einkäufe Sorgfalt brauchen und "
         "welche wir einfach sammeln und ausschreiben können?",
         "Kraljic_Matrix",
+    ),
+    (
+        "In unserer Werkstatt laufen die Leute ständig quer durch die Halle, um Teile und "
+        "Werkzeug zu holen. Ich möchte sichtbar machen, welche Wege sie wirklich gehen, damit "
+        "wir die Arbeitsplätze anders anordnen können.",
+        "Spaghetti_Diagram",
     ),
 ]
 
