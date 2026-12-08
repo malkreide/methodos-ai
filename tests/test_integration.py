@@ -925,6 +925,12 @@ PROBES = [
         "we cannot even agree what the problem is before trying to fix anything.",
         "Rich_Picture",
     ),
+    (
+        "Our sites each have a few experts on the same topic, but they never talk to each "
+        "other, so every location solves the same problems from scratch and when someone "
+        "retires their know-how is gone.",
+        "Communities_of_Practice",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1744,6 +1750,12 @@ PROBES_DE = [
         "andere Geschichte darüber, was eigentlich los ist - wir sind uns nicht einmal einig, "
         "worin das Problem überhaupt besteht.",
         "Rich_Picture",
+    ),
+    (
+        "An jedem unserer Standorte gibt es ein paar Leute, die sich mit demselben Thema "
+        "auskennen, aber sie tauschen sich nie aus - jeder fängt bei denselben Problemen "
+        "wieder bei null an, und wenn jemand geht, ist sein Wissen weg.",
+        "Communities_of_Practice",
     ),
 ]
 
