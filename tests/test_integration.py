@@ -889,6 +889,30 @@ PROBES = [
         "has actually been thought through.",
         "Narrative_Memo",
     ),
+    (
+        "The council wants to know roughly how many residents would actually use a new "
+        "bike-sharing scheme, and we have no figures at all - I need a credible ballpark by "
+        "Friday, not a survey in six months.",
+        "Fermi_Estimation",
+    ),
+    (
+        "Patients leave our ward saying they've got it all, and a few days later they're "
+        "taking their tablets at the wrong times or not at all. How can the nurse be sure, "
+        "before they go home, that what she told them actually stuck?",
+        "Teach_Back",
+    ),
+    (
+        "Whenever we size up how long each ticket will take, the most senior developer says "
+        "a number first and the rest just nod, and then the work takes three times as long "
+        "as we said.",
+        "Planning_Poker",
+    ),
+    (
+        "We buy everything the same way, from paper clips to the one machine part only a "
+        "single firm makes. How do we decide which purchases need careful attention and "
+        "which we can simply order in bulk?",
+        "Kraljic_Matrix",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1674,6 +1698,28 @@ PROBES_DE = [
         "einbringt, zeigt Folien mit Stichworten, hinter denen man nicht erkennt, ob die "
         "Sache durchdacht ist.",
         "Narrative_Memo",
+    ),
+    (
+        "Wie viele Tonnen Papier verbraucht unser Kanton eigentlich pro Jahr? Es gibt keine "
+        "Zahlen dazu, aber ich brauche bis morgen eine grobe, nachvollziehbare Grössenordnung.",
+        "Fermi_Estimation",
+    ),
+    (
+        "Am Schalter erkläre ich genau, welche Unterlagen für den Antrag nötig sind, die Leute "
+        "sagen «ja, klar», und beim nächsten Termin fehlt trotzdem die Hälfte. Wie merke ich "
+        "schon während des Gesprächs, ob meine Erklärung wirklich angekommen ist?",
+        "Teach_Back",
+    ),
+    (
+        "Bei der Aufwandschätzung für unsere Aufgaben nennt immer der Erfahrenste zuerst eine "
+        "Zahl, alle schliessen sich an, und hinterher dauert es doppelt so lange wie geschätzt.",
+        "Planning_Poker",
+    ),
+    (
+        "Wir kaufen alles gleich ein, vom Büromaterial bis zum Spezialteil, das nur eine "
+        "einzige Firma liefert. Wie unterscheiden wir, welche Einkäufe Sorgfalt brauchen und "
+        "welche wir einfach sammeln und ausschreiben können?",
+        "Kraljic_Matrix",
     ),
 ]
 

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "Kraljic_Matrix",
+  "name": "Kraljic Matrix (Portfolio Purchasing Model)",
+  "category": "strategy",
+  "use_case": "Whoever does the buying for an organisation handles every purchase and every supplier with one routine, so a cheap item that dozens of interchangeable sellers offer gets as much effort as a part that only one company can deliver, and real dependencies stay unnoticed until a delivery fails. Sorting what the organisation buys by how much each item weighs on the budget or the service and by how hard it would be to switch to another source gives four groups, each with its own buying approach: streamline the routine items, secure the supply of scarce ones, use competition where many sellers fight for the order, and work closely with the few suppliers that are both costly and hard to replace.",
+  "strengths": [
+    "turns an undifferentiated list of purchases into four groups that each get a different, proportionate buying approach",
+    "makes dependence on a single source visible even when the amount spent with it is small",
+    "frees staff time by moving low-value, easy-to-source items to catalogues, framework contracts or delegated ordering",
+    "gives a shared picture that finance, operations and the people who use the goods can argue about item by item",
+    "works with rough ratings; a small office can run it on a spreadsheet of last year's spending"
+  ],
+  "weaknesses": [
+    "the two scores are judgements, and different people rate the same item very differently unless the criteria are agreed first",
+    "a snapshot: markets, prices and suppliers move, so the grouping goes stale unless it is revisited",
+    "looks only at the buyer's side; it ignores how attractive the buyer is to the supplier, which decides whether a partnership is realistic",
+    "often misapplied to whole suppliers, although one supplier can deliver items that belong in different groups",
+    "using spend alone for importance pushes low-cost but service-critical items into the routine group",
+    "public buyers must still follow procurement law; the matrix shapes the approach but does not replace tendering rules"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": { "min_minutes": 120, "max_minutes": 360 },
+  "references": [
+    "https://hbr.org/1983/09/purchasing-must-become-supply-management",
+    "https://en.wikipedia.org/wiki/Kraljic_matrix",
+    "https://procurementjourney.scot/route-3/contract-and-supplier-management/segmentation",
+    "https://doi.org/10.1016/j.pursup.2003.07.001"
+  ],
+  "use_cases": [
+    "We handle every purchase with one routine, from office supplies to equipment that only one company can deliver, and cannot tell which orders deserve real effort and which could run on their own.",
+    "Our buyers spend days collecting three quotes for printer toner, yet there is no fallback for the day our only source of laboratory reagents stops delivering.",
+    "A municipal procurement office with a few hundred contracts and a small team has to decide where to negotiate, which orders to bundle into one framework tender, and which handful of contracts need a close working relationship with the supplier.",
+    "The bursar of a secondary school haggles over exercise books and chalk while the pupil-records software it depends on every day comes from a single provider whose contract nobody has looked at in years.",
+    "A small manufacturer has chased discounts on its high-volume raw material and only now realises that a cheap component from one overseas maker could halt the whole production line if it stopped arriving.",
+    "If one of our suppliers closed tomorrow, for some goods we would simply call another, for others we would have no alternative for months. We want to know which is which before it happens.",
+    "We spend a large share of our budget with a handful of big suppliers and feel at their mercy. Which of these relationships are worth building up for the long term, and where could we realistically take our business elsewhere?",
+    "The supply team of a care home or clinic orders thousands of different items and wants to know which can be bought on autopilot from a catalogue and which need safety stock or a second approved supplier because a shortage would interrupt care.",
+    "A charity with a lean back office wonders why its few staff manage every purchase by hand, from coffee to the specialised database its fundraising depends on, and which contracts deserve their limited time."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": { "min_people": 2, "max_people": 10 },
+  "audience": [
+    "procurement office",
+    "purchasing team",
+    "school administration",
+    "municipal services",
+    "finance department",
+    "operations management",
+    "small business owners",
+    "nonprofit back office"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-07"
+}

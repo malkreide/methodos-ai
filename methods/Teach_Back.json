@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Teach_Back",
+  "name": "Teach-Back (Show Me)",
+  "category": "facilitation",
+  "use_case": "A patient, client or new employee has just been told how to take a medicine, which documents to bring or how to carry out a safety step, and agrees with everything, yet later acts on something different. The person explaining needs a respectful way to find out, while they are still face to face, what the listener will actually do, and to explain again only the piece that was missed.",
+  "strengths": [
+    "takes a minute or two per key point and needs no material beyond the conversation itself",
+    "reveals misunderstandings while they can still be corrected, instead of after the mistake",
+    "puts the burden of clarity on the person explaining, so the listener is not put on the spot",
+    "works with people who would never admit that they did not follow, including those with limited reading skills or a different first language",
+    "the speaker learns which of their own explanations repeatedly fail and can improve them"
+  ],
+  "weaknesses": [
+    "feels patronising if asked in a testing tone or for trivial points",
+    "only checks understanding at that moment; it does not guarantee the person remembers or is willing to act later",
+    "needs practice: people under time pressure slip back into asking 'any questions?'",
+    "most of the evidence comes from health care, with mixed study quality and short follow-up",
+    "is a one-to-one check, not a way to inform a large audience or settle disagreement"
+  ],
+  "complexity_score": 1,
+  "estimated_duration": {
+    "min_minutes": 5,
+    "max_minutes": 15
+  },
+  "references": [
+    "https://teachbacktraining.org/10-elements-of-using-teach-back-effectively-detailed-version/",
+    "https://teachbacktraining.org/about-teach-back/where-can-teach-back-be-used/",
+    "https://www.ihi.org/library/tools/always-use-teach-back",
+    "https://www.aafp.org/fpm/2018/0700/p20.html",
+    "https://doi.org/10.1371/journal.pone.0231350",
+    "https://en.wikipedia.org/wiki/Teach-back_method"
+  ],
+  "use_cases": [
+    "Whenever I give someone important instructions face to face they tell me they understood, and later it turns out they did not. I want a polite way to check right there, without making them feel tested.",
+    "Patients on our ward always say they understood, yet once home many get their medicines wrong. How can the nurses find out during the discharge talk whether the explanation has really arrived?",
+    "When we tell applicants which papers they need, they always say they understood, yet many come back without them. How can the clerk find out, still in the conversation, whether the explanation has arrived?",
+    "Before a new worker runs the cutting machine, the foreman goes through how to lock it off for cleaning; the newcomer says 'got it' and is keen to start. The foreman wants to hear from him, before he begins, exactly how he will do it, rather than take 'got it' as proof.",
+    "A class teacher explains to a newly arrived family, through an interpreter, that they must phone before eight when their son is ill; they agree politely, and the next time he stays at home nobody calls. She wants to learn during the conversation what they actually took from it.",
+    "A maths teacher has just shown a boy how to set out a written division; he says he gets it, and the teacher wants him to talk her through the next one before he goes off to practise alone.",
+    "A district nurse shows a man how to change the dressing on his wife's leg wound; he says he can manage, but at her next visit the dressing has been put on wrongly and the skin is worse.",
+    "When a pharmacist hands over an antibiotic and explains to take it until the pack is finished, the customer always says yes, and the pharmacist has no idea whether any of it registered."
+  ],
+  "contexts": [
+    "public-sector",
+    "business",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 4
+  },
+  "audience": [
+    "nurses and doctors",
+    "pharmacists",
+    "front-desk and counter staff",
+    "social workers",
+    "teachers",
+    "supervisors giving safety instructions",
+    "home care staff"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-07"
+}
