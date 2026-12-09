@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Rich_Picture",
+  "name": "Rich Picture",
+  "category": "analysis",
+  "use_case": "A situation is messy and contested: several groups are caught up in it, each describes something different, and every attempt to name the problem is disputed at once because it already favours one side's reading. Before anyone defines a problem or proposes a fix, the people involved draw the whole situation together on one large sheet as a free-form cartoon: who is involved, the structures and processes, the conflicts, fears and the prevailing mood. The aim is to make the different perceptions visible side by side.",
+  "strengths": [
+    "delays the definition of the problem until the competing views have been seen, so no group's framing wins by default",
+    "drawing lets people show tensions, power and feelings that they would not put in a written statement",
+    "the shared picture becomes a common reference that later discussions can point at",
+    "needs nothing but a large sheet and pens, and no drawing skill",
+    "brings out how the people drawing see their own part in the situation"
+  ],
+  "weaknesses": [
+    "the picture is hard to read for anyone who did not help draw it",
+    "it produces understanding, not a decision; a further method is needed to choose what to change",
+    "the loudest voices or the person holding the pen can shape the drawing",
+    "some participants feel silly drawing at work and need encouragement",
+    "a group can keep adding detail without ever moving on"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 180
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Rich_picture",
+    "https://en.wikipedia.org/wiki/Soft_systems_methodology",
+    "https://open.edu/openlearn/science-maths-technology/engineering-technology/rich-pictures",
+    "https://www.open.edu/openlearn/science-maths-technology/systems-engineering-challenging-complexity/content-section-3.9.2",
+    "https://www.ifm.eng.cam.ac.uk/research/dstools/soft-systems-methodology/",
+    "https://zenodo.org/records/4048610"
+  ],
+  "use_cases": [
+    "We cannot settle what the problem even is: the parties involved each see a different situation, and any statement of the problem gets attacked as one-sided.",
+    "Until the people caught up in this dispute have put their versions of the situation side by side, any solution is premature, because right now nobody accepts anyone else's description of the problem.",
+    "The redesign of our market square has shop owners, families, cyclists and the planning office each describing a different reality, and there is no shared understanding of what the actual issue is.",
+    "Every council meeting about the allotment gardens turns into the same quarrel: the gardeners, the neighbours and the parks department each describe a different place with a different trouble, and we never get past arguing about whose version is true.",
+    "I was brought in to fix the IT problem at a regional charity, but in interviews the volunteers talk about trust, the treasurer about cost and the director about funders. I want to see the whole situation from all sides before I accept anyone's framing.",
+    "In the row over our campus canteen, students, kitchen staff, the caterer and the university administration each describe a different situation, and no proposed definition of the problem survives the next meeting.",
+    "Farmers, anglers, the environment office and holiday-home owners are at odds over the river valley, and each brings a different account of what has gone wrong there. Before setting any goals we need a shared view of the whole mess.",
+    "Before we draft a reform for the night shift, nurses, porters, doctors and managers should sketch together what the hospital at night looks like to each of them, frictions and fears included, not just the rota.",
+    "I am new as head of a municipal department where everybody seems to be in conflict with everybody, and I cannot yet tell what the trouble actually is. How do I get the people involved to show me how they see it?"
+  ],
+  "contexts": [
+    "public-sector",
+    "nonprofit",
+    "education",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 12
+  },
+  "audience": [
+    "community and municipal projects",
+    "public-service managers",
+    "consultants and organisational analysts",
+    "health and social care",
+    "school authorities",
+    "charities and nonprofits"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-08"
+}
