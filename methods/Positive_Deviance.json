@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "Positive_Deviance",
+  "name": "Positive Deviance",
+  "category": "change-management",
+  "use_case": "Out of many people, households or sites that live or work under identical constraints, a handful reach clearly better results than the rest with no extra money, staff or equipment, and the question is what exactly those few do that the others could copy. The group locates them in its own figures, observes their uncommon everyday practices on the spot, keeps only those that anyone with the same means could adopt, and has peers practise and pass them on instead of importing a solution from outside.",
+  "strengths": [
+    "the practices it finds already work under local constraints, so they need no new money, equipment or outside expertise",
+    "people adopt habits they have seen their own neighbours or colleagues use more readily than advice from outsiders",
+    "the community does the discovering and the spreading, which builds ownership and tends to make the change last",
+    "shows that the problem is solvable here and now, which undercuts the belief that nothing can be done without more resources",
+    "works on stubborn behavioural problems, such as child feeding or hand hygiene, where knowledge alone has not changed practice"
+  ],
+  "weaknesses": [
+    "only works if a few people really do succeed under the same conditions; where nobody can, there is nothing to find",
+    "telling genuine outliers from lucky ones or from those with hidden advantages needs reliable data and careful checking",
+    "slow and labour-intensive: inquiry, observation and peer-led practice take weeks to months and skilled facilitation",
+    "the uncommon practices are local; what spreads in one community or organisation may not transfer to another",
+    "the evidence base in organisations is thin: a systematic review of health-care applications found mostly low-quality studies with few comparison groups",
+    "outsiders who want to deliver a ready-made answer find it hard to stay in the background and let the group lead"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 960,
+    "max_minutes": 9600
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Positive_deviance",
+    "https://archive.org/details/powerofpositived0000pasc",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC527707/",
+    "https://hbr.org/2000/01/the-power-of-positive-deviancy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690576/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4789698/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6716359/",
+    "https://positivedeviance.org/"
+  ],
+  "use_cases": [
+    "Everyone here faces the same hardship with the same means, yet a few people manage far better than the rest. We want to find out what exactly they do differently, so that the others can learn it from them rather than from outside experts.",
+    "Some of our teams get much better results than others, although they have the same staffing, the same rules and the same kind of work. What do the successful ones do that the rest don't, and how could it spread among colleagues?",
+    "In these villages every household is equally poor and most small children are underweight, yet a few are well fed. Health workers want the mothers themselves to find out what those households cook and how often they feed, and pass it on by cooking together.",
+    "Some wards in our hospital have far fewer infections than others, although staffing, rules and patients are the same everywhere. Instead of yet another hygiene campaign from above, nurses want to watch what their colleagues on those wards actually do differently.",
+    "Our homes for older people are all equally short-staffed and run on the same money, yet in one or two of them residents suffer far fewer accidents and injuries. We want staff to see for themselves what their colleagues there do on an ordinary shift, and take it over.",
+    "Every caseworker at the job centre has the same caseload and the same rules, but a few help noticeably more long-term unemployed people back into work. Management wants to learn what they do in their meetings with clients that no manual describes, and have them show it to colleagues.",
+    "All the children in this primary school come from the same estate with little help at home, but some still learn to read well. Teachers want to ask those children and their parents what they do differently and let the families share it with others.",
+    "Patients at our clinic have the same illness, the same medication and the same advice, but some keep their condition under control far better. We want to find those patients, learn their everyday tricks and let them pass them on in patient groups.",
+    "A handful of our field staff collect overdue payments from exactly the same kind of customers far more often than everyone else. Consultant training changed nothing, so we want to learn from our own people what these few really do."
+  ],
+  "contexts": [
+    "nonprofit",
+    "public-sector",
+    "education",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 8,
+    "max_people": 200
+  },
+  "audience": [
+    "community health workers",
+    "development and relief organisations",
+    "hospital quality and infection control teams",
+    "public service managers",
+    "school staff and parents",
+    "operations and sales managers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-10"
+}

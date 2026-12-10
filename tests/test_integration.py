@@ -925,6 +925,12 @@ PROBES = [
         "we cannot even agree what the problem is before trying to fix anything.",
         "Rich_Picture",
     ),
+    (
+        "In all our care homes the staff shortage and the budget are the same, yet residents in "
+        "two of them hardly ever fall. How do those two manage it, and how can the others pick "
+        "it up?",
+        "Positive_Deviance",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1744,6 +1750,12 @@ PROBES_DE = [
         "andere Geschichte darüber, was eigentlich los ist - wir sind uns nicht einmal einig, "
         "worin das Problem überhaupt besteht.",
         "Rich_Picture",
+    ),
+    (
+        "Alle Familien im Quartier haben gleich wenig Geld, trotzdem sind die Kinder in einigen "
+        "Familien deutlich gesünder. Was machen diese Eltern anders, und wie kann sich das "
+        "herumsprechen?",
+        "Positive_Deviance",
     ),
 ]
 
