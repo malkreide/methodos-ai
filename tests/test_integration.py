@@ -931,6 +931,11 @@ PROBES = [
         "it up?",
         "Positive_Deviance",
     ),
+    (
+        "After every in-house course we only hand out a feedback form asking whether people "
+        "enjoyed it - how do we find out if the course actually changed how they do their job?",
+        "Kirkpatrick_Model",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1756,6 +1761,11 @@ PROBES_DE = [
         "Familien deutlich gesünder. Was machen diese Eltern anders, und wie kann sich das "
         "herumsprechen?",
         "Positive_Deviance",
+    ),
+    (
+        "Nach unseren Weiterbildungen füllen alle nur einen Zufriedenheitsbogen aus. Wie merken "
+        "wir, ob die Leute danach am Arbeitsplatz wirklich etwas anders machen?",
+        "Kirkpatrick_Model",
     ),
 ]
 
