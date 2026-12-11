@@ -941,6 +941,12 @@ PROBES = [
         "units seem completely out of the loop. How do we find out who actually turns to whom?",
         "Organizational_Network_Analysis",
     ),
+    (
+        "For every small purchase we need three signatures and a form that nobody reads, and "
+        "everyone moans about it, but no one dares to ask whether we still need all this "
+        "paperwork.",
+        "Kill_a_Stupid_Rule",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1777,6 +1783,12 @@ PROBES_DE = [
         "manche Abteilungen haben kaum Kontakt zu den anderen. Wie sehen wir, wer sich "
         "wirklich an wen wendet?",
         "Organizational_Network_Analysis",
+    ),
+    (
+        "Für jede Kleinigkeit braucht es bei uns eine Unterschrift vom Chef und ein Formular in "
+        "dreifacher Ausführung, alle ärgern sich, aber keiner traut sich zu fragen, ob das "
+        "überhaupt noch nötig ist.",
+        "Kill_a_Stupid_Rule",
     ),
 ]
 

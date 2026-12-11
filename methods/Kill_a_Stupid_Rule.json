@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Kill_a_Stupid_Rule",
+  "name": "Kill a Stupid Rule",
+  "category": "change-management",
+  "use_case": "Staff are bogged down by internal red tape that has piled up over the years: a second and third signature on minor expenses, request forms that are filed and never opened, monthly reports that go unread. Each rule once had a reason, but hardly anyone remembers it and nobody feels entitled to question it. In a short session small groups write down the rules they would abolish, separate those imposed by law, regulators or funders from those the organisation wrote for itself, judge each by how much paperwork it would save and how easily it could go, and management scraps or simplifies a few of them on the spot and reports back on the rest.",
+  "strengths": [
+    "gives staff explicit permission to criticise internal rules, which many would never do unprompted",
+    "produces concrete, nameable items such as a form, a countersignature or a report, not a vague call for less bureaucracy",
+    "separating legal and regulatory duties from self-imposed ones early keeps the discussion realistic and protects what must stay",
+    "a few rules removed in the same week make the commitment visible and build trust for the next round",
+    "needs only sticky notes, a wall or a shared board, and about an hour"
+  ],
+  "weaknesses": [
+    "loses all credibility if management collects the list and then nothing disappears",
+    "participants may misjudge which rules are legally required, so the sorting needs someone who knows the actual obligations",
+    "a rule can look pointless to the people who follow it while protecting something they cannot see, such as audit trails or data protection",
+    "removes rules one at a time and does not by itself stop new ones from accumulating",
+    "the playful name and tone can feel inappropriate in organisations where rules carry legal or safety weight"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 45,
+    "max_minutes": 120
+  },
+  "references": [
+    "https://futurethink.squarespace.com/blog/get-rid-stupid-workplace-rules-30-minutes",
+    "https://futurethink.squarespace.com/blog/lets-cancel-annoying-workplace-rules",
+    "https://www.routledge.com/product/isbn/9781937134020",
+    "https://www.freshworks.com/theworks/employee-experience/the-friction-project-bob-sutton-excerpt/",
+    "https://en.wikipedia.org/wiki/Leidy_Klotz",
+    "https://www.publishersweekly.com/978-1-250-24986-9"
+  ],
+  "use_cases": [
+    "Even trivial things like ordering printer paper or booking a train ticket need a manager's signature and a paper slip passed from desk to desk; we all grumble about it, but nobody has ever asked out loud why we keep doing it.",
+    "So many internal rules, sign-offs and reporting duties have built up here that a simple task takes days. Everyone knows half of them are pointless, yet no one questions them.",
+    "I spend more time getting expense claims countersigned and copying the same figures into two reports than doing my actual job, and when I ask why, the only answer is that it has always been done this way.",
+    "In a municipal office, a request for a new desk chair or a training course needs a written application, two countersignatures and a cost-centre code. The head of office suspects most of these sign-offs are internal habits rather than legal requirements and wants her staff to name the ones that could be scrapped.",
+    "Teachers at a secondary school hand in a weekly lesson-plan template to the head, a monthly absence report to the office and a signed permission slip for every short trip; the head wants to find out which of these duties the school invented itself and could drop, and which the education authority really prescribes.",
+    "Nurses on a hospital ward complain about documentation duties that nobody ever looks at again, and the nursing director wants them to nominate every pointless entry and checklist so that those no regulation requires can be abolished.",
+    "After every mishap our organisation added another rule, and now there is a regulation for everything; nobody dares to remove any of them, even though most no longer fit the way we work today.",
+    "New colleagues ask why borrowing a projector needs a signed slip and why we write a weekly status report that nobody answers, and none of us can explain it any more.",
+    "Management keeps promising less bureaucracy, but staff no longer believe it. We want a quick, visible way for employees to point out the rules that waste their time and to show that some of them actually disappear."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 6,
+    "max_people": 60
+  },
+  "audience": [
+    "executive leadership",
+    "department heads",
+    "public administration",
+    "school leadership",
+    "hospital management",
+    "HR and organisational development"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-10"
+}
