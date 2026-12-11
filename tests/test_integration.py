@@ -936,6 +936,11 @@ PROBES = [
         "enjoyed it - how do we find out if the course actually changed how they do their job?",
         "Kirkpatrick_Model",
     ),
+    (
+        "The same three colleagues get asked about everything and are drowning, while other "
+        "units seem completely out of the loop. How do we find out who actually turns to whom?",
+        "Organizational_Network_Analysis",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1766,6 +1771,12 @@ PROBES_DE = [
         "Nach unseren Weiterbildungen füllen alle nur einen Zufriedenheitsbogen aus. Wie merken "
         "wir, ob die Leute danach am Arbeitsplatz wirklich etwas anders machen?",
         "Kirkpatrick_Model",
+    ),
+    (
+        "Bei uns laufen alle Fragen über zwei, drei Leute, die völlig überlastet sind, und "
+        "manche Abteilungen haben kaum Kontakt zu den anderen. Wie sehen wir, wer sich "
+        "wirklich an wen wendet?",
+        "Organizational_Network_Analysis",
     ),
 ]
 
