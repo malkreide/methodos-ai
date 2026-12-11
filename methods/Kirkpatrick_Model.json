@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "Kirkpatrick_Model",
+  "name": "Kirkpatrick Model (Four Levels of Training Evaluation)",
+  "category": "analysis",
+  "use_case": "An organisation runs training courses, workshops or further-education programmes for its staff and judges them almost only by the satisfaction questionnaire handed out at the end. Whether participants learned what the course was meant to teach, use it back at work, or improve the results the training was paid for stays unknown. The model evaluates a training programme on four levels (reaction, learning, behaviour on the job, results) and works best when planned backwards: first the result the training should improve, then the few behaviours at work that produce it, the learning those behaviours need, and only then the course design and the reaction data.",
+  "strengths": [
+    "simple vocabulary that trainers, managers and finance staff all understand, so the question 'which level did we measure?' quickly exposes evaluations that stop at the end-of-course questionnaire",
+    "planned backwards from the result, it forces a training request to state what should be different at work before anyone books a trainer or a room",
+    "separates two failures that look the same from outside: people did not learn the skill, or learned it but the workplace gives them no reason, support or chance to use it",
+    "scales from a single workshop to a company-wide academy; small programmes can measure the lower levels and a sample of the higher ones",
+    "widely used in companies, public administration, health care and adult education, with many published forms, case studies and a large research literature"
+  ],
+  "weaknesses": [
+    "the levels are often read as a causal chain, yet studies find only weak links between liking a course, learning, applying and results",
+    "measuring behaviour and results takes months, supervisors' time and data that the training department rarely owns, so many evaluations still stop at the first two levels",
+    "results such as fewer errors or higher sales have many causes; the model on its own does not isolate the share due to the training",
+    "does not judge whether the training was worth its cost compared with other options; return-on-investment extensions add that",
+    "built for organisational training with a clear purpose; it fits open-ended personal development or general education poorly",
+    "the current version and most practical forms come from a commercial consultancy that sells certification"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://kirkpatrickpartners.com/wp-content/uploads/2021/11/Introduction-to-The-New-World-Kirkpatrick%C2%AE-Model.pdf",
+    "https://en.wikipedia.org/wiki/Donald_Kirkpatrick",
+    "https://www.ebsco.com/research-starters/education/kirkpatrick-model-evaluation-model",
+    "https://dergipark.org.tr/en/pub/ijate/article/856143"
+  ],
+  "use_cases": [
+    "After each course participants fill in an evaluation sheet, but it only says whether they liked it, not whether they learned anything or apply it at work.",
+    "The only thing we ever find out about our training days is how people rated the trainer, the room and the lunch. Whether anyone picked up the skills the training was supposed to teach, and still uses them a month later, we simply do not know.",
+    "We send staff on courses all the time and never check whether any of it sticks, whether they work differently afterwards, or whether it pays off for the organisation.",
+    "We are asked to justify the cost of our leadership seminars, yet apart from good marks on the end-of-day questionnaire we have nothing to show that participants lead any differently.",
+    "People come back from a course full of enthusiasm, and two weeks later everything is as it was before. We want to check, a few weeks on, whether the course left any trace in how they work.",
+    "Our sales training gets glowing reviews, yet the region's figures have not moved. We want to find out where it breaks down: whether people never learned the techniques, learned them but do not try them with customers, or try them without any effect.",
+    "Before we design a new induction programme for call-centre staff, I want to start from the result it should improve, such as more calls solved the first time, then work out what new hires must do on the phone, what they need to learn for that, and only then what the sessions look like.",
+    "A hospital trains its ward nurses in a new fall-prevention routine; the head of nursing wants to check in turn whether they passed the knowledge test, whether charge nurses actually see the routine on the ward, and whether falls among patients go down.",
+    "A cantonal administration sends its new team leaders on a leadership course every year and wants to decide, before the next run starts, what change in their everyday management it expects, how their own staff would notice it, and which figures should move, instead of judging the course by how much the participants liked it.",
+    "A further-education institute runs certificate courses for teachers and school heads; its funding body now asks not only how participants rated each course but what they learned, what they do differently in their own schools a few months later, and what that has changed."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 12
+  },
+  "audience": [
+    "HR and learning and development teams",
+    "trainers and course designers",
+    "further-education providers",
+    "line managers of course participants",
+    "public administration staff development",
+    "funders of training programmes"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-10"
+}

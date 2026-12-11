@@ -925,6 +925,28 @@ PROBES = [
         "we cannot even agree what the problem is before trying to fix anything.",
         "Rich_Picture",
     ),
+    (
+        "In all our care homes the staff shortage and the budget are the same, yet residents in "
+        "two of them hardly ever fall. How do those two manage it, and how can the others pick "
+        "it up?",
+        "Positive_Deviance",
+    ),
+    (
+        "After every in-house course we only hand out a feedback form asking whether people "
+        "enjoyed it - how do we find out if the course actually changed how they do their job?",
+        "Kirkpatrick_Model",
+    ),
+    (
+        "The same three colleagues get asked about everything and are drowning, while other "
+        "units seem completely out of the loop. How do we find out who actually turns to whom?",
+        "Organizational_Network_Analysis",
+    ),
+    (
+        "For every small purchase we need three signatures and a form that nobody reads, and "
+        "everyone moans about it, but no one dares to ask whether we still need all this "
+        "paperwork.",
+        "Kill_a_Stupid_Rule",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1744,6 +1766,29 @@ PROBES_DE = [
         "andere Geschichte darüber, was eigentlich los ist - wir sind uns nicht einmal einig, "
         "worin das Problem überhaupt besteht.",
         "Rich_Picture",
+    ),
+    (
+        "Alle Familien im Quartier haben gleich wenig Geld, trotzdem sind die Kinder in einigen "
+        "Familien deutlich gesünder. Was machen diese Eltern anders, und wie kann sich das "
+        "herumsprechen?",
+        "Positive_Deviance",
+    ),
+    (
+        "Nach unseren Weiterbildungen füllen alle nur einen Zufriedenheitsbogen aus. Wie merken "
+        "wir, ob die Leute danach am Arbeitsplatz wirklich etwas anders machen?",
+        "Kirkpatrick_Model",
+    ),
+    (
+        "Bei uns laufen alle Fragen über zwei, drei Leute, die völlig überlastet sind, und "
+        "manche Abteilungen haben kaum Kontakt zu den anderen. Wie sehen wir, wer sich "
+        "wirklich an wen wendet?",
+        "Organizational_Network_Analysis",
+    ),
+    (
+        "Für jede Kleinigkeit braucht es bei uns eine Unterschrift vom Chef und ein Formular in "
+        "dreifacher Ausführung, alle ärgern sich, aber keiner traut sich zu fragen, ob das "
+        "überhaupt noch nötig ist.",
+        "Kill_a_Stupid_Rule",
     ),
 ]
 

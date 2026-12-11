@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "Organizational_Network_Analysis",
+  "name": "Organizational Network Analysis (ONA)",
+  "category": "analysis",
+  "use_case": "The org chart shows who reports to whom, but the questions, advice and help that actually get work done travel along informal relationships that nobody can see. A handful of colleagues whom everyone consults quietly carry far more than their share, some units have hardly any ties to the rest, and when a well-connected person leaves, nobody can say which links go with them. Everyone in the unit answers a few short questions about whom they turn to for information, advice or help; the answers are drawn as a map of people and ties, and the group reads it for overloaded hubs, bottlenecks, isolated clusters and the few people who bridge otherwise separate groups, then decides how to spread the load and build the missing connections.",
+  "strengths": [
+    "shows the relationships work actually runs on, which no org chart, job description or process map records",
+    "puts numbers on overload: how many colleagues depend on one person for answers",
+    "reveals units with almost no ties to the rest before the isolation shows up as delays or duplicated work",
+    "identifies the few people who link otherwise separate groups, so their departure or overload can be planned for",
+    "a repeat survey a year later shows whether a reorganisation, merger or new way of working changed who talks to whom",
+    "the survey itself is short: three to six questions answered by picking names from a list"
+  ],
+  "weaknesses": [
+    "people are named in the data, so it needs explicit consent, careful handling and a clear promise about who sees what",
+    "results depend on a high response rate; every missing respondent leaves holes in the map",
+    "a map can be misread as a performance rating, and someone shown at the edge or as a bottleneck can be harmed by it",
+    "answers describe how people remember their contacts, not every exchange that actually happens",
+    "analysing and drawing networks of more than a few dozen people needs software and someone who can read the measures",
+    "a snapshot: ties change quickly after a reorganisation, a departure or a new project"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://books.google.com/books?vid=ISBN9781591392705",
+    "https://cmr.berkeley.edu/2002/02/44-2-making-invisible-work-visible-using-social-network-analysis-to-support-strategic-collaboration/",
+    "https://hbr.org/1993/07/informal-networks-the-company-behind-the-chart",
+    "https://hbr.org/2016/01/collaborative-overload",
+    "https://en.wikipedia.org/wiki/Sociometry",
+    "https://en.wikipedia.org/wiki/Social_network_analysis",
+    "https://biz.libretexts.org/Courses/Lumen_Learning/Principles_of_Management_II_(Lumen)/07%3A_Social_Networks/7.05%3A_Ethical_Considerations_With_Social_Network_Analysis"
+  ],
+  "use_cases": [
+    "Practically every question here lands on the desks of the same few people, who are completely overloaded, while some departments have almost nothing to do with the rest; who goes to whom for help?",
+    "A few colleagues are swamped with questions from every side, while other units are cut off from the rest; we want a picture of who asks whom for advice and help.",
+    "Since our two organisations merged, people still keep to their old circles and rarely ask anyone from the other side; we need to see where the former groups are linked and where there are no ties at all.",
+    "A long-serving colleague retires soon, and many people lean on her informally for advice and contacts; before she leaves we want to know who depends on her and which links between groups would break.",
+    "Newcomers on our hospital ward never seem to find their feet: after six months some still have nobody they would ask for help, and the nursing manager wants to see who is connected to whom and who has been left on the edge.",
+    "All news in our unit travels through one well-connected manager, because people only trust what comes from her, and she has become a bottleneck; we want to see the paths information really takes between people.",
+    "Since the restructuring, work across the new units has slowed down, and I suspect the informal contacts people used to rely on were cut; I want to see which links survived the reorganisation and which ones have to be rebuilt.",
+    "A charity with volunteer groups in twelve towns finds that a few regional coordinators hold every contact, and when one of them quits, whole local groups drift away; the board wants to map who actually keeps the volunteers connected.",
+    "At a university, the faculty offices, student services and the IT department each learn about changes from different people, often too late; the vice-rector wants to know who really passes news between them and which offices nobody ever contacts."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "async",
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 10,
+    "max_people": 300
+  },
+  "audience": [
+    "senior management and heads of department",
+    "HR and organisational development",
+    "merger and reorganisation leads",
+    "public administration directors",
+    "school leadership",
+    "nonprofit boards and coordinators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-10"
+}
