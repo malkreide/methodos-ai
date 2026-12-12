@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Critical_Incident_Technique",
+  "name": "Critical Incident Technique",
+  "category": "analysis",
+  "use_case": "We need to know what actually separates good from poor work in a particular job, or what makes customers or patients experience a service as excellent or as failing, but asking people only produces general opinions and lists of desirable qualities. Instead, people who do the work, supervise it or receive it each recount concrete occasions on which somebody's specific action led to a clearly good or a clearly bad result: what the situation was, what exactly the person did, and what followed. The collected examples are sorted into groups of similar behaviour, which then underpin a requirement profile, training content or service standards.",
+  "strengths": [
+    "rests on observed behaviour in real situations rather than on what people believe ought to matter",
+    "captures rare but decisive events that routine observation or a short survey would miss",
+    "people describe the work in their own words, so the categories come from the field rather than from a ready-made framework",
+    "the result translates directly into selection criteria, training topics or service standards",
+    "cheap and flexible: works in interviews, group sessions, questionnaires or diaries, and with staff, customers or patients"
+  ],
+  "weaknesses": [
+    "depends on memory: people forget, reshape and misdate events, and recent ones are recalled more readily than older ones",
+    "vivid extremes are overrepresented, so ordinary day-to-day performance and small, recurring problems are under-reported",
+    "sorting incidents into categories takes judgement; two analysts can build different schemes from the same accounts",
+    "the wording of the request steers which incidents people choose to tell, and some will offer only flattering or safe examples",
+    "it shows what made a difference in the reported cases, not how often each behaviour occurs or how strongly it affects results overall",
+    "collecting and coding a sufficient number of incidents takes considerable time"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 600,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://psnet.ahrq.gov/issue/critical-incident-technique",
+    "https://en.wikipedia.org/wiki/Critical_incident_technique",
+    "https://cjc-rcc.ucalgary.ca/article/view/58863",
+    "https://www.nngroup.com/articles/critical-incident-technique/"
+  ],
+  "use_cases": [
+    "We are designing a new course for trainee pharmacy staff and do not want it built on what the textbook assumes is important. Experienced colleagues should tell us about actual occasions when a newcomer's action rescued or spoiled things, so the course covers what really counts.",
+    "Our scores are average, and we do not know what our people do that wins or loses customers. We want customers to tell us about concrete experiences with our staff that went very well or very badly.",
+    "On our wards we want nurses and doctors to recount specific events in which something a colleague did kept a patient from harm, or nearly caused it, and to group those accounts into the factors that make care safe or unsafe here.",
+    "Applicants at the building permits office describe it as either very helpful or impossible. Management wants staff and applicants to recall particular visits that went notably well or notably badly and to find out which actions of the clerks made that difference.",
+    "Our school wants to know what a teacher actually does that calms a difficult class or makes it worse. Rather than a competence list drawn up by a committee, teachers and pupils should report real lessons where one action changed the mood, and we sort the examples.",
+    "Our job descriptions are full of words like 'resilient' and 'committed'. We want to know what people in the role actually do when it matters, from real situations that went especially well or badly.",
+    "When we update a job description we want it based on real incidents from the work: moments when someone did something that clearly helped or clearly harmed the outcome, and what exactly that was.",
+    "Nursing managers want to know which behaviours of their staff really matter to patients, so they gather concrete incidents from patients and nurses about care that went notably well or badly.",
+    "Complaints and thank-you letters pile up, but nobody looks at them together. We want to sort the concrete situations they describe by what the staff member did, to see which behaviours delight people and which drive them away."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 100
+  },
+  "audience": [
+    "HR and personnel selection",
+    "training and curriculum designers",
+    "service quality managers",
+    "patient safety and nursing teams",
+    "public service managers",
+    "school leadership"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-11"
+}

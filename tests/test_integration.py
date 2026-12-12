@@ -947,6 +947,13 @@ PROBES = [
         "paperwork.",
         "Kill_a_Stupid_Rule",
     ),
+    (
+        "We are rewriting the job description for our emergency call takers, but when we ask "
+        'what makes a good one we only hear vague words like "calm" and "experienced". I\'d '
+        "like to gather real calls where someone handled it brilliantly or badly and see what "
+        "exactly they did.",
+        "Critical_Incident_Technique",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1789,6 +1796,13 @@ PROBES_DE = [
         "dreifacher Ausführung, alle ärgern sich, aber keiner traut sich zu fragen, ob das "
         "überhaupt noch nötig ist.",
         "Kill_a_Stupid_Rule",
+    ),
+    (
+        "Wir wollen wissen, was eine gute Praxisanleiterin auf der Station wirklich ausmacht. "
+        "Statt Meinungen möchte ich konkrete Situationen sammeln, in denen jemand etwas "
+        "besonders gut oder richtig schlecht gemacht hat, und festhalten, was genau passiert "
+        "ist.",
+        "Critical_Incident_Technique",
     ),
 ]
 
