@@ -966,6 +966,12 @@ PROBES = [
         "nobody can picture what they would look like in practice.",
         "Lego_Serious_Play",
     ),
+    (
+        "At our quarterly review eight units each report on their work; every speaker "
+        "overruns, reads out slides crammed with small print, and by the sixth one nobody in "
+        "the room is listening anymore.",
+        "Pecha_Kucha",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1827,6 +1833,12 @@ PROBES_DE = [
         "Schlagworte wie Vertrauen und Qualität, unter denen sich jede etwas anderes vorstellt "
         "und die keiner greifbar machen kann.",
         "Lego_Serious_Play",
+    ),
+    (
+        "Bei unserem Quartalstreffen stellen zwölf Arbeitsgruppen nacheinander ihre Ergebnisse "
+        "vor. Alle überziehen, die Folien sind voller Text, und die letzten Gruppen sprechen vor "
+        "Leuten, die längst abgeschaltet haben.",
+        "Pecha_Kucha",
     ),
 ]
 
