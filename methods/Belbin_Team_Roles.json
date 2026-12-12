@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "Belbin_Team_Roles",
+  "name": "Belbin Team Roles",
+  "category": "analysis",
+  "use_case": "A working group has plenty of people who push hard and invent, but nobody who weighs the options soberly, keeps relations smooth or catches the last mistakes, or two strong-willed members keep clashing over the pace. The lead wants to see which ways of behaving in group work the group has in surplus and which are missing, and to bear that in mind when choosing new members. Belbin's model names nine behavioural roles, each with a typical strength and a matching weakness, gathered from a self-assessment and colleagues' observations.",
+  "strengths": [
+    "gives a group neutral, easily remembered words for differences in how people behave at work together, so that a sceptical colleague can be seen as contributing judgement rather than being negative",
+    "pairs every strength with its typical weakness, which helps members tolerate each other's irritating habits as the price of a useful contribution",
+    "draws attention to behaviours a group lacks altogether, such as careful checking at the end or keeping contacts outside the group, which are easy to overlook when people are chosen for expertise or seniority",
+    "combines a self-assessment with observations by colleagues, so differences between how people see themselves and how others see them can be discussed",
+    "works as a starting point for a conversation about who takes on what kind of contribution, without changing anyone's job or formal position"
+  ],
+  "weaknesses": [
+    "independent studies of the self-perception inventory, especially of its early eight-role version, found low internal consistency, unsatisfactory test-retest reliability and a factor structure that did not match the proposed roles",
+    "several roles overlap strongly and map onto general personality traits, so the nine categories are less distinct than the model suggests",
+    "the evidence that teams with a balance of roles perform better is mixed: some field studies found partial support, others with student teams found no relationship",
+    "the original research was done with managers playing a business simulation, so its transfer to other groups and real tasks is an assumption rather than a finding",
+    "the questionnaire and its scoring are proprietary and paid for; free online imitations are not the instrument and their results are not comparable",
+    "labels invite pigeon-holing: people may be treated as fixed types or excused for unhelpful behaviour as 'just my role'",
+    "it says nothing about whether members have the knowledge a task needs; behavioural preferences are not skills"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 180
+  },
+  "references": [
+    "https://doi.org/10.4324/9780080963594",
+    "https://doi.org/10.4324/9780080963242",
+    "https://www.belbin.com/about/belbin-team-roles",
+    "https://doi.org/10.1111/j.2044-8325.1993.tb00535.x",
+    "https://doi.org/10.1111/j.2044-8325.1993.tb00536.x",
+    "https://doi.org/10.1108/00483489610110096",
+    "https://doi.org/10.1080/13594320143000591",
+    "https://doi.org/10.1111/j.2044-8325.1997.tb00646.x",
+    "https://doi.org/10.1111/j.1467-6486.2007.00666.x",
+    "https://doi.org/10.1108/jmd-08-2011-0098",
+    "https://en.wikipedia.org/wiki/Team_Role_Inventories",
+    "https://www.ifm.eng.cam.ac.uk/research/dmg/tools-and-techniques/belbins-team-roles/"
+  ],
+  "use_cases": [
+    "We keep choosing members only for what they know, and end up with a group of people who all work the same way; I want to pick people whose behaviour in a group complements one another.",
+    "Our group has many initiators and talkers but no careful checkers and no finishers; which contributions are missing from our group?",
+    "Our group is full of people with bold ideas and strong views, yet loose ends remain because nobody enjoys the meticulous final polish; which behaviours do we have plenty of and which does nobody cover?",
+    "Two members of my management group keep colliding because both want to set the pace and push their own line, while the rest of us end up as spectators; I want a neutral way to talk about how differently each of us behaves when we work together.",
+    "A head of unit in a municipal office is staffing a working group to rework the permit procedure and wants, besides the experts, someone who keeps up the tempo, someone who weighs options without bias and someone who maintains contacts with other offices.",
+    "In a university seminar, five-person project groups stay together for a whole semester and the same pattern repeats: two dominate, the others wait; the lecturer wants each member to reflect on the part they habitually play in group work and how the group could use it.",
+    "A charity's board is recruiting new trustees; the current members are all good at networking and enthusing donors, but none of them checks the figures closely or follows decisions up, and the chair wants to recruit for the missing behaviours as well as for experience."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 12
+  },
+  "audience": [
+    "team leads",
+    "project leads",
+    "heads of unit in public administration",
+    "school leadership",
+    "HR and organisation development",
+    "team coaches",
+    "boards and committees"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-11"
+}

@@ -954,6 +954,12 @@ PROBES = [
         "exactly they did.",
         "Critical_Incident_Technique",
     ),
+    (
+        "in our group everyone loves throwing out new ideas and arguing about direction, but "
+        "nobody double-checks the details or sees a job through to the end; how do I find out "
+        "which kinds of contribution we are short of?",
+        "Belbin_Team_Roles",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1803,6 +1809,12 @@ PROBES_DE = [
         "besonders gut oder richtig schlecht gemacht hat, und festhalten, was genau passiert "
         "ist.",
         "Critical_Incident_Technique",
+    ),
+    (
+        "In meiner Gruppe wollen alle mitreden und Neues anstossen, aber niemand prüft kritisch "
+        "nach oder bringt eine Sache sauber zu Ende. Wie finde ich heraus, welche Art von "
+        "Beitrag bei uns fehlt?",
+        "Belbin_Team_Roles",
     ),
 ]
 
