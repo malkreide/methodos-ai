@@ -244,8 +244,10 @@ Testing and Advice Process): both main files and the German holdout gained,
 nothing was lost, for about 18 % more rerank time; at 140 and 142 it still held every guard. At 146
 the German holdout lost one problem to the same displacement, and only
 with both Kirkpatrick Model and Organizational Network Analysis in the
-catalog: at overfetch 14 every holdout result is back, score for score.
-The slot count is fixed while the catalog grows, so re-measure as it does.
+catalog: at overfetch 14 every holdout result is back, score for score. At
+150 the German main file lost FMEA's problem again, to Pecha Kucha taking a
+slot it never uses in the top 3; overfetch 14 brings it back at the same
+score, and both holdouts held. The slot count is fixed while the catalog grows, so re-measure as it does.
 
 ## MCP server
 
