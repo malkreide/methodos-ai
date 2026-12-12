@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Pecha_Kucha",
+  "name": "Pecha Kucha (20 x 20 Short Talks)",
+  "category": "facilitation",
+  "use_case": "Many people have to present their work one after another, but each speaker overruns the agreed slot, reads aloud from slides packed with sentences, and whoever comes last is rushed through in front of a worn-out audience. Every speaker is given the same fixed shape instead: twenty pictures that advance on their own every twenty seconds, six minutes forty in all, so each person has to cut down to what matters, say it through images, and the whole sequence ends on time with everyone heard on equal terms.",
+  "strengths": [
+    "the clock is built into the slides, so nobody can overrun and the chair never has to cut a speaker off; a programme of ten talks finishes when it was planned to",
+    "every speaker gets exactly the same time and the same shape, so the people presenting at the end are not squeezed and nobody can claim the floor by talking longer",
+    "twenty seconds per picture leaves no room to read a paragraph aloud, which pushes speakers towards one image and one point per slide",
+    "deciding which twenty pictures make the cut forces the speaker to work out what really matters before they stand up",
+    "talks of under seven minutes keep an audience's attention through a long series better than talks of twenty or thirty minutes",
+    "simple to run: a slide program with automatic timing, a projector or a shared screen, and someone keeping the order"
+  ],
+  "weaknesses": [
+    "hard on material that has to be read or studied: tables, formulas, legal wording, budgets or detailed methods do not survive twenty seconds on screen, and must go into a handout or follow-up document",
+    "needs real rehearsal; speakers who have not practised against the running slides fall behind, talk over the wrong picture or freeze, and the format then exposes them more harshly than an ordinary talk would",
+    "it is a format for showing and telling, not for deciding: it leaves no time for questions within a talk, and a choice between options needs a separate discussion afterwards",
+    "favours people who enjoy performing; quieter colleagues, people speaking in a second language and those with stage fright may be disadvantaged unless the talk is ungraded or can be given in pairs",
+    "the forced brevity cuts depth, so a complex result can come across as glib; the evidence from teaching that it improves what listeners remember is mixed",
+    "the name is a registered trademark; public events advertised under it may need the trademark holder's agreement, while using the 20 x 20 timing internally needs none"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 30,
+    "max_minutes": 150
+  },
+  "references": [
+    "https://www.pechakucha.com/",
+    "https://www.klein-dytham.com/pechakucha",
+    "https://www.architectmagazine.com/practice/20-presenters-20-slides-20-seconds_o/",
+    "https://doi.org/10.25369/ll.v2i1.36",
+    "https://www.ignitetalks.io/",
+    "https://en.wikipedia.org/wiki/PechaKucha"
+  ],
+  "use_cases": [
+    "Twelve project groups present their results back to back, every one of them takes longer than agreed, and by the time the last group stands up we are an hour behind and the audience has stopped paying attention.",
+    "When I chair a run of short reports, I never dare to stop someone who goes over time, so the speakers in the second half always lose out.",
+    "My colleagues fill every slide with whole paragraphs and then read them out word for word; how do I get them to say less and show more?",
+    "At the end of a university seminar every group presents its findings for most of an hour, recited off text-heavy slides, while the rest of the class stares at laptops; the lecturer wants short talks of equal length that force each group to pick its main results.",
+    "Every unit of our city administration reports to the department heads once a year; each one overruns its slot with dense slides, and the units scheduled last are hurried through in front of tired listeners. We want every unit to get the same short, fixed slot.",
+    "Every pupil in an upper secondary class has to present a chosen topic to the rest of the year group, and the teacher wants every pupil to speak for the same short time, with pictures instead of copied text, so that the confident ones cannot take over and the running order does not matter.",
+    "In video calls where several colleagues present in turn, the time slips, the shared screen shows walls of text, and by the fourth presenter most cameras are off.",
+    "In our progress sessions one presenter after another goes over time and reads whole sentences off the screen, and after a few talks the listeners have mentally checked out.",
+    "I want everyone to show what they have been working on in just a few minutes each, with pictures rather than text, and with each slot ending on the dot."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 6,
+    "max_people": 200
+  },
+  "audience": [
+    "teachers and lecturers",
+    "students",
+    "public administration",
+    "project and programme leads",
+    "research groups",
+    "conference and network organisers",
+    "anyone chairing a series of short reports"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-11"
+}

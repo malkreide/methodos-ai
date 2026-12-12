@@ -947,6 +947,31 @@ PROBES = [
         "paperwork.",
         "Kill_a_Stupid_Rule",
     ),
+    (
+        "We are rewriting the job description for our emergency call takers, but when we ask "
+        'what makes a good one we only hear vague words like "calm" and "experienced". I\'d '
+        "like to gather real calls where someone handled it brilliantly or badly and see what "
+        "exactly they did.",
+        "Critical_Incident_Technique",
+    ),
+    (
+        "in our group everyone loves throwing out new ideas and arguing about direction, but "
+        "nobody double-checks the details or sees a job through to the end; how do I find out "
+        "which kinds of contribution we are short of?",
+        "Belbin_Team_Roles",
+    ),
+    (
+        "Every time we try to put into words what our department actually stands for, we end up "
+        "with buzzwords like trust and quality that mean something different to each of us, and "
+        "nobody can picture what they would look like in practice.",
+        "Lego_Serious_Play",
+    ),
+    (
+        "At our quarterly review eight units each report on their work; every speaker "
+        "overruns, reads out slides crammed with small print, and by the sixth one nobody in "
+        "the room is listening anymore.",
+        "Pecha_Kucha",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1789,6 +1814,31 @@ PROBES_DE = [
         "dreifacher Ausführung, alle ärgern sich, aber keiner traut sich zu fragen, ob das "
         "überhaupt noch nötig ist.",
         "Kill_a_Stupid_Rule",
+    ),
+    (
+        "Wir wollen wissen, was eine gute Praxisanleiterin auf der Station wirklich ausmacht. "
+        "Statt Meinungen möchte ich konkrete Situationen sammeln, in denen jemand etwas "
+        "besonders gut oder richtig schlecht gemacht hat, und festhalten, was genau passiert "
+        "ist.",
+        "Critical_Incident_Technique",
+    ),
+    (
+        "In meiner Gruppe wollen alle mitreden und Neues anstossen, aber niemand prüft kritisch "
+        "nach oder bringt eine Sache sauber zu Ende. Wie finde ich heraus, welche Art von "
+        "Beitrag bei uns fehlt?",
+        "Belbin_Team_Roles",
+    ),
+    (
+        "Unser Team soll formulieren, wofür wir eigentlich stehen, aber heraus kommen nur "
+        "Schlagworte wie Vertrauen und Qualität, unter denen sich jede etwas anderes vorstellt "
+        "und die keiner greifbar machen kann.",
+        "Lego_Serious_Play",
+    ),
+    (
+        "Bei unserem Quartalstreffen stellen zwölf Arbeitsgruppen nacheinander ihre Ergebnisse "
+        "vor. Alle überziehen, die Folien sind voller Text, und die letzten Gruppen sprechen vor "
+        "Leuten, die längst abgeschaltet haben.",
+        "Pecha_Kucha",
     ),
 ]
 

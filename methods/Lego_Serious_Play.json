@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "Lego_Serious_Play",
+  "name": "LEGO Serious Play",
+  "category": "facilitation",
+  "use_case": "Our values, our purpose or the direction we want to take exist only as abstract words that each person fills with a different meaning, and every discussion about them stays general and polite. We need a facilitated session in which each person first gives their own understanding a visible, physical form, explains to the others what it means, and the group then joins these personal answers into a common model it recognises itself in, ending with agreed principles or possible futures that people feel they wrote themselves.",
+  "strengths": [
+    "every participant has a finished answer in front of them before the discussion starts, so the first speaker does not set the agenda",
+    "talking about a model on the table rather than about the person makes delicate topics such as friction in the team easier to raise",
+    "turns words like trust, openness or customer focus into specific images that can be questioned and compared",
+    "the shared model is built from everyone's individual answers, so people tend to feel ownership of the result",
+    "the official open-source introduction is free to use under a Creative Commons licence"
+  ],
+  "weaknesses": [
+    "the research base is thin: mostly case reports and small classroom evaluations, with few controlled comparisons",
+    "needs a trained facilitator, one per group of at most about eight people, and enough suitable building material for everyone",
+    "takes at least half a day including the warm-up exercises; shortened versions lose most of the benefit",
+    "some participants find playing with toy bricks childish or embarrassing, especially senior staff and sceptical groups",
+    "results are metaphors and stories; turning them into concrete decisions and actions needs a separate step",
+    "awkward to run online, since everyone needs their own set of material and the shared model is hard to build remotely"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 180,
+    "max_minutes": 960
+  },
+  "references": [
+    "https://www.lego.com/en-us/themes/serious-play/background",
+    "https://www.lego.com/cdn/cs/set/assets/blt8ec1d6ff766ddfd4/LEGO_SERIOUS_PLAY_OpenSource_14mb.pdf",
+    "https://doi.org/10.1016/S0263-2373(99)00015-8",
+    "https://books.google.com/books?vid=ISBN9781118832455",
+    "https://doi.org/10.18646/2056.54.18-019",
+    "https://doi.org/10.47408/jldhe.v0i6.208"
+  ],
+  "use_cases": [
+    "We are supposed to agree on what our organisation stands for, yet all we ever produce are big words such as fairness or service that each person understands their own way, and nobody can say what they would change about an ordinary working day.",
+    "Years ago we put 'respect' and 'openness' on the wall of our entrance hall. Ask five colleagues what respect looks like here on an ordinary Monday and you get five vague answers, none of them specific enough to act on.",
+    "Two offices of our city administration have been joined into one unit and are supposed to describe a common identity, but each side defends its old way of working in abstract terms and the conversation never gets past polite generalities.",
+    "In a university module, students are asked to reflect on what kind of professional they want to become, yet their written reflections come back generic, full of phrases they think the lecturer wants to read.",
+    "Asked by our new director to explain what our unit is there for, we only come up with statements that could belong to any employer, and nobody can show with an example what we really do best.",
+    "Talking about how we work together either stays abstract or turns personal very quickly; we need a way to put tensions in our collaboration in front of us as something we can point at, instead of pointing at each other.",
+    "In our association everyone says the same fine words about community and commitment, but each member means something else by them, and we have never managed to make them concrete enough to guide what we do."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 8
+  },
+  "audience": [
+    "leadership and management teams",
+    "workshop facilitators",
+    "organisational development and HR",
+    "lecturers in higher education",
+    "boards of associations and nonprofits"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-11"
+}
