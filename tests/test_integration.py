@@ -960,6 +960,12 @@ PROBES = [
         "which kinds of contribution we are short of?",
         "Belbin_Team_Roles",
     ),
+    (
+        "Every time we try to put into words what our department actually stands for, we end up "
+        "with buzzwords like trust and quality that mean something different to each of us, and "
+        "nobody can picture what they would look like in practice.",
+        "Lego_Serious_Play",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1815,6 +1821,12 @@ PROBES_DE = [
         "nach oder bringt eine Sache sauber zu Ende. Wie finde ich heraus, welche Art von "
         "Beitrag bei uns fehlt?",
         "Belbin_Team_Roles",
+    ),
+    (
+        "Unser Team soll formulieren, wofür wir eigentlich stehen, aber heraus kommen nur "
+        "Schlagworte wie Vertrauen und Qualität, unter denen sich jede etwas anderes vorstellt "
+        "und die keiner greifbar machen kann.",
+        "Lego_Serious_Play",
     ),
 ]
 
