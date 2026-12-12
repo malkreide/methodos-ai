@@ -31,6 +31,15 @@ updates:
       # is unresolvable. Remove this rule once litellm accepts openai 3.
       - dependency-name: "openai"
         versions: [">=3"]
+      # tokenizers 0.22.2 requires huggingface-hub<2.0, and tokenizers is held
+      # below 0.23 by the rule above, so every 2.x bump (#93) is unresolvable.
+      # Remove this rule together with the tokenizers one.
+      - dependency-name: "huggingface-hub"
+        versions: [">=2"]
+      # botocore (litellm -> boto3) requires python-dateutil<3.0.0, so the
+      # 3.0.0 bump (#94) is unresolvable. Remove once botocore accepts 3.x.
+      - dependency-name: "python-dateutil"
+        versions: [">=3"]
 
   - package-ecosystem: github-actions
     directory: "/"
