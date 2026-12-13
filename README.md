@@ -247,7 +247,17 @@ with both Kirkpatrick Model and Organizational Network Analysis in the
 catalog: at overfetch 14 every holdout result is back, score for score. At
 150 the German main file lost FMEA's problem again, to Pecha Kucha taking a
 slot it never uses in the top 3; overfetch 14 brings it back at the same
-score, and both holdouts held. The slot count is fixed while the catalog grows, so re-measure as it does.
+score, and both holdouts held. Whether the factor should grow with the
+catalog was measured at 150 too, and it should not: 14 and 16 win back
+FMEA's problem and one German holdout problem, but they also let wrong methods
+reach the reranker that then outscore the right one (one main problem lost
+in each language). They also cut the margin of three pinned probes by more than 1.0
+(Critical Incident Technique's English probe from 2.80 to 0.18); 16 adds
+a fourth, and 18 nine, while losing another main problem and running 22 %
+slower than 12. A larger shortlist only adds candidates, so no probe's margin
+rose between 14, 16 and 18. 12 stays: the occasional displaced hit is the
+smaller cost, and the lever as the catalog grows is wording that keeps similar
+methods apart, not a longer shortlist. The slot count is fixed while the catalog grows, so re-measure as it does.
 
 ## MCP server
 
