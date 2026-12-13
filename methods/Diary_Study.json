@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Diary_Study",
+  "name": "Diary Study",
+  "category": "analysis",
+  "use_case": "We want to understand what people really experience in everyday life over several weeks, not just what they recall weeks later in one interview, by which time the details have faded and the story has been smoothed over. Typical questions are how a new tool or service is used in practice, how pupils, families or new staff settle in during their first weeks, or how a group's mood and strain change over a term. For a few weeks a small group of participants keeps a simple log of their own experiences, as short notes, photos or voice messages, at agreed moments or whenever a particular event occurs; the researchers read the entries as they arrive, and a closing conversation with each person goes back over what they recorded.",
+  "strengths": [
+    "captures experiences close to when they happen, so less is lost to forgetting and to the tidy story people tell afterwards",
+    "shows change over time: the first days differ from the third week, and a Monday differs from a Friday",
+    "reaches places and moments an observer cannot easily enter, such as evenings at home, short gaps between lessons or a commute",
+    "participants describe their days in their own words, photos and voice, which gives vivid material for colleagues who make decisions",
+    "runs remotely and asynchronously, so participants can be spread across sites and schedules",
+    "the closing conversation can build on concrete entries instead of general impressions"
+  ],
+  "weaknesses": [
+    "keeping entries for weeks is tiring; entries become shorter and sparser over time, and some participants drop out altogether",
+    "recording changes what people do and notice: they may use a tool more carefully, reflect more or behave better because they know they will write about it",
+    "those willing to keep a log for weeks are not a random sample; busy, overloaded or sceptical people are under-represented",
+    "people forget to record and then fill in several entries at once from memory, which brings back the recall bias the method is meant to avoid",
+    "reading and coding many short entries from many people over many days takes far more time than teams expect",
+    "entries can contain personal, health or family details and remarks about colleagues, which need consent, secure storage and careful anonymisation",
+    "shows what a small group experienced in depth, not how common it is across everyone"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 900,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://www.nngroup.com/articles/diary-studies/",
+    "https://en.wikipedia.org/wiki/Diary_studies",
+    "https://en.wikipedia.org/wiki/Experience_sampling_method",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2990978/"
+  ],
+  "use_cases": [
+    "In staff meetings our teachers call the new homework and materials platform fine. I would like them to leave a quick note after lessons whenever it helped or got in the way, week after week, and to see when they quietly go back to paper.",
+    "Children who join our school partway through the year, often from another country, settle in very differently. During their first weeks we would like each of them to record a photo or a short voice message every day about what felt strange, hard or nice, so we see the settling-in as it happens.",
+    "People keep telling me they are drowning in work, but nobody can say where the hours actually go in an ordinary week. Rather than a guess at the end of the month, each of them jots down a few times a day what they are doing at that moment and how draining it is.",
+    "We want to improve how newcomers are introduced. Asking them after six months gives us polite summaries; we would rather have them record during their first month each moment when they did not know whom to ask, or when they felt welcomed, while it is still fresh.",
+    "People in our job-seekers' programme have appointments, courses and applications spread over months. We want to see what an ordinary week looks like for them and how their motivation rises and falls, from short entries they make on their own phones, not from the final evaluation form.",
+    "Customers use our app a few times a week at home, and a session in our office only shows whether they can operate it. We want to learn how it fits into their real lives over a month: when they reach for it, when they give up and what they use instead."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "remote",
+    "async",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 5,
+    "max_people": 50
+  },
+  "audience": [
+    "user research and service design teams",
+    "school leadership",
+    "teachers and school development groups",
+    "HR and onboarding teams",
+    "public service managers",
+    "programme evaluators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-13"
+}

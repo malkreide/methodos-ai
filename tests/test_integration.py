@@ -983,6 +983,11 @@ PROBES = [
         "keep paying people and serving the public until things are back?",
         "Business_Continuity_Planning",
     ),
+    (
+        "In a single interview people tell us how they use the new learning platform, but I want "
+        "to know what really happens on ordinary days across a whole term.",
+        "Diary_Study",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1861,6 +1866,11 @@ PROBES_DE = [
         "Wenn morgen unser Gebäude gesperrt wäre oder die Software für die Anmeldungen tagelang "
         "ausfällt, wie stellen wir sicher, dass wir trotzdem weiterarbeiten können?",
         "Business_Continuity_Planning",
+    ),
+    (
+        "Wir wollen wissen, wie neue Mitarbeitende ihre ersten Wochen Tag für Tag erleben, und "
+        "nicht nur, was sie uns Monate später im Rückblick darüber erzählen.",
+        "Diary_Study",
     ),
 ]
 
