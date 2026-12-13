@@ -988,6 +988,11 @@ PROBES = [
         "to know what really happens on ordinary days across a whole term.",
         "Diary_Study",
     ),
+    (
+        "Half of the renovation money is already gone, but I honestly cannot tell whether half "
+        "of the renovation is actually finished.",
+        "Earned_Value_Management",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1871,6 +1876,11 @@ PROBES_DE = [
         "Wir wollen wissen, wie neue Mitarbeitende ihre ersten Wochen Tag für Tag erleben, und "
         "nicht nur, was sie uns Monate später im Rückblick darüber erzählen.",
         "Diary_Study",
+    ),
+    (
+        "Wir haben schon 60 Prozent des Budgets für die neue Software ausgegeben, aber niemand "
+        "kann sagen, ob auch 60 Prozent der Arbeit erledigt sind.",
+        "Earned_Value_Management",
     ),
 ]
 

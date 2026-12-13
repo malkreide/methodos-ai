@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Earned_Value_Management",
+  "name": "Earned Value Management (EVM)",
+  "category": "analysis",
+  "use_case": "Money flows out of a project month after month, and the finance report only shows how much has been paid, not how much finished work that money has bought. A large share of the funds can be gone while a much smaller share of the work is done, and nobody notices until the money runs out. Giving every planned piece of work its share of the budget, crediting that share only as the work is actually completed, and comparing it each month with what should have been done by now and with what has really been spent shows whether the project is getting the work it pays for and lets you forecast the final cost.",
+  "strengths": [
+    "puts work done, money spent and the plan in the same unit, so being late and being over cost can be told apart instead of blurring into one feeling",
+    "replaces 'on track' with a few figures that a committee or funder can compare from month to month",
+    "warning signs appear early: experience from large public programmes is that the cost trend after the first fifth of the work rarely improves much by itself",
+    "gives a forecast of the final cost that rests on how the work has actually gone so far rather than on the original estimate",
+    "a light version with simple crediting rules fits in a spreadsheet and needs no special software"
+  ],
+  "weaknesses": [
+    "only as good as the plan underneath: without a complete breakdown of the work and a costed, dated plan there is nothing to measure against",
+    "if progress is credited by someone's estimate of 'percent done', the figures inherit that guesswork and look far more precise than they are",
+    "says nothing about quality: work counted as done may still have to be redone, and the indicators will not show it",
+    "the schedule figures are measured in money, not time, ignore which tasks set the end date and drift back to neutral towards the end of a late project",
+    "actual costs often arrive weeks after the work through invoices, so the picture lags unless costs are accrued",
+    "the full, standard-compliant form with control accounts and audited reporting is far too heavy for small or short projects"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://www.gao.gov/products/gao-20-195g",
+    "https://ntrs.nasa.gov/citations/20180001499",
+    "https://en.wikipedia.org/wiki/Earned_value_management",
+    "https://doi.org/10.1016/j.ijproman.2005.10.004"
+  ],
+  "use_cases": [
+    "A large part of the money for our conversion work has been paid out, and I cannot see whether a matching part of the work has been completed or whether we are paying ahead of the progress.",
+    "We have already paid the builders a good part of the price of our house extension and they say all is fine; I want to check whether the work standing there is really worth the money handed over so far.",
+    "For the third month running our IT supplier reports the system as 'about 80 percent done' while the invoices keep coming; I need a measure of progress that does not depend on how optimistic somebody feels.",
+    "The building committee no longer accepts 'on track' from me and wants figures each month: how much finished work the money paid out so far has bought, and what the final bill is likely to be.",
+    "A few months into a three-year programme I want to know whether each piece of finished work is costing us more than we planned, while there is still time to react and not when the funds are exhausted.",
+    "A municipality pays a general contractor in instalments for a new sports hall, and the finance office wants each payment matched against the work actually completed and an early warning if the total will exceed the credit the voters approved.",
+    "A charity draws down a multi-year grant and the funder asks every quarter how far the agreed work has progressed compared with the money already used, and why the two differ.",
+    "The costs booked to our project run well ahead of the finished results, and I need to tell how much of that gap is plain delay and how much is work costing more than its budget.",
+    "Partway through a building job I want a forecast that rests on how the work has gone so far: what the final cost will be, and whether the money left is enough to finish."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 10
+  },
+  "audience": [
+    "project managers",
+    "project controllers",
+    "public-sector project leads",
+    "steering committees and funders",
+    "construction and facilities managers",
+    "IT programme managers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-13"
+}
