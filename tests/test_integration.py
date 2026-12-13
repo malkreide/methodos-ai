@@ -978,6 +978,11 @@ PROBES = [
         "actually pays for, nobody can tell them.",
         "Zero_Based_Budgeting",
     ),
+    (
+        "If the server room floods or our only payroll clerk is off sick for a month, how do we "
+        "keep paying people and serving the public until things are back?",
+        "Business_Continuity_Planning",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1851,6 +1856,11 @@ PROBES_DE = [
         "erhöht. Niemand kann mehr sagen, was mit den einzelnen Posten eigentlich bezahlt wird, "
         "und jetzt sollen wir zehn Prozent einsparen, ohne überall gleich viel wegzuschneiden.",
         "Zero_Based_Budgeting",
+    ),
+    (
+        "Wenn morgen unser Gebäude gesperrt wäre oder die Software für die Anmeldungen tagelang "
+        "ausfällt, wie stellen wir sicher, dass wir trotzdem weiterarbeiten können?",
+        "Business_Continuity_Planning",
     ),
 ]
 
