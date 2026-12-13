@@ -972,6 +972,12 @@ PROBES = [
         "the room is listening anymore.",
         "Pecha_Kucha",
     ),
+    (
+        "Every year our department's spending plan is simply last year's figures with a few "
+        "percent added on top, and when the finance committee asks what a particular line "
+        "actually pays for, nobody can tell them.",
+        "Zero_Based_Budgeting",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1839,6 +1845,12 @@ PROBES_DE = [
         "vor. Alle überziehen, die Folien sind voller Text, und die letzten Gruppen sprechen vor "
         "Leuten, die längst abgeschaltet haben.",
         "Pecha_Kucha",
+    ),
+    (
+        "Unser Abteilungsbudget wird seit Jahren einfach vom Vorjahr übernommen und leicht "
+        "erhöht. Niemand kann mehr sagen, was mit den einzelnen Posten eigentlich bezahlt wird, "
+        "und jetzt sollen wir zehn Prozent einsparen, ohne überall gleich viel wegzuschneiden.",
+        "Zero_Based_Budgeting",
     ),
 ]
 
