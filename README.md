@@ -209,7 +209,7 @@ echo 'METHODOS_RERANK_PROVIDER=none' >> .env
 It reuses sentence-transformers from the `local` extra and downloads
 `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1` (~470MB) on first use. Cost
 grows with the number of texts on the shortlist — about 220 for the default
-36-method shortlist of the current 150-method catalog (973 texts in all), up
+36-method shortlist of the current 154-method catalog (1010 texts in all), up
 from 6 when only one text per method was scored.
 
 If sentence-transformers is not installed — an OpenAI-embeddings setup, say —
@@ -257,7 +257,8 @@ a fourth, and 18 nine, while losing another main problem and running 22 %
 slower than 12. A larger shortlist only adds candidates, so no probe's margin
 rose between 14, 16 and 18. 12 stays: the occasional displaced hit is the
 smaller cost, and the lever as the catalog grows is wording that keeps similar
-methods apart, not a longer shortlist. The slot count is fixed while the catalog grows, so re-measure as it does.
+methods apart, not a longer shortlist. At 154, 12 held every guard: no main-file
+or holdout result changed. The slot count is fixed while the catalog grows, so re-measure as it does.
 
 ## MCP server
 
@@ -313,7 +314,7 @@ can tell the difference rather than guess:
   Without the `local` extra the reranker degrades to nothing, and this field is
   how the caller learns the order changed meaning.
 - **`guidance`** — set when the best match falls below 0.33, with a concrete
-  next step. That floor is measured, not guessed: the weakest of the 300 pinned
+  next step. That floor is measured, not guessed: the weakest of the 304 pinned
   integration probes (English and German) scores 0.380, while questions the
   catalog genuinely does not cover reach 0.329 at most (*"wie flicke ich meine
   Velokette"*), just under the floor. Weak matches are still returned — `guidance` is a caveat, never a

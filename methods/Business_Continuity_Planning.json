@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Business_Continuity_Planning",
+  "name": "Business Continuity Planning (with Business Impact Analysis)",
+  "category": "analysis",
+  "use_case": "Something an organisation relies on every day, such as its main software, its building, an outside provider or the few people who know a procedure, can suddenly be unavailable, and nobody has worked out which services must carry on regardless, how long each could stop before the harm becomes unacceptable, or what staff would do instead while it is missing. The organisation names its critical services, estimates for each how the damage grows over hours and days of interruption to set a maximum tolerable downtime and a recovery target, lists what each service needs to run, writes workarounds and recovery steps for losing each of those things, and rehearses them before a real outage tests them.",
+  "strengths": [
+    "starts from the consequences of an interruption, so one plan covers many causes, from a fire to a cyber attack or a flu wave",
+    "the impact analysis gives a defensible order for what to restore first instead of whoever shouts loudest",
+    "makes hidden dependencies visible: the one laptop, the one login, the one contractor, the one colleague",
+    "fits small organisations as well as large ones; a school or a small office can do a reduced version in a few sessions",
+    "rehearsals reveal gaps cheaply, at a time when nothing is actually broken"
+  ],
+  "weaknesses": [
+    "plans that are written once and never rehearsed or updated give false comfort",
+    "easily turns into paperwork produced for auditors, insurers or regulators rather than a capability staff actually have",
+    "downtime and recovery figures are judgements, and departments tend to declare every service critical",
+    "needs time from busy people who know the work, and leadership attention that fades once the last crisis is forgotten",
+    "workarounds often depend on the same scarce people, rooms or systems that the incident has taken away"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_4.html",
+    "https://www.thebci.org/certification-training/good-practice-guidelines.html",
+    "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+    "https://en.wikipedia.org/wiki/Business_continuity_planning"
+  ],
+  "use_cases": [
+    "If every system we use were dead tomorrow, which of our services would need to be running again the same day, which could stop for a week, and how would staff manage on paper meanwhile?",
+    "In report-card week our school's administration software stopped working for three days; the office improvised with spreadsheets and phone calls, and we want a fallback ready before it happens again.",
+    "Whether it is a flood, a power cut, a cyber attack or half the staff in bed with flu, the essential work has to go on; how do we prepare for that?",
+    "A town hall is told early one morning that its premises are closed for weeks after a burst water main, and has to decide where its employees will work, which counters reopen first and how residents find them.",
+    "After a nearby council was hit by ransomware and spent months without computers, our mayor asked which of our own duties we could still carry out with no systems at all, and for how long.",
+    "When the pandemic closed our offices overnight we improvised everything at once: who could work from home, which services to suspend, how to reach clients. Next time we want to be prepared instead of starting from nothing.",
+    "Our booking system is run by one small outside firm; if it closed down tomorrow we would still need to accept bookings for weeks, and we have nothing prepared.",
+    "A care provider wants to know how residents would still be fed, given medication and looked after if the electronic records, the catering contractor and a third of the nursing staff were unavailable at the same time.",
+    "What would we do if a flood shut our offices or the one person who runs salaries fell ill for weeks? Staff still have to be paid and the public still has to be served somehow.",
+    "Our insurer and the board want proof that we could carry on through a serious disruption, but the emergency folder on the shelf has never been opened and half the phone numbers in it are out of date."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 15
+  },
+  "audience": [
+    "senior management and executive boards",
+    "public administration and municipal services",
+    "school leadership and administration",
+    "IT and facilities managers",
+    "health and care providers",
+    "risk, safety and compliance officers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-13"
+}

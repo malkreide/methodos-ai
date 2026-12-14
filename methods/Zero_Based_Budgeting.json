@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "Zero_Based_Budgeting",
+  "name": "Zero-Based Budgeting (ZBB)",
+  "category": "decision-making",
+  "use_case": "Each year's budget is the previous one carried over with a small top-up, so amounts that once had a purpose keep being granted out of habit, nobody can say any longer what each line buys, and when savings are needed every line is trimmed by the same share. Zero-based budgeting stops treating the previous amount as an entitlement: every unit describes its activities as decision packages stating what the activity delivers, what it costs and what would change at a minimum, the current and a higher level of funding; the packages are ranked and funded from the top until the money runs out, so every expense has to earn its place again.",
+  "strengths": [
+    "breaks the habit of treating last year's amount as a right: spending that cannot show what it buys becomes visible",
+    "lets a savings target be met by dropping or scaling back the activities that matter least instead of cutting everything by the same share",
+    "the minimum, current and higher funding levels show decision makers what a cut or an increase would concretely change",
+    "forces managers to describe their activities in terms of results and costs, which is useful knowledge even if the budget barely moves",
+    "can be applied in slices: one unit, one cost type or a few services per year"
+  ],
+  "weaknesses": [
+    "very labour-intensive: a full cycle across a large organisation produces thousands of pages of packages, and many public bodies abandoned it for that reason",
+    "units learn to game it, for example by making the minimum level so painful that nobody dares to choose it, or by ranking popular items low so that they are rescued",
+    "depends on cost and performance figures that many organisations do not have, so rankings often rest on judgement dressed up as analysis",
+    "the 'zero' label can serve as cover for cuts that were decided in advance",
+    "tends to examine how much of each existing activity to fund rather than whether to do things in a completely different way",
+    "fixed costs, legal obligations and multi-year contracts limit how much of the budget is really open to choice"
+  ],
+  "complexity_score": 5,
+  "estimated_duration": { "min_minutes": 480, "max_minutes": 2400 },
+  "references": [
+    "https://en.wikipedia.org/wiki/Zero-based_budgeting",
+    "https://en.wikipedia.org/wiki/Peter_Pyhrr",
+    "https://www.gao.gov/products/pad-79-45",
+    "https://www.gfoa.org/materials/debate-zero-base-budgeting-gfr"
+  ],
+  "use_cases": [
+    "Every year the spending estimates are rolled over with a small top-up for inflation, and half of the items are there only because they always were.",
+    "Most items in our unit's budget have been carried forward for years, and some are no longer tied to any activity we could name.",
+    "We must save a fixed sum next year; cutting every unit by the same percentage would hurt essential services as much as activities that could stop entirely.",
+    "Our spending lines are approved year after year without anyone asking what they still achieve; we want each one to be argued for again instead of being carried over automatically.",
+    "A town's finance office sees cost centres showing the same amounts as ten years ago; before the next budget it asks each head of service to set out what the money buys for residents and what a smaller sum would mean.",
+    "A school's business manager inherits recurring payments such as maintenance contracts, licences and memberships that renew automatically; she wants each one justified afresh instead of being rolled over by default.",
+    "After a merger the overhead costs of two head offices were simply added together; the finance director wants each support function to rebuild its spending from the ground up and show what a basic, the present and an extended service would cost.",
+    "A charity's running costs have crept up for years without anyone checking what each item does for the people it serves; the treasurer wants every expense to make its case again before the board approves next year's accounts."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "async"
+  ],
+  "group_size": { "min_people": 3, "max_people": 40 },
+  "audience": [
+    "finance department",
+    "budget office",
+    "municipal administration",
+    "school business management",
+    "executive board",
+    "heads of service",
+    "nonprofit treasurer"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-13"
+}

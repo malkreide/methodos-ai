@@ -972,6 +972,27 @@ PROBES = [
         "the room is listening anymore.",
         "Pecha_Kucha",
     ),
+    (
+        "Every year our department's spending plan is simply last year's figures with a few "
+        "percent added on top, and when the finance committee asks what a particular line "
+        "actually pays for, nobody can tell them.",
+        "Zero_Based_Budgeting",
+    ),
+    (
+        "If the server room floods or our only payroll clerk is off sick for a month, how do we "
+        "keep paying people and serving the public until things are back?",
+        "Business_Continuity_Planning",
+    ),
+    (
+        "In a single interview people tell us how they use the new learning platform, but I want "
+        "to know what really happens on ordinary days across a whole term.",
+        "Diary_Study",
+    ),
+    (
+        "Half of the renovation money is already gone, but I honestly cannot tell whether half "
+        "of the renovation is actually finished.",
+        "Earned_Value_Management",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1839,6 +1860,27 @@ PROBES_DE = [
         "vor. Alle überziehen, die Folien sind voller Text, und die letzten Gruppen sprechen vor "
         "Leuten, die längst abgeschaltet haben.",
         "Pecha_Kucha",
+    ),
+    (
+        "Unser Abteilungsbudget wird seit Jahren einfach vom Vorjahr übernommen und leicht "
+        "erhöht. Niemand kann mehr sagen, was mit den einzelnen Posten eigentlich bezahlt wird, "
+        "und jetzt sollen wir zehn Prozent einsparen, ohne überall gleich viel wegzuschneiden.",
+        "Zero_Based_Budgeting",
+    ),
+    (
+        "Wenn morgen unser Gebäude gesperrt wäre oder die Software für die Anmeldungen tagelang "
+        "ausfällt, wie stellen wir sicher, dass wir trotzdem weiterarbeiten können?",
+        "Business_Continuity_Planning",
+    ),
+    (
+        "Wir wollen wissen, wie neue Mitarbeitende ihre ersten Wochen Tag für Tag erleben, und "
+        "nicht nur, was sie uns Monate später im Rückblick darüber erzählen.",
+        "Diary_Study",
+    ),
+    (
+        "Wir haben schon 60 Prozent des Budgets für die neue Software ausgegeben, aber niemand "
+        "kann sagen, ob auch 60 Prozent der Arbeit erledigt sind.",
+        "Earned_Value_Management",
     ),
 ]
 
