@@ -998,6 +998,11 @@ PROBES = [
         "we send them, and many hand in the forms wrong or too late.",
         "Plain_Language_Review",
     ),
+    (
+        "We picked the candidate everyone liked best in the job interviews, and six months later "
+        "it is clear she cannot do the job. Every interviewer just asked whatever came to mind.",
+        "Structured_Interview",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1891,6 +1896,11 @@ PROBES_DE = [
         "Unsere Briefe an die Eltern sind so kompliziert formuliert, dass viele anrufen und "
         "fragen, was gemeint ist, oder die Frist verpassen.",
         "Plain_Language_Review",
+    ),
+    (
+        "Bei Bewerbungsgesprächen fragt bei uns jeder, was ihm gerade einfällt, am Ende entscheidet "
+        "das Bauchgefühl und die Bewerberinnen lassen sich gar nicht vergleichen.",
+        "Structured_Interview",
     ),
 ]
 

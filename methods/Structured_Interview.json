@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Structured_Interview",
+  "name": "Structured Interview",
+  "category": "decision-making",
+  "use_case": "When a post has to be filled, each person on the selection panel improvises their own conversation with the applicants, the offer goes to the most likeable candidate or to the one who most resembles the people choosing, nobody can say afterwards why one applicant was ranked above another, and some new hires turn out within months to be wrong for the work. Before anyone is invited, the requirements of the post are worked out from what the job really involves; a fixed set of questions about how applicants have handled comparable situations and how they would handle realistic ones from the job is written against them; every applicant hears the same questions in the same order; each answer is rated on its own against a scale with example answers for weak, acceptable and strong; and the panel compares scores before it discusses impressions.",
+  "strengths": [
+    "among the best-supported selection methods: research reviews consistently find that adding structure makes interview ratings more reliable and better at predicting later job performance",
+    "every applicant gets the same chance to show what they can do, so candidates can be compared on the same evidence",
+    "scoring each answer separately against example answers limits the pull of first impressions, likeability and similarity to the interviewer",
+    "written questions, notes and ratings let the organisation explain a decision to an unsuccessful applicant or in an appeal",
+    "occasional interviewers get a clear script, which makes them more confident and the conversations shorter and more focused",
+    "the question set and scale can be reused the next time the same post is filled"
+  ],
+  "weaknesses": [
+    "preparing the requirements, questions and rating examples takes several hours before the first applicant arrives",
+    "interviewers often find the fixed script stiff and drift back to free conversation unless they have practised it",
+    "applicants may experience it as impersonal; rapport and room for their own questions have to be planned in",
+    "well-prepared applicants can rehearse polished answers, especially to hypothetical questions, so follow-up probes matter",
+    "it only measures what the questions cover: a poorly chosen set of requirements produces precise scores on the wrong things",
+    "an interview is still a conversation; for practical skills such as writing, teaching or handling a system a work sample adds evidence it cannot give"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 240,
+    "max_minutes": 960
+  },
+  "references": [
+    "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/",
+    "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/structured-interviews.pdf",
+    "https://www.mspb.gov/studies/studies/The_Federal_Selection_Interview_Unrealized_Potential_253635.pdf",
+    "https://en.wikipedia.org/wiki/Job_interview"
+  ],
+  "use_cases": [
+    "Our hiring decisions are made on gut feeling. Each of us on the panel talks to applicants differently, so afterwards we have no common basis for saying who was better.",
+    "I am a head teacher filling a teaching post with two colleagues on the panel. Last time each of us chatted with the applicants in our own way and we chose the one who made the warmest impression; she left after one difficult term. This time I want us to put the same prepared questions to every applicant and mark each answer against an agreed scale.",
+    "I hire perhaps once every two years and never quite know what to ask. For the new assistant in my department I want to decide beforehand what the job really needs, prepare questions about how applicants dealt with similar tasks before, and score everyone's answers the same way.",
+    "On the appointment committee I watch colleagues favour the applicant who studied at their university or shares their hobbies. I would like a scoring sheet on which each of us rates every answer separately before we talk, so that charm and resemblance count for less.",
+    "In our municipality an unsuccessful applicant can lodge an objection, and then we must show why someone else got the post. Our selection talks follow no plan, and the file only records that a person 'seemed competent'.",
+    "Twelve people applied for our caretaker job and were seen over two weeks by different staff. By the end nobody could compare the first applicants with the last ones, and we offered the post to whoever was freshest in our memory.",
+    "Our new hires keep disappointing us: at the job interview they came across as pleasant and convincing, but once they start they cannot do the work. We want to stop judging people by how well they present themselves and find out what they can actually do.",
+    "For a post at our front desk I want to describe a few tricky moments that really happen there, ask every applicant how they would handle each one, and agree in advance what a weak, a decent and a strong answer sounds like."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 5
+  },
+  "audience": [
+    "hiring managers",
+    "selection panels",
+    "school leadership",
+    "team leads who hire occasionally",
+    "HR and personnel selection",
+    "public service managers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}
