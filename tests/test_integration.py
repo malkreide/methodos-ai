@@ -993,6 +993,11 @@ PROBES = [
         "of the renovation is actually finished.",
         "Earned_Value_Management",
     ),
+    (
+        "Parents keep phoning us because they cannot make sense of the letters and decisions "
+        "we send them, and many hand in the forms wrong or too late.",
+        "Plain_Language_Review",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1881,6 +1886,11 @@ PROBES_DE = [
         "Wir haben schon 60 Prozent des Budgets für die neue Software ausgegeben, aber niemand "
         "kann sagen, ob auch 60 Prozent der Arbeit erledigt sind.",
         "Earned_Value_Management",
+    ),
+    (
+        "Unsere Briefe an die Eltern sind so kompliziert formuliert, dass viele anrufen und "
+        "fragen, was gemeint ist, oder die Frist verpassen.",
+        "Plain_Language_Review",
     ),
 ]
 

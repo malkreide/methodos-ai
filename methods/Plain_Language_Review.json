@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Plain_Language_Review",
+  "name": "Plain Language Review",
+  "category": "facilitation",
+  "use_case": "Letters, decisions, forms and web pages from an authority or a school are written in official jargon, long nested sentences and passive constructions, so the people who receive them, many of them reading in a second language, cannot tell what is being asked of them, by when, or what happens if they do nothing. They phone to ask, send the wrong documents or let a deadline pass. The writers want to rework the text from the reader's side and then check with a few people from that readership whether the new version is understood.",
+  "strengths": [
+    "fixes the cause of many repeat phone calls, wrong submissions and missed deadlines at the source, in the text itself",
+    "needs no budget or software: a few rules, a red pen and a handful of readers",
+    "the reader check shows which sentences still fail, instead of relying on the writer's own sense of clarity",
+    "clearer texts usually help every reader, not only those with reading difficulties or another first language",
+    "a rewritten standard letter keeps paying off every time it is sent"
+  ],
+  "weaknesses": [
+    "legal departments may resist changes to wording they consider binding; the legally required parts need to be agreed early",
+    "readability formulas and rule checklists alone do not prove understanding; skipping the reader check leaves the main gap open",
+    "finding readers from the real audience, for example parents with little German or English, takes effort and sometimes an interpreter",
+    "a short text cannot fix a confusing procedure behind it; sometimes the process, not the letter, has to change",
+    "full easy-to-read versions for people with learning disabilities follow stricter rules and are best checked by trained reviewers from that group"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://digital.gov/guides/plain-language/writing",
+    "https://digital.gov/guides/plain-language/test",
+    "https://plainlanguage.com/what-is-plain-language/",
+    "https://www.govinfo.gov/app/details/PLAW-111publ274",
+    "https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/",
+    "https://en.wikipedia.org/wiki/Plain_language",
+    "https://de.wikipedia.org/wiki/Leichte_Sprache"
+  ],
+  "use_cases": [
+    "Every time the school office sends a letter home, I spend the following week on the phone explaining what it says. The content is right; it is the official phrasing, the endless sentences and the references to regulations that lose people.",
+    "As a school social worker I sit with families and turn letters from the education department into ordinary words, line by line. Many parents speak another language at home, but even those who grew up here cannot work out from the letter what they are supposed to do.",
+    "I work in communications for a municipal administration. Our decision letters on housing benefit and fee reductions are legally sound but read like a statute, and many complaints we get start with someone misreading the letter itself.",
+    "Our reminders about missing documents open with three paragraphs on the legal basis, and the one thing the reader must do, and the date, comes at the very end. Many replies arrive late or never arrive.",
+    "The pages on our website about childcare subsidies were copied straight from the regulation, full of words like eligibility and entitlement period. Residents email us to ask whether they qualify, although the answer is right there on the page.",
+    "The enrolment letter and consent slips we hand to newly arrived families are written in teachers' and officials' language; parents sign them without knowing what they agreed to, and we only notice months later.",
+    "Our official texts are correct, yet the people they are meant for do not get them. We want to rewrite them in short, simple sentences and then give the new version to a few real recipients to see whether it now makes sense to them."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 6
+  },
+  "audience": [
+    "school secretariats and school leadership",
+    "school social workers",
+    "communications staff in public administration",
+    "case workers who write decisions and notices",
+    "web editors",
+    "legal and compliance staff who sign off official texts"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}
