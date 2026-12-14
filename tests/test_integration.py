@@ -1008,6 +1008,11 @@ PROBES = [
         "something actually wrong, or does that figure just bounce around like this anyway?",
         "Process_Behavior_Chart",
     ),
+    (
+        "We bought the cheapest printers for every classroom and now the ink cartridges cost us "
+        "more each year than the printers did. How do we avoid that next time we buy equipment?",
+        "Total_Cost_of_Ownership",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1912,6 +1917,12 @@ PROBES_DE = [
         "Geschäftsleitung will eine Erklärung. Hat sich wirklich etwas verändert oder schwankt "
         "diese Zahl einfach immer so?",
         "Process_Behavior_Chart",
+    ),
+    (
+        "Bei den neuen Laptops hat die günstigste Offerte gewonnen, aber nach zwei Jahren zahlen "
+        "wir für Reparaturen, Lizenzen und Support viel mehr als gedacht. Wie vergleichen wir "
+        "Angebote beim nächsten Mal richtig?",
+        "Total_Cost_of_Ownership",
     ),
 ]
 

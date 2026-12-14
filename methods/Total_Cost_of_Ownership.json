@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "Total_Cost_of_Ownership",
+  "name": "Total Cost of Ownership (TCO)",
+  "category": "analysis",
+  "use_case": "A purchase is decided on the price tag, and only later does it show how expensive it really is: refills and consumables, licences and subscriptions, maintenance and repairs, training, energy, downtime and finally disposal or early replacement were never counted. Total cost of ownership lists every cost an item causes from the day it is bought until it is gone, estimates each one over the years it will actually be used, and adds them up for every offer, so that options with different purchase prices and different running costs can be compared on what they will cost in the end.",
+  "strengths": [
+    "makes costs visible that never appear on the quote, such as refills, licences, repairs, energy, staff time and disposal",
+    "compares offers on the same footing even when one is cheap to buy and dear to run and the other the reverse",
+    "needs nothing more than a spreadsheet and the people who will use, maintain and pay for the item",
+    "turns 'the cheap one will cost us later' from a hunch into figures a finance office or a tender evaluation can check",
+    "the cost list from one purchase can be reused the next time the same kind of item is bought"
+  ],
+  "weaknesses": [
+    "many figures are estimates: lifespan, repair rates, energy prices and usage have to be assumed, and the result is only as good as those assumptions",
+    "counts costs only; it does not say whether the dearer option is also better, safer or more pleasant to use",
+    "easy to leave out costs that fall on other budgets or other people, such as staff time, the caretaker's work or the IT helpdesk",
+    "suppliers present their own TCO figures that tend to favour their product",
+    "over long periods the timing of payments matters; a simple sum ignores it unless future costs are discounted",
+    "in public tenders a cost-over-time criterion must be announced with its calculation method before offers come in"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": { "min_minutes": 60, "max_minutes": 480 },
+  "references": [
+    "https://doi.org/10.1108/09600039510099928",
+    "https://en.wikipedia.org/wiki/Total_cost_of_ownership",
+    "https://green-forum.ec.europa.eu/green-public-procurement/life-cycle-costing_en"
+  ],
+  "use_cases": [
+    "We keep going for whatever has the lowest purchase price, and a year or two later the refills, spare parts, licences and repairs turn out to cost far more than anyone reckoned with when we decided.",
+    "A school's IT coordinator watches the cheap tablets from three years ago wear out all at once; sturdier notebooks would have cost twice as much at first but lasted six years, and chargers, cases, management licences and repairs come on top either way.",
+    "Whoever furnishes the new classrooms compares two sets of desks and chairs: the bargain set wobbles and breaks within a few years, the dearer one has a long warranty and replaceable parts. Which one is cheaper over all the years pupils will sit on it?",
+    "A clerk in the town administration has three offers for new copiers in front of her; one is clearly the lowest, but they differ in service fees, charges per page, power use and what happens to the machines at the end of the contract.",
+    "An option without a licence fee looks attractive, but someone will have to set it up, keep it running, pay for help when it fails and one day move the data away from it. We want to see those costs before we commit.",
+    "A municipality replacing its service vehicles finds that electric ones cost more to buy but less to fuel and maintain, and wants to compare every cost over the years it keeps them, including what it gets back when they are sold.",
+    "We chose the program because it cost nothing to download, and now every repair, update and call for outside help is billed to us. Over the years, was the product with a price tag the cheaper choice after all?",
+    "The device itself was a bargain, but its refills are so dear that after a year we had spent more on them than on the machine.",
+    "The price on the quote is only the beginning: what does this machine cost us per year once energy, servicing, consumables, insurance and the eventual disposal are added in?"
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit",
+    "personal"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": { "min_people": 1, "max_people": 6 },
+  "audience": [
+    "procurement office",
+    "school administration",
+    "IT coordinators",
+    "facility management",
+    "municipal services",
+    "finance department",
+    "small business owners",
+    "nonprofit back office"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}
