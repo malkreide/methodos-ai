@@ -993,6 +993,26 @@ PROBES = [
         "of the renovation is actually finished.",
         "Earned_Value_Management",
     ),
+    (
+        "Parents keep phoning us because they cannot make sense of the letters and decisions "
+        "we send them, and many hand in the forms wrong or too late.",
+        "Plain_Language_Review",
+    ),
+    (
+        "We picked the candidate everyone liked best in the job interviews, and six months later "
+        "it is clear she cannot do the job. Every interviewer just asked whatever came to mind.",
+        "Structured_Interview",
+    ),
+    (
+        "The number of complaints we got this month is much higher than last month. Is "
+        "something actually wrong, or does that figure just bounce around like this anyway?",
+        "Process_Behavior_Chart",
+    ),
+    (
+        "We bought the cheapest printers for every classroom and now the ink cartridges cost us "
+        "more each year than the printers did. How do we avoid that next time we buy equipment?",
+        "Total_Cost_of_Ownership",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1881,6 +1901,28 @@ PROBES_DE = [
         "Wir haben schon 60 Prozent des Budgets für die neue Software ausgegeben, aber niemand "
         "kann sagen, ob auch 60 Prozent der Arbeit erledigt sind.",
         "Earned_Value_Management",
+    ),
+    (
+        "Unsere Briefe an die Eltern sind so kompliziert formuliert, dass viele anrufen und "
+        "fragen, was gemeint ist, oder die Frist verpassen.",
+        "Plain_Language_Review",
+    ),
+    (
+        "Bei Bewerbungsgesprächen fragt bei uns jeder, was ihm gerade einfällt, am Ende entscheidet "
+        "das Bauchgefühl und die Bewerberinnen lassen sich gar nicht vergleichen.",
+        "Structured_Interview",
+    ),
+    (
+        "Diesen Monat gab es deutlich mehr Krankheitstage als im Vormonat und die "
+        "Geschäftsleitung will eine Erklärung. Hat sich wirklich etwas verändert oder schwankt "
+        "diese Zahl einfach immer so?",
+        "Process_Behavior_Chart",
+    ),
+    (
+        "Bei den neuen Laptops hat die günstigste Offerte gewonnen, aber nach zwei Jahren zahlen "
+        "wir für Reparaturen, Lizenzen und Support viel mehr als gedacht. Wie vergleichen wir "
+        "Angebote beim nächsten Mal richtig?",
+        "Total_Cost_of_Ownership",
     ),
 ]
 

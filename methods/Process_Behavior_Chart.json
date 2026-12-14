@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "Process_Behavior_Chart",
+  "name": "Process Behavior Chart (XmR Chart)",
+  "category": "analysis",
+  "use_case": "A figure reported every week or month, such as sick days, complaints, waiting times, errors or pupil absences, is a little higher or lower than last time, and a meeting is spent debating whether this one value means anything. Plotting the whole series with limits taken from how much the figure usually moves between neighbouring values shows which ups and downs are ordinary fluctuation and which value is a genuine signal, so nobody has to account for random wobbles and a real shift is not overlooked.",
+  "strengths": [
+    "replaces 'this month versus last month' with a view of the whole series, which ends arguments about single numbers",
+    "needs only a spreadsheet, about 15 to 25 past values and two simple formulas",
+    "tells managers when not to act, which saves the time otherwise spent explaining ordinary fluctuation",
+    "shows whether a change someone made actually moved the figure, rather than relying on a before-and-after pair",
+    "the limits come from the data itself, not from a target someone set, so they show what the process can actually deliver"
+  ],
+  "weaknesses": [
+    "says that something changed and roughly when, but not why; the cause still has to be found separately",
+    "with fewer than about a dozen values the limits are rough, and recalculating them too often hides real changes",
+    "strong seasonal patterns, such as winter illness or holiday months, produce signals that are expected and must be handled separately",
+    "counts that are very small, mostly zero or tied to a changing base (more pupils, more customers) need a rate or a different chart",
+    "people used to traffic-light reports may read the wide limits as permission to ignore a figure that is consistently poor"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 45,
+    "max_minutes": 120
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Shewhart_individuals_control_chart",
+    "https://en.wikipedia.org/wiki/Control_chart",
+    "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm",
+    "https://www.england.nhs.uk/wp-content/uploads/2019/12/making-data-count-strengthening-your-decisions.pdf"
+  ],
+  "use_cases": [
+    "As head of a primary school I receive the attendance rate every month, and each time it comes in a point lower the school board expects me to comment, although I suspect the rate just wobbles from month to month on its own.",
+    "The complaint total for March jumped from 29 to 41, my manager wants an action plan by Friday, and I cannot tell whether March was out of the ordinary or just a bad month by chance.",
+    "I work in the finance office and have been asked to explain why last month's takings dipped; before writing a long justification I want to know whether the dip is bigger than what normally happens from one month to the next.",
+    "Every time the monthly key figures come out, the management meeting reacts to whichever numbers turned red, invents reasons for them, and the next month the numbers swing back by themselves.",
+    "A council call centre's count of unanswered calls jumps around from week to week, and the supervisor wants a simple rule for when a bad week deserves a closer look and when it should be left alone.",
+    "We changed the way patients are booked in at the clinic in spring and want to see from the weekly waiting times whether the figure has really shifted for good or whether we just had a few lucky weeks.",
+    "The number of errors found in our invoice processing is lower this quarter, and before we announce that the new routine has worked we want to be sure the drop could not just be chance."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 12
+  },
+  "audience": [
+    "school leaders",
+    "team leads and line managers",
+    "finance and controlling staff",
+    "public-sector service managers",
+    "health-care quality and operations teams",
+    "boards and committees that receive monthly figures"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}
