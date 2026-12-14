@@ -1003,6 +1003,11 @@ PROBES = [
         "it is clear she cannot do the job. Every interviewer just asked whatever came to mind.",
         "Structured_Interview",
     ),
+    (
+        "The number of complaints we got this month is much higher than last month. Is "
+        "something actually wrong, or does that figure just bounce around like this anyway?",
+        "Process_Behavior_Chart",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1901,6 +1906,12 @@ PROBES_DE = [
         "Bei Bewerbungsgesprächen fragt bei uns jeder, was ihm gerade einfällt, am Ende entscheidet "
         "das Bauchgefühl und die Bewerberinnen lassen sich gar nicht vergleichen.",
         "Structured_Interview",
+    ),
+    (
+        "Diesen Monat gab es deutlich mehr Krankheitstage als im Vormonat und die "
+        "Geschäftsleitung will eine Erklärung. Hat sich wirklich etwas verändert oder schwankt "
+        "diese Zahl einfach immer so?",
+        "Process_Behavior_Chart",
     ),
 ]
 
