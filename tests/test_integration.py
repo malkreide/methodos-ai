@@ -1013,6 +1013,12 @@ PROBES = [
         "more each year than the printers did. How do we avoid that next time we buy equipment?",
         "Total_Cost_of_Ownership",
     ),
+    (
+        "Whenever I hand out a job, my staff either phone me about every little surprise or "
+        "carry out exactly what I wrote even after it stopped making sense. How do I brief "
+        "people so they can use their own judgement?",
+        "Commanders_Intent",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1923,6 +1929,12 @@ PROBES_DE = [
         "wir für Reparaturen, Lizenzen und Support viel mehr als gedacht. Wie vergleichen wir "
         "Angebote beim nächsten Mal richtig?",
         "Total_Cost_of_Ownership",
+    ),
+    (
+        "Meine Mitarbeitenden rufen bei jeder kleinen Abweichung an oder ziehen den Auftrag "
+        "stur durch, obwohl sich die Lage längst geändert hat. Wie erteile ich Aufträge so, "
+        "dass sie unterwegs selbst vernünftig entscheiden können?",
+        "Commanders_Intent",
     ),
 ]
 
