@@ -61,10 +61,14 @@ English holdout was retired and translated the same way.
 When a new method costs a main-file or holdout hit, run that one problem with
 `--overfetch 14`, two above the default. If the right method comes back with
 the same reranker score, it was not outranked: the new method only pushed it
-out of the 36-entry shortlist the reranker sees. That counts as recall pressure on the shortlist,
-not as a loss caused by the method — note it in the pull request, and do not
-hold the method back for it. A hit lost to a method that outscores the right
-answer still counts.
+out of the 36-entry shortlist the reranker sees. In a holdout file that counts
+as recall pressure on the shortlist, not as a loss caused by the method: note it
+in the pull request, and do not hold the method back for it. In the two main
+files it blocks since December 2026: the shortlist stays at 36 entries while the
+catalog grows, so every displaced main-file hit is one a user would really miss.
+A new method may not change any main-file problem's status (hit, top 3, miss),
+displaced or not; problems already displaced before it stay as they are. A hit
+lost to a method that outscores the right answer counts everywhere.
 
 Both of those files were still written by the people who write the use cases.
 `scripts/search_queries_holdout_log.json` is not: it holds problems people

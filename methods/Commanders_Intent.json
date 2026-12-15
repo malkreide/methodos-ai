@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Commanders_Intent",
+  "name": "Commander's Intent (Briefing with Purpose and Back-Brief)",
+  "category": "decision-making",
+  "use_case": "Staff who are given a job without being told what it is meant to achieve cannot decide anything for themselves: when something unexpected comes up they call whoever gave it, or they carry on as told although the situation has changed; when the brief is vague, they deliver something nobody wanted. Each assignment comes with its purpose, the result wanted at the end and the few limits that must hold, and the person taking it on briefs back how they plan to get there, so that on the spot they can choose what serves the purpose.",
+  "strengths": [
+    "lets the people closest to the work react to surprises without waiting for the person who gave the assignment",
+    "short: a purpose, an end result and a handful of limits fit on half a page",
+    "the back-brief exposes a different reading of the purpose before any work is done, not after",
+    "works the same way for a single handover between two people and for a goal passed down several levels",
+    "makes plain which parts of a plan are fixed and which may be changed when the situation requires it"
+  ],
+  "weaknesses": [
+    "writing a clear purpose and end state is harder than it looks; most first drafts restate the task",
+    "relies on trust and competence: people who are new to the work may need more detailed guidance as well",
+    "a manager who punishes every deviation from the expected route will quickly kill the initiative it is meant to create",
+    "does not settle who holds formal authority or accountability; that has to be agreed separately",
+    "the back-brief costs time and is unsuitable when a decision has to be taken within minutes"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 15,
+    "max_minutes": 60
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Mission-type_tactics",
+    "https://en.wikipedia.org/wiki/Intent_(military)",
+    "https://www.strategy-business.com/article/11312a",
+    "https://www.hachette.co.uk/titles/stephen-bungay/the-art-of-action/9781529376968/",
+    "https://www.cfl.dk/en/blog/strategy-and-execution-introduction-to-stephen-bungay/",
+    "https://apm.org.uk/blog/understanding-your-project-mission-what-to-achieve-and-why"
+  ],
+  "use_cases": [
+    "The people I give tasks to either ask me about each detail that turns out differently, or do precisely what was said even when the circumstances have obviously changed. I want them to grasp what each task is for, so they can act sensibly by themselves.",
+    "As head of department I get calls all day from staff out on site because something is not quite as described. I would like them to settle such things themselves, the way I would, instead of waiting for me.",
+    "Our project group stuck to the agreed plan for weeks while the supplier, the budget and the client's priorities had all moved on; nobody stopped to ask whether the plan still served what it was meant to achieve.",
+    "I am going on a month's leave and must leave an important piece of work with a colleague. How do I tell her what really matters about it, so she can make the calls herself rather than park everything until I am back?",
+    "My manager sends me one line by e-mail, I spend a week on it and then hear that this was not what she meant. I never learn what the result is supposed to achieve or which limits I must stay within.",
+    "The head of a municipal road maintenance crew sends gangs out each morning with a work sheet; when a burst pipe or a closed street upsets the day, they wait by the van for her to ring back rather than working out what the day's job was meant to achieve.",
+    "A head teacher passes the follow-up of a difficult disciplinary case to her deputy and wants him to know which outcome she is after and which lines must not be crossed, so he can handle surprises in the talks with the family without checking back.",
+    "Volunteers at a food bank follow the distribution instructions literally even when a delivery is late or the queue is twice as long as usual; the coordinator wants them to understand what the instructions are for so they can improvise sensibly."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 12
+  },
+  "audience": [
+    "managers who hand out assignments",
+    "project leads",
+    "heads of public offices",
+    "school leadership",
+    "anyone handing over work before an absence",
+    "volunteer coordinators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}

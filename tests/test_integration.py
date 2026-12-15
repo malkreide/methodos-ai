@@ -1013,6 +1013,30 @@ PROBES = [
         "more each year than the printers did. How do we avoid that next time we buy equipment?",
         "Total_Cost_of_Ownership",
     ),
+    (
+        "Whenever I hand out a job, my staff either phone me about every little surprise or "
+        "carry out exactly what I wrote even after it stopped making sense. How do I brief "
+        "people so they can use their own judgement?",
+        "Commanders_Intent",
+    ),
+    (
+        "Our committee has discussed the new parking rules for months and the meetings go round "
+        "in circles: people repeat the same arguments because they don't feel heard, and "
+        "afterwards no one can say which points were actually raised.",
+        "Dialogue_Mapping",
+    ),
+    (
+        "Every few years our organisation flips between running everything from headquarters "
+        "and letting each site decide for itself, and each camp only talks about what went "
+        "wrong under the other one. How do we stop going round in circles?",
+        "Polarity_Management",
+    ),
+    (
+        "Our new hires spend their first week without a working computer or access badge, "
+        "nobody shows them how things are done here, and several have resigned before their "
+        "trial period was even over.",
+        "Onboarding_Plan",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1923,6 +1947,30 @@ PROBES_DE = [
         "wir für Reparaturen, Lizenzen und Support viel mehr als gedacht. Wie vergleichen wir "
         "Angebote beim nächsten Mal richtig?",
         "Total_Cost_of_Ownership",
+    ),
+    (
+        "Meine Mitarbeitenden rufen bei jeder kleinen Abweichung an oder ziehen den Auftrag "
+        "stur durch, obwohl sich die Lage längst geändert hat. Wie erteile ich Aufträge so, "
+        "dass sie unterwegs selbst vernünftig entscheiden können?",
+        "Commanders_Intent",
+    ),
+    (
+        "Die Sitzungen zur Verkehrsberuhigung im Quartier drehen sich im Kreis: dieselben "
+        "Argumente kommen immer wieder, die Lautesten setzen sich durch, und hinterher kann "
+        "niemand sagen, welche Einwände eigentlich vorgebracht wurden.",
+        "Dialogue_Mapping",
+    ),
+    (
+        "Alle paar Jahre wird bei uns umgestellt: mal schreibt die Zentrale den Schulen fast "
+        "alles vor, dann dürfen sie wieder vieles selbst entscheiden. Jede Seite sieht nur die "
+        "Nachteile der anderen, und wir streiten jedes Mal neu, wer recht hat.",
+        "Polarity_Management",
+    ),
+    (
+        "Neue Mitarbeitende sitzen am ersten Tag ohne Laptop und Schlüssel da, niemand zeigt "
+        "ihnen, wie bei uns was läuft, sie müssen sich alles zusammenfragen und manche kündigen "
+        "noch im ersten Jahr wieder.",
+        "Onboarding_Plan",
     ),
 ]
 

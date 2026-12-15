@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Onboarding_Plan",
+  "name": "Onboarding Plan (30-60-90 days)",
+  "category": "facilitation",
+  "use_case": "A new employee finds no laptop, accounts or desk ready, has to ask around to learn how the place works, stays unsure of the role for months and may quit before probation ends. A written plan for each newcomer arranges equipment and access before arrival, names a buddy colleague, lists what the person should know and be doing after one, two and three months, and books a check-in conversation with the manager at each of those points.",
+  "strengths": [
+    "turns a newcomer's first months from luck into a sequence someone is responsible for, with dates, owners and a checklist",
+    "catches the practical failures of day one (equipment, accounts, keys, a desk) because they are arranged in the weeks before arrival",
+    "the named buddy gives the newcomer someone to ask about small and unwritten things without feeling a burden to the manager",
+    "fixed check-ins at about 30, 60 and 90 days surface confusion and doubts while they can still be fixed, well before a probation decision",
+    "the four levels (compliance, clarification, culture, connection) remind organisations that rules and forms alone do not make a newcomer feel at home",
+    "cheap: it mostly costs planning time and a few hours of the manager's and the buddy's attention"
+  ],
+  "weaknesses": [
+    "easily shrinks to a paperwork checklist that covers compliance and leaves out role clarity, culture and relationships",
+    "depends on the manager and the buddy actually keeping the dates; a plan nobody owns fails quietly",
+    "a fixed 30-60-90 rhythm can feel bureaucratic for very short contracts or very senior hires, who need a different emphasis",
+    "cannot repair a job that was misrepresented in recruitment or a team with deeper conflicts",
+    "much of the evidence on onboarding is correlational or comes from HR practitioners and vendors, so the size of the effect on turnover is uncertain"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 180,
+    "max_minutes": 960
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Onboarding",
+    "https://www.shrm.org/mena/topics-tools/news/talent-acquisition/dont-underestimate-importance-good-onboarding",
+    "https://hr.psu.edu/sites/hr/files/onboarding_buddy_manager_quick_guide.pdf",
+    "https://www.udel.edu/content/udel/en/faculty-staff/human-resources/managers-partners/departmental-onboarding",
+    "https://cardinalatwork.stanford.edu/manager-toolkit/onboard/starting-stanford-journey/onboarding-process-and-tools",
+    "https://www.gov.uk/government/publications/induction-for-early-career-teachers-england"
+  ],
+  "use_cases": [
+    "I started teaching at this school in February, in the middle of the year; I was given a class list and a room number, and it took me weeks to find out where the copier code was, which forms a school trip needs and whom to call when a pupil falls ill.",
+    "A teacher who joins us mid-year arrives to no keys, no login and no colleague assigned to show her around, because nobody had planned for her coming.",
+    "Three new teachers join my staff in August, and as head I want each one to have keys, a login and a named colleague to turn to before the first lesson, plus a short talk with me after one, two and three months.",
+    "The last four people we hired left our office during their probation period; when we asked, they said their desk was not ready, nobody had planned their first weeks and they never knew whether they were doing well.",
+    "Our new hires keep handing in their notice during probation, telling us they were never properly welcomed, set up or shown the ropes.",
+    "I am the only HR person in a firm of eighty, and I want every manager to follow the same plan for a new starter: what must be ready before arrival, what happens in the first week, who the buddy is, and when the talks at one, two and three months take place.",
+    "Our local council hires a dozen clerks a year, and whether a new one gets a proper start depends on which manager they land with: one plans the first weeks with care, the next just points to a desk.",
+    "Whoever joins us is left to sink or swim, and long after arriving they still feel like outsiders who do not know what is expected of them or whom they may ask.",
+    "Our charity's new volunteers turn up for their first shift and nobody greets them, explains the house rules or introduces them to the people they will be working with.",
+    "On a new person's first morning there is no account, no keys and no desk, and half the team did not even know someone was starting."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 4
+  },
+  "audience": [
+    "line managers",
+    "human resources",
+    "school leadership",
+    "new employees",
+    "onboarding buddies",
+    "public administration",
+    "volunteer coordinators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}
