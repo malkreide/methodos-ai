@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "Work_Sampling",
+  "name": "Work Sampling (Activity Sampling)",
+  "category": "analysis",
+  "use_case": "Nurses say that charting, documentation and hunting for supplies keep them from their patients, while the hospital management believes the opposite and both sides argue from impressions. An observer notes at many random moments over several weeks what each nurse, caseworker or clerk is doing at that instant, or people tap a category on their phone when a random signal arrives. Counted up, the snapshots show what percentage of the work goes to each kind of activity, with a stated margin of error.",
+  "strengths": [
+    "gives a percentage split of working time across activities, which ends arguments that rest on impressions and anecdotes",
+    "nobody is followed with a stopwatch all day; each observation takes a few seconds, so one observer can cover many people across a whole ward, school or service",
+    "the number of snapshots needed for a chosen precision can be calculated in advance, and the margin of error can be stated with the result",
+    "observations spread over weeks average out unusual days, so one chaotic Monday does not dominate the picture",
+    "the study can be paused and resumed without spoiling the data collected so far",
+    "repeating the same study after a change shows whether the share of time spent on, for instance, documentation has really gone down"
+  ],
+  "weaknesses": [
+    "shows how much time goes where, but not how long single tasks take, in what order they happen or how well they are done",
+    "people who know they are being observed may look busier or switch to the more visible activity; self-reported taps depend on each person's own reading of the categories and on answering promptly",
+    "the activity categories must be defined in advance and be easy to tell apart at a glance; mental work such as planning or thinking is hard to see",
+    "rare activities need very many observations before their share is reliable",
+    "if observation times are not truly random, or skip evenings, nights or particular days, the result is biased",
+    "staff can read the study as surveillance or as preparation for cuts unless its purpose and the anonymity of the data are made clear from the start"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 600,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Work_sampling",
+    "https://apo-tokyo.org/wp-content/uploads/2014/07/pmtt_010.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1069965/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4372295/"
+  ],
+  "use_cases": [
+    "On our wards the nurses say they are stuck with charting and forms when they should be with the sick. Before I ask the board for extra posts, I want an estimate of how much of a nursing shift goes to patients.",
+    "Teachers at our school complain that administration has taken over their job. Instead of arguing about it, we want an honest count of the share that admin really takes.",
+    "At the counters of our municipal service centre I would like to know what share of the clerks' work goes to helping visitors and callers and what share to filing, searching for documents and waiting for the computer system, without standing behind anyone with a stopwatch.",
+    "Our home-care nurses and social workers are mostly on their own with clients. A phone could buzz at random moments so each of them taps what they are doing right then; added up, the taps show how their work divides between clients, driving and case files.",
+    "We introduced electronic patient records and were promised much less paperwork. A year later we want to check, with the same spot checks before and after, whether the share of the day spent on records has actually fallen.",
+    "In our workshop the expensive machines and forklifts seem to stand still a large part of the day, waiting for material, an operator or repairs. We want to know what percentage of the time they are really in use.",
+    "Everyone here feels busy from morning to evening, but what percentage of a working day goes to the work we are actually here for, and what percentage to forms, searching and waiting? I want a fair estimate, not another round of opinions."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 5,
+    "max_people": 200
+  },
+  "audience": [
+    "hospital and care managers",
+    "nursing leadership",
+    "school leadership and education authorities",
+    "public service managers",
+    "operations and process improvement staff",
+    "HR and workforce planners"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-15"
+}

@@ -1048,6 +1048,11 @@ PROBES = [
         "need before the course stops losing money?",
         "Break_Even_Analysis",
     ),
+    (
+        "Our nurses say they spend half the shift on paperwork instead of patients, but we "
+        "have no real numbers on where their hours actually go.",
+        "Work_Sampling",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1993,6 +1998,12 @@ PROBES_DE = [
         "Mittagessen die Lebensmittel. Wie viele Essen müssen wir am Tag verkaufen, damit wir "
         "kein Defizit mehr machen?",
         "Break_Even_Analysis",
+    ),
+    (
+        "Die Lehrpersonen klagen, dass sie vor lauter Verwaltung kaum noch zum Unterrichten "
+        "kommen, aber wir haben keine belastbaren Zahlen, wie sich ihre Arbeitszeit wirklich "
+        "verteilt.",
+        "Work_Sampling",
     ),
 ]
 
