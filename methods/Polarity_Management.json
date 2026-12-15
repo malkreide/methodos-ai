@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Polarity_Management",
+  "name": "Polarity Management (Polarity Map)",
+  "category": "strategy",
+  "use_case": "Two things an organisation needs at the same time pull against each other, such as central direction and local freedom, common standards and room to adapt, stability and renewal, or individual and shared goals; it lurches from one to the other with each reorganisation, each camp sees only the drawbacks of the opposite side, and the argument is fought as if one side could win for good.",
+  "strengths": [
+    "names a recurring tug-of-war as an ongoing tension to manage, which ends the search for a final winner",
+    "each camp has to state the real benefits of the side it opposes, which lowers the temperature of the debate",
+    "early warning signs turn an abstract argument into things that can be observed and counted",
+    "action steps are agreed for both sides, so neither camp loses what it values most",
+    "works at many levels: a person's habits, a work group, a whole organisation or a community"
+  ],
+  "weaknesses": [
+    "applied to a question that does have a right answer, it delays a decision that should simply be made",
+    "a map that is drawn once and never reviewed changes nothing; the value lies in watching the warning signs over time",
+    "people tend to name their own side in flattering terms and the other side by its faults, which distorts the map unless the facilitator corrects it",
+    "does not settle open power struggles or personal conflicts that hide behind a debate about principles",
+    "the vocabulary of the commercial licence holder can make the method feel like a branded product rather than a plain technique"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 90,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://doi.org/10.1108/EUM0000000003846",
+    "https://www.polaritypartnerships.com/",
+    "https://strategicconsulting.wisc.edu/wp-content/uploads/2025/04/Polarities.pdf",
+    "https://aspdc.wayne.edu/docs/polarity_mapping_aspdc_2022_12_09.pdf",
+    "https://www.tias.edu/en/artikelen/rethinking-leadership-implications-of-polarity-thinking-for-performance-and-change"
+  ],
+  "use_cases": [
+    "Every couple of years the power flips: first the centre decides, then the local managers decide, then the centre again, and each camp blames the other for the last period.",
+    "The education department wants the same standards in every school, head teachers want room to decide locally, and every reform tilts towards one side until complaints tilt it back.",
+    "If I lay down firm rules, my staff feel micromanaged and stop thinking for themselves; if I loosen them, work turns disorganised and mistakes pile up, so I keep correcting in one direction and then the other.",
+    "Each new chief executive undoes the predecessor's restructuring, from one central organisation to strong independent divisions and back again, and the lessons of each phase are lost.",
+    "Should we standardise how things are done everywhere, or give people the flexibility to do it their own way? We have changed our minds on this several times and are about to change it again.",
+    "In our hospital the push for standard care pathways clashes with doctors who want to treat every patient their own way. Both sides are partly right, the argument flares up with each new guideline, and nobody has ever written down what each approach gives us.",
+    "Our company alternates between rewarding star performers and stressing shared results; each switch silences one group of critics and creates the opposite group a year or two later.",
+    "Operations wants our systems kept stable and the developers want to ship new things fast; each group describes the other's priority only by its dangers, and management sides with whoever shouted last."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit",
+    "personal"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 40
+  },
+  "audience": [
+    "executive leadership",
+    "boards",
+    "school authorities and school leadership",
+    "public administration",
+    "hospital management",
+    "HR and organisational development",
+    "union and staff representatives"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}

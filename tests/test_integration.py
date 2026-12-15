@@ -1025,6 +1025,12 @@ PROBES = [
         "afterwards no one can say which points were actually raised.",
         "Dialogue_Mapping",
     ),
+    (
+        "Every few years our organisation flips between running everything from headquarters "
+        "and letting each site decide for itself, and each camp only talks about what went "
+        "wrong under the other one. How do we stop going round in circles?",
+        "Polarity_Management",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1947,6 +1953,12 @@ PROBES_DE = [
         "Argumente kommen immer wieder, die Lautesten setzen sich durch, und hinterher kann "
         "niemand sagen, welche Einwände eigentlich vorgebracht wurden.",
         "Dialogue_Mapping",
+    ),
+    (
+        "Alle paar Jahre wird bei uns umgestellt: mal schreibt die Zentrale den Schulen fast "
+        "alles vor, dann dürfen sie wieder vieles selbst entscheiden. Jede Seite sieht nur die "
+        "Nachteile der anderen, und wir streiten jedes Mal neu, wer recht hat.",
+        "Polarity_Management",
     ),
 ]
 
