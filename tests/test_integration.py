@@ -1031,6 +1031,12 @@ PROBES = [
         "wrong under the other one. How do we stop going round in circles?",
         "Polarity_Management",
     ),
+    (
+        "Our new hires spend their first week without a working computer or access badge, "
+        "nobody shows them how things are done here, and several have resigned before their "
+        "trial period was even over.",
+        "Onboarding_Plan",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1959,6 +1965,12 @@ PROBES_DE = [
         "alles vor, dann dürfen sie wieder vieles selbst entscheiden. Jede Seite sieht nur die "
         "Nachteile der anderen, und wir streiten jedes Mal neu, wer recht hat.",
         "Polarity_Management",
+    ),
+    (
+        "Neue Mitarbeitende sitzen am ersten Tag ohne Laptop und Schlüssel da, niemand zeigt "
+        "ihnen, wie bei uns was läuft, sie müssen sich alles zusammenfragen und manche kündigen "
+        "noch im ersten Jahr wieder.",
+        "Onboarding_Plan",
     ),
 ]
 
