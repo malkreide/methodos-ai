@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "Sociocratic_Election",
+  "name": "Sociocratic Election",
+  "category": "decision-making",
+  "use_case": "We have to give a role to one of our members, such as chairing our meetings, representing us in another body or coordinating a piece of work, and an ordinary vote would reward whoever stands and canvasses for it while capable people who would never nominate themselves are not even considered. The group first agrees what the role involves and for how long, every member writes down whom they would choose and then says why, people may switch after hearing each other's reasons, and the person put forward takes the role only once nobody, the nominee included, has a reasoned objection.",
+  "strengths": [
+    "nobody has to stand as a candidate or canvass, so capable members who would never put themselves forward are still considered",
+    "the choice rests on reasons tied to an agreed description of the role rather than on popularity or a head count",
+    "hearing everyone's reasons before deciding often surfaces a fit nobody had in mind at the start",
+    "there are no winners and losers among declared candidates, which spares relationships in small groups",
+    "the person chosen hears in public why the group trusts them with the role, and gives their own consent last",
+    "a fixed term agreed at the start makes it normal to rotate the role and lowers the stakes of the choice"
+  ],
+  "weaknesses": [
+    "hearing your name argued for and against in front of colleagues is uncomfortable for some, and the facilitator must keep reasons about the role, not the person's character",
+    "open nominations and reasons give no secrecy, so members who fear the reaction of others may name the safe choice",
+    "the facilitator's choice of whom to put forward carries weight; a biased or inexperienced facilitator can steer the result",
+    "takes longer than a show of hands, especially in groups larger than about fifteen",
+    "statutes of associations, works councils or public bodies may prescribe a secret ballot, in which case it can only prepare a nomination, not replace the formal election",
+    "if the role is not described first, the reasons drift into general liking and the process loses its point"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 20,
+    "max_minutes": 60
+  },
+  "references": [
+    "https://patterns.sociocracy30.org/role-selection.html",
+    "https://sociocracy.info/the-sociocratic-election-process",
+    "https://github.com/ParticipatoryOrgs/Dynamic-Governance-Collection/blob/master/Foundations-Of-Sociocracy--Training-Reference-Manual.md",
+    "https://www.strategy-business.com/article/06314",
+    "https://en.wikipedia.org/wiki/Sociocracy"
+  ],
+  "use_cases": [
+    "Our association needs a new treasurer and secretary, nobody puts their name forward, and in the end we always accept the first person who reluctantly says yes just to end the awkward silence.",
+    "Each year our class has to send two pupils to the student council, and it always comes down to who has the most friends rather than who would actually speak up for the class.",
+    "A municipal advisory commission must name one of its members to sit on a regional body, and a secret ballot between two declared candidates would divide the commission for the rest of its term.",
+    "In our housing cooperative the same few people end up on the board year after year because they are the only ones who stand, while members who would do it well are never asked.",
+    "We want to decide who will run our weekly meetings for the next six months by looking at what the job needs, instead of simply asking who would like to do it.",
+    "When our teachers pick a delegate for the cantonal teachers' assembly, the contest between two colleagues leaves the one who lost feeling rejected and half the teachers feeling the delegate does not speak for them.",
+    "Our self-organised working group has to send someone to the monthly meeting with the other groups, and we have never agreed who it should be or how to choose fairly.",
+    "The parents' council is looking for a new chair, no one offers, and after last year's run-off between two fathers we never want a head-to-head vote again.",
+    "We have to elect someone, but nobody wants to run as a candidate, and a vote that produces a winner and a loser would do more harm than good in a group this small."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 20
+  },
+  "audience": [
+    "associations and clubs",
+    "cooperatives and housing cooperatives",
+    "self-organising teams and circles",
+    "school staff and student councils",
+    "committees and advisory commissions",
+    "facilitators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-15"
+}

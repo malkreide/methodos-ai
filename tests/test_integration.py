@@ -1037,6 +1037,27 @@ PROBES = [
         "trial period was even over.",
         "Onboarding_Plan",
     ),
+    (
+        "We need someone to chair our working group for the next two years, and I don't want "
+        "it to become a popularity contest where only the loudest people put themselves forward.",
+        "Sociocratic_Election",
+    ),
+    (
+        "We rent the hall and pay the coach the same amount however many people sign up, "
+        "and every participant also costs us a little for materials. How many people do we "
+        "need before the course stops losing money?",
+        "Break_Even_Analysis",
+    ),
+    (
+        "Our nurses say they spend half the shift on paperwork instead of patients, but we "
+        "have no real numbers on where their hours actually go.",
+        "Work_Sampling",
+    ),
+    (
+        "Two reviewers on our funding panel can give the very same application wildly "
+        "different scores, and applicants keep asking what we actually expect from them.",
+        "Scoring_Rubric",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1971,6 +1992,29 @@ PROBES_DE = [
         "ihnen, wie bei uns was läuft, sie müssen sich alles zusammenfragen und manche kündigen "
         "noch im ersten Jahr wieder.",
         "Onboarding_Plan",
+    ),
+    (
+        "Wir müssen eine neue Vertretung für den Elternrat bestimmen, aber niemand will sich "
+        "selbst aufstellen und eine Kampfwahl wollen wir auch nicht.",
+        "Sociocratic_Election",
+    ),
+    (
+        "Die Schulkantine zahlt Personal und Miete jeden Monat gleich, dazu kommen pro "
+        "Mittagessen die Lebensmittel. Wie viele Essen müssen wir am Tag verkaufen, damit wir "
+        "kein Defizit mehr machen?",
+        "Break_Even_Analysis",
+    ),
+    (
+        "Die Lehrpersonen klagen, dass sie vor lauter Verwaltung kaum noch zum Unterrichten "
+        "kommen, aber wir haben keine belastbaren Zahlen, wie sich ihre Arbeitszeit wirklich "
+        "verteilt.",
+        "Work_Sampling",
+    ),
+    (
+        "Bei den Vorträgen geben meine Kollegin und ich für dieselbe Leistung völlig "
+        "unterschiedliche Punkte, und die Klasse weiss nicht, was eine gute Präsentation "
+        "ausmacht.",
+        "Scoring_Rubric",
     ),
 ]
 

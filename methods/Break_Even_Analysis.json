@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "Break_Even_Analysis",
+  "name": "Break-Even Analysis",
+  "category": "analysis",
+  "use_case": "Some costs of a course, a canteen or a public service are due whatever happens, such as rent, wages, insurance or a licence, and others come with every participant, ticket, meal or item, and nobody has worked out the number of units, and the price, at which the income covers all of it. Break-even analysis separates the two kinds of cost, subtracts the cost of one unit from its price to see how much each unit contributes towards the fixed costs, and divides the fixed costs by that contribution. The result is the number of units, participants or months at which the income equals the costs; recalculating with another price, a cheaper venue or a subsidy shows at once how that threshold moves.",
+  "strengths": [
+    "needs only three figures (the costs that stay the same, the cost of one more unit and the price) and a calculator or a spreadsheet",
+    "gives one plain number, such as 18 participants or 140 lunches a day, that non-specialists can discuss and check against experience",
+    "shows immediately what a cheaper fee, a rent increase, a sponsor or a grant would do to the number needed",
+    "makes visible when an offer can never cover its costs because each sale brings in less than it costs",
+    "the same sheet works for a single course, a monthly service or a whole season"
+  ],
+  "weaknesses": [
+    "says how many must be sold, not how many will actually come; demand has to be judged separately",
+    "assumes the price and the cost per unit stay the same at every volume, which ignores discounts, extra staff beyond a certain size and capacity limits",
+    "the split into fixed and per-unit costs is often a judgement call, and costs borne by other budgets are easily left out",
+    "one number hides the risk: an offer that breaks even at 95 percent of capacity is far more fragile than one that does so at 50 percent",
+    "with several offers or price categories at once it needs an assumed mix, and the result shifts when the mix does",
+    "covering costs is a financial threshold only; it does not say whether the offer is worth providing for other reasons"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": { "min_minutes": 30, "max_minutes": 180 },
+  "references": [
+    "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+    "https://openstax.org/books/principles-managerial-accounting/pages/3-3-perform-break-even-sensitivity-analysis-for-a-single-product-under-changing-business-situations",
+    "https://en.wikipedia.org/wiki/Break-even_(economics)",
+    "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs"
+  ],
+  "use_cases": [
+    "Our sports club loses money on its courses. Hall rent and the trainer are paid regardless of attendance, and each participant needs materials on top. How many participants must enrol for the fees to cover everything, and what if we charged less?",
+    "The school canteen ends every term in the red and the school tops it up from other funds. Cooks' wages and the kitchen lease do not change with the number of lunches, the ingredients do: at what price per lunch and how many lunches a day would it carry itself?",
+    "A municipality wants its evening childcare to be financed from the fee charged per evening: how many children a month does that take to cover staff and rooms, and how large a subsidy would make up the shortfall?",
+    "I am going self-employed as a fitness instructor. Studio rent and insurance cost me a fixed sum every month whatever happens. How many classes a month, each with how many participants, before I earn anything at all?",
+    "Next year the rent for our premises rises by a fifth. How many more customers would we need to stay out of the red, or how much would our fee have to go up instead?",
+    "We are opening a small shop and the fit-out, the first stock and the opening months cost money up front. After how many months of sales at the expected level will we have earned that back?",
+    "A course, a canteen or a paid service costs us money month after month. From how many participants, lunches or users onward would it cover its own costs?",
+    "We want to make the membership fee cheaper to win more members. How many more members would we need for the lower fee to still cover the club's running costs?"
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit",
+    "personal"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": { "min_people": 1, "max_people": 6 },
+  "audience": [
+    "club boards and treasurers",
+    "school administration",
+    "canteen and catering managers",
+    "municipal services",
+    "nonprofit organisers",
+    "course providers",
+    "small business owners",
+    "self-employed people"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-15"
+}
