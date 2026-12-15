@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "Scoring_Rubric",
+  "name": "Scoring Rubric (Analytic Rubric)",
+  "category": "analysis",
+  "use_case": "Several assessors score the same kind of work, such as essays, talks, funding requests or the quality part of tender bids, and the scores depend more on the assessor than on the work: one is strict, another lenient, each looks at different things, and those being assessed find out only afterwards what counted. The assessors agree a few criteria, describe for each what the work shows at every level from weak to excellent in a table, hand it out beforehand, practise on a handful of real pieces until their scores line up, and then score each criterion separately.",
+  "strengths": [
+    "makes the standard visible before the work is done, so the people being assessed can aim at it instead of guessing what the assessor likes",
+    "scoring each criterion against a written description narrows the spread between strict and lenient assessors, especially once they have practised on the same pieces",
+    "a scored table shows exactly where a piece was strong and where it fell short, which is more useful to its author than a single overall figure",
+    "a decision can be explained afterwards, criterion by criterion, to someone who asks how their result came about",
+    "the same table can be used for self-assessment and peer assessment before the final judgement",
+    "once built, it can be reused for the same kind of task year after year and refined from experience"
+  ],
+  "weaknesses": [
+    "writing level descriptions that really distinguish weak from adequate from excellent work takes time and usually several drafts",
+    "vague descriptors such as 'good' or 'thorough' simply move the disagreement into the table; the gain depends on concrete wording",
+    "criteria that count surface features (length, number of sources, a required heading) steer effort towards ticking boxes rather than quality",
+    "a fixed set of criteria can undervalue unusual work that succeeds in a way nobody foresaw",
+    "assessors drift apart again over time unless they recheck their judgements on shared pieces now and then",
+    "it supports the judgement of competent assessors; it cannot replace knowing the subject"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 90,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://www.frontiersin.org/articles/10.3389/feduc.2018.00022/full",
+    "https://www.ascd.org/el/articles/using-rubrics-to-promote-thinking-and-learning",
+    "https://www.ascd.org/books/how-to-create-and-use-rubrics-for-formative-assessment-and-grading",
+    "https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html",
+    "https://www.scu.edu/provost/institutional-effectiveness/assessment/doing-assessment/using-rubrics/",
+    "https://effectiveness.syr.edu/assessment/assessment-resources/rubric-library/norming-rubrics/"
+  ],
+  "use_cases": [
+    "Whether an essay comes out well depends on which colleague marks it: one is known to be tough, another lenient, and the same text would have scored higher next door.",
+    "People hand in their work with no idea what a really strong piece would look like, and when they get it back, comments like 'needs more depth' do not tell them what to change next time.",
+    "Our foundation receives dozens of requests for small grants every round. Each board member rates them on a gut-feeling scale of one to ten, and organisations we turn down want to know which part of their request fell short.",
+    "In a public procurement the evaluation committee has to award points for the quality part of each tender, and we must be able to show a bidder who complains exactly how every point was arrived at.",
+    "Before we start assessing a pile of pieces, I want the three of us to score the same handful separately, compare, and settle what each level really means, so we do not drift apart halfway through.",
+    "Zwei von uns lesen denselben Aufsatz und vergeben ganz verschiedene Punktzahlen; wir möchten gemeinsam festlegen, was für jede Stufe im Text zu sehen sein muss.",
+    "Unsere Lehrpersonen bewerten Referate ganz unterschiedlich: was bei der einen eine Bestleistung ist, gilt beim anderen als knapp genügend, und niemand kann den Jugendlichen vorher sagen, was ein überzeugender Auftritt braucht."
+  ],
+  "contexts": [
+    "education",
+    "public-sector",
+    "nonprofit",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 12
+  },
+  "audience": [
+    "teachers and teaching teams",
+    "lecturers and examiners",
+    "grant and funding committees",
+    "procurement evaluation panels",
+    "trainers and course leaders",
+    "jury and award panels"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-15"
+}

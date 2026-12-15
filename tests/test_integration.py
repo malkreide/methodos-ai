@@ -1053,6 +1053,11 @@ PROBES = [
         "have no real numbers on where their hours actually go.",
         "Work_Sampling",
     ),
+    (
+        "Two reviewers on our funding panel can give the very same application wildly "
+        "different scores, and applicants keep asking what we actually expect from them.",
+        "Scoring_Rubric",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2004,6 +2009,12 @@ PROBES_DE = [
         "kommen, aber wir haben keine belastbaren Zahlen, wie sich ihre Arbeitszeit wirklich "
         "verteilt.",
         "Work_Sampling",
+    ),
+    (
+        "Bei den Vorträgen geben meine Kollegin und ich für dieselbe Leistung völlig "
+        "unterschiedliche Punkte, und die Klasse weiss nicht, was eine gute Präsentation "
+        "ausmacht.",
+        "Scoring_Rubric",
     ),
 ]
 
