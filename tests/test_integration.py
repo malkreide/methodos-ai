@@ -1019,6 +1019,12 @@ PROBES = [
         "people so they can use their own judgement?",
         "Commanders_Intent",
     ),
+    (
+        "Our committee has discussed the new parking rules for months and the meetings go round "
+        "in circles: people repeat the same arguments because they don't feel heard, and "
+        "afterwards no one can say which points were actually raised.",
+        "Dialogue_Mapping",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1935,6 +1941,12 @@ PROBES_DE = [
         "stur durch, obwohl sich die Lage längst geändert hat. Wie erteile ich Aufträge so, "
         "dass sie unterwegs selbst vernünftig entscheiden können?",
         "Commanders_Intent",
+    ),
+    (
+        "Die Sitzungen zur Verkehrsberuhigung im Quartier drehen sich im Kreis: dieselben "
+        "Argumente kommen immer wieder, die Lautesten setzen sich durch, und hinterher kann "
+        "niemand sagen, welche Einwände eigentlich vorgebracht wurden.",
+        "Dialogue_Mapping",
     ),
 ]
 

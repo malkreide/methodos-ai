@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Dialogue_Mapping",
+  "name": "Dialogue Mapping (IBIS issue mapping)",
+  "category": "facilitation",
+  "use_case": "Long meetings on a plan or policy that affects many stakeholders make no headway: speakers repeat their case because they doubt it registered, and points go missing. A facilitator types the discussion live onto a projected screen as a branching map of questions, possible answers and the arguments on each answer, checking every entry with its speaker, so the map remains as the record of the meeting.",
+  "strengths": [
+    "a speaker who sees their point written up, in words they have confirmed, usually stops repeating it, so the same exchange is not replayed",
+    "every contribution gets one entry regardless of who made it or how loudly, which gives quieter participants the same visible weight as dominant ones",
+    "structuring talk as questions, possible answers and arguments for and against shows where people actually disagree and where they are merely talking past each other",
+    "does not require the group to agree on an agenda or a problem definition first, which suits questions where the framing itself is disputed",
+    "the finished map is a record of the reasoning, not just the outcome, and can be reopened at the next meeting instead of starting over",
+    "needs little equipment: a projector or shared screen and any tool that can draw linked boxes, or a whiteboard"
+  ],
+  "weaknesses": [
+    "stands or falls with the person at the keyboard: translating fast, messy talk into questions, answers and arguments in real time takes practice, and a clumsy mapper slows the meeting down",
+    "the mapper must stay neutral; a facilitator who also chairs or has a stake in the outcome will be suspected of shaping the map",
+    "it builds shared understanding, not a decision; a separate step is still needed to choose between the options on the map",
+    "large maps become hard to read on screen, and people who were not in the room often find them cryptic without a walk-through",
+    "evidence for its benefits comes mainly from the originator's and practitioners' case reports rather than controlled studies"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 180
+  },
+  "references": [
+    "https://cognexus.org/id17.htm",
+    "https://www.cognexus.org/wpf/wickedproblems.pdf",
+    "https://en.wikipedia.org/wiki/Issue-based_information_system",
+    "https://doi.org/10.1007/BF01405730",
+    "https://www.mindtools.com/aem0r12/dialog-mapping/"
+  ],
+  "use_cases": [
+    "Our committee has gone over the funding question for months; at every session each member makes the same case again, convinced that no one has listened to it.",
+    "Our residents' meetings about traffic in the neighbourhood are shouting matches: people make the same arguments every time because they believe nobody has listened, and the loudest win.",
+    "Whenever our board debates the new data-sharing policy, the arguments are always the same, the most forceful people carry the day, and the objections of the others have been forgotten by the time we meet again.",
+    "As the board secretary I am meant to minute heated discussions, but while people argue back and forth I cannot keep track of who objected to what and on which grounds; I would rather the arguments were typed up on the wall screen as they are spoken, so the speakers can correct them on the spot.",
+    "My project on the future of the town's swimming pool has residents, clubs, schools and the finance department arguing past one another; each answer raises a further question, and nobody can see the whole argument any more.",
+    "In our parish council a few confident speakers dominate every discussion, the objections of quieter members are talked over and vanish, and those members have started to stay away.",
+    "A school's teaching staff has argued for a year about introducing mixed-age classes; colleagues repeat their positions at each conference and no one could list the reasons that have been raised for and against."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 25
+  },
+  "audience": [
+    "boards and committees",
+    "project and programme leads",
+    "public administration",
+    "school leadership",
+    "facilitators and minute-takers",
+    "councils and associations"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-14"
+}
