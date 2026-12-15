@@ -1037,6 +1037,11 @@ PROBES = [
         "trial period was even over.",
         "Onboarding_Plan",
     ),
+    (
+        "We need someone to chair our working group for the next two years, and I don't want "
+        "it to become a popularity contest where only the loudest people put themselves forward.",
+        "Sociocratic_Election",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1971,6 +1976,11 @@ PROBES_DE = [
         "ihnen, wie bei uns was läuft, sie müssen sich alles zusammenfragen und manche kündigen "
         "noch im ersten Jahr wieder.",
         "Onboarding_Plan",
+    ),
+    (
+        "Wir müssen eine neue Vertretung für den Elternrat bestimmen, aber niemand will sich "
+        "selbst aufstellen und eine Kampfwahl wollen wir auch nicht.",
+        "Sociocratic_Election",
     ),
 ]
 
