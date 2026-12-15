@@ -1042,6 +1042,12 @@ PROBES = [
         "it to become a popularity contest where only the loudest people put themselves forward.",
         "Sociocratic_Election",
     ),
+    (
+        "We rent the hall and pay the coach the same amount however many people sign up, "
+        "and every participant also costs us a little for materials. How many people do we "
+        "need before the course stops losing money?",
+        "Break_Even_Analysis",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -1981,6 +1987,12 @@ PROBES_DE = [
         "Wir müssen eine neue Vertretung für den Elternrat bestimmen, aber niemand will sich "
         "selbst aufstellen und eine Kampfwahl wollen wir auch nicht.",
         "Sociocratic_Election",
+    ),
+    (
+        "Die Schulkantine zahlt Personal und Miete jeden Monat gleich, dazu kommen pro "
+        "Mittagessen die Lebensmittel. Wie viele Essen müssen wir am Tag verkaufen, damit wir "
+        "kein Defizit mehr machen?",
+        "Break_Even_Analysis",
     ),
 ]
 
