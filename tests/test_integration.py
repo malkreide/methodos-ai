@@ -1065,6 +1065,12 @@ PROBES = [
         "officer.",
         "Data_Protection_Impact_Assessment",
     ),
+    (
+        "Our two schools are merging next summer and last time the teachers read about the "
+        "change in the local paper before we had told them ourselves. How do we make sure "
+        "every group hears it from us, in the right order?",
+        "Communication_Plan",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2029,6 +2035,13 @@ PROBES_DE = [
         "Betroffenen schiefgehen könnte, wie schlimm das wäre und wie wir sie schützen, und "
         "das schriftlich für die Datenschutzbeauftragte festhalten.",
         "Data_Protection_Impact_Assessment",
+    ),
+    (
+        "Ab Januar ändern sich die Öffnungszeiten unserer Verwaltung, und beim letzten Mal "
+        "haben die Mitarbeitenden es von den Kundinnen erfahren statt von uns. Wie stellen "
+        "wir sicher, dass jede betroffene Gruppe rechtzeitig und auf dem passenden Weg "
+        "informiert wird?",
+        "Communication_Plan",
     ),
 ]
 
