@@ -1071,6 +1071,12 @@ PROBES = [
         "every group hears it from us, in the right order?",
         "Communication_Plan",
     ),
+    (
+        "A blind father told us his screen reader gets stuck halfway through our online school "
+        "registration, and our videos have no subtitles for deaf parents. How do we track down "
+        "every place where our website shuts out people with disabilities?",
+        "Accessibility_Audit",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2042,6 +2048,13 @@ PROBES_DE = [
         "wir sicher, dass jede betroffene Gruppe rechtzeitig und auf dem passenden Weg "
         "informiert wird?",
         "Communication_Plan",
+    ),
+    (
+        "Eine sehbehinderte Mutter kommt mit ihrem Vorleseprogramm nicht durch unser "
+        "Online-Formular für die Kita-Anmeldung, und der hellgraue Text auf weissem Hintergrund "
+        "ist für viele kaum lesbar. Wie finden wir heraus, wo unsere Website Menschen mit "
+        "Behinderung überall aussperrt?",
+        "Accessibility_Audit",
     ),
 ]
 

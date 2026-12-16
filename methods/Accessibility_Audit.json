@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "Accessibility_Audit",
+  "name": "Accessibility Audit (WCAG)",
+  "category": "analysis",
+  "use_case": "A website, online form, app, PDF document or video cannot be used by some people with disabilities: a blind person's screen reader cannot reach the fields or buttons, pale text on a light background is unreadable for people with weak eyesight, videos have no captions for deaf viewers, the page falls apart when enlarged, or controls only react to a mouse. Complaints arrive one by one, and often the law also requires public bodies to meet a recognised standard. The organisation wants to find these obstacles systematically on a representative set of pages and tasks, checking them against the WCAG success criteria with automated tools, manual keyboard, zoom, contrast and screen-reader checks and ideally sessions with disabled users, then rate the findings, fix the worst first and check again.",
+  "strengths": [
+    "turns scattered complaints into a complete, prioritised list of obstacles tied to a recognised international standard (WCAG 2.x)",
+    "combines fast automated scans with the manual checks that catch what tools cannot judge, such as meaningful image descriptions or a logical keyboard order",
+    "a representative sample of pages and complete tasks keeps the effort manageable even for large websites",
+    "the report gives developers, editors and suppliers concrete, testable fixes rather than general advice",
+    "provides the evidence public bodies need for the accessibility statement and monitoring that many laws require",
+    "fixes for keyboard use, contrast, captions and clear structure also help older people, people on small screens and anyone in a noisy or bright place"
+  ],
+  "weaknesses": [
+    "automated tools find only a minority of the problems; an audit that stops at a scan gives false reassurance",
+    "the manual checks need people who know the criteria and how assistive technology behaves, which small organisations often have to buy in",
+    "a sample can miss barriers on pages that were not checked, so it supports but does not prove a conformance claim for the whole site",
+    "meeting every success criterion does not guarantee that disabled people can complete their tasks; sessions with real users remain necessary",
+    "a one-off audit ages quickly as new pages, documents and features are published without the same checks",
+    "the findings list can be long and technical; without an owner and a fixing budget it ends up in a drawer"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 480,
+    "max_minutes": 2400
+  },
+  "references": [
+    "https://www.w3.org/TR/WCAG22/",
+    "https://www.w3.org/TR/WCAG-EM/",
+    "https://www.w3.org/WAI/test-evaluate/preliminary/",
+    "https://www.w3.org/WAI/test-evaluate/involving-users/",
+    "https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility",
+    "https://en.wikipedia.org/wiki/Web_Accessibility_Directive",
+    "https://en.wikipedia.org/wiki/Web_accessibility",
+    "https://de.wikipedia.org/wiki/Barrierefreies_Internet"
+  ],
+  "use_cases": [
+    "A blind mother wrote to us that her screen reader announces every box on our childcare sign-up page only as 'edit text', so she cannot tell what to type where and has to ask a neighbour to fill it in for her.",
+    "The videos on our school website have no captions, our leaflets are scanned PDFs that are just pictures of text, and the light grey writing is hard to read for anyone with poor eyesight. We want to go through all of it properly instead of patching one complaint at a time.",
+    "A colleague who cannot hold a mouse since a stroke is stuck in our staff portal: the menus only open when you hover over them, the tab key jumps around the page at random and you cannot see where you are.",
+    "As a public body we must publish a statement on how far our website and app meet the legal accessibility requirements, but we have never checked them against WCAG and cannot say which pages fail.",
+    "A partially sighted student zooms the learning platform to 200 percent to read it, and then text overlaps, gets cut off and the submit button disappears off the screen.",
+    "Disability organisations tell us our online appointment booking cannot be used by people who rely on screen magnifiers, voice control or switch devices; before the relaunch we want the whole booking path checked, ideally with disabled testers.",
+    "We fixed a few things after complaints, but we cannot say how usable our site is overall for people with impaired sight, hearing or movement, which parts are the worst and what we should repair first."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "remote",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 6
+  },
+  "audience": [
+    "web and digital teams",
+    "web editors and communications staff",
+    "IT and procurement in public administration",
+    "school and university IT",
+    "accessibility or equality officers",
+    "developers and external suppliers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-16"
+}
