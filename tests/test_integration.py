@@ -1077,6 +1077,12 @@ PROBES = [
         "every place where our website shuts out people with disabilities?",
         "Accessibility_Audit",
     ),
+    (
+        "Our school has a written procedure for when a pupil goes missing on an outing, but it "
+        "sits in a folder and nobody has ever walked through it. Would the staff actually know "
+        "who calls whom and what to do in the first ten minutes?",
+        "Tabletop_Exercise",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2055,6 +2061,12 @@ PROBES_DE = [
         "ist für viele kaum lesbar. Wie finden wir heraus, wo unsere Website Menschen mit "
         "Behinderung überall aussperrt?",
         "Accessibility_Audit",
+    ),
+    (
+        "Wir haben einen Ablauf für den Fall, dass ein Hackerangriff alle Computer lahmlegt, "
+        "aber er wurde nie geübt. Ich möchte mit den Verantwortlichen einmal durchspielen, ob "
+        "jeder weiss, was er in der ersten Stunde tun muss.",
+        "Tabletop_Exercise",
     ),
 ]
 

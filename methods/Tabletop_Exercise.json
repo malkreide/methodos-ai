@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "Tabletop_Exercise",
+  "name": "Tabletop Exercise",
+  "category": "facilitation",
+  "use_case": "An organisation has a written procedure for an emergency, such as a missing child, a cyber attack that locks every computer, a heatwave or a threat of violence against a school, but the people named in it have never practised it together, and it is unclear whether they would know their part, whom to alert and what to decide first. A facilitator takes them around a table through an invented but realistic incident, releasing new developments at set clock times; each person says what they would do and decide at that moment, gaps and contradictions in the procedure are written down, and a debrief turns them into concrete changes to the plan, the contact lists and the training.",
+  "strengths": [
+    "cheap and safe: nothing is switched off, nobody is evacuated, and mistakes cost nothing",
+    "shows quickly whether people know their own role and those of the others, and whether the plan names someone for every decision",
+    "brings together people who would only meet during a real emergency, so they know each other's faces and phone numbers beforehand",
+    "the same scenario can be rerun after the plan is fixed, which shows whether the changes work",
+    "can be scaled from a one-hour session for a school leadership team to a full day for several agencies"
+  ],
+  "weaknesses": [
+    "talking through an action is not doing it: a call list that looks fine at the table may still fail when the phone actually rings",
+    "participants can describe the ideal response rather than what they would really do under stress, especially with their superiors in the room",
+    "a scenario that is too dramatic or too fanciful invites people to argue with the story instead of testing the plan",
+    "the findings are worthless unless someone owns the changes and the plan is actually updated afterwards",
+    "needs a facilitator who knows the procedure well enough to probe vague answers"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://csrc.nist.gov/pubs/sp/800/84/final",
+    "https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep",
+    "https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages",
+    "https://www.who.int/publications/i/item/WHO-WHE-CPI-2017.10"
+  ],
+  "use_cases": [
+    "We wrote a crisis plan and named a crisis team, but those people have never once sat together and played through an incident; I want to find out where the plan is vague or wrong before something real happens.",
+    "A girl has not come back from the lunch break and her teacher cannot find her anywhere on the premises. Our school has rules for this, but would the teacher, the secretary and the head really know in which order to search, ring the parents and alert the police?",
+    "If ransomware locked our servers early on a Monday, who would decide whether to unplug the network and whom to tell first? Management and IT should practise those decisions on an invented attack, with nothing really broken.",
+    "Someone rings our reception and says a weapon will be brought to school tomorrow. Would the person answering know what to ask and note down, and would the head know whom to inform and whether to close the building? We want to try it with a pretend call first.",
+    "Our municipality has an emergency plan for a long power cut after a storm. Before winter the mayor wants its emergency staff to play out an invented blackout over three days, with news arriving piece by piece, and see what each of them would order.",
+    "Our town's extreme-heat plan says who checks on old people living alone, who opens cool rooms and who warns the schools. Before the first hot spell, the department heads should play out an imagined scorching week, day after day, and see where it would break down.",
+    "A care home has a fire and evacuation procedure every employee signed, but it was never tried as a group; the manager wants staff to talk through a fire at three in the morning, with only two carers on duty, minute by minute.",
+    "Our emergency manual was updated after an audit, yet I doubt anyone would remember a word of it on the day. How can we check, without waiting for the real thing, whether people would act as it says?"
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "business",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 4,
+    "max_people": 25
+  },
+  "audience": [
+    "school leadership and school administration",
+    "crisis and emergency teams",
+    "municipal administration and civil protection",
+    "IT and information security teams",
+    "health and care providers",
+    "senior management"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-16"
+}
