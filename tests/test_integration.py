@@ -1058,6 +1058,13 @@ PROBES = [
         "different scores, and applicants keep asking what we actually expect from them.",
         "Scoring_Rubric",
     ),
+    (
+        "Our school wants to introduce a learning app that records how each pupil is doing, "
+        "and before we sign up we need to work out what could go wrong for the children with "
+        "their information and what protections we put in place, written up for our privacy "
+        "officer.",
+        "Data_Protection_Impact_Assessment",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2015,6 +2022,13 @@ PROBES_DE = [
         "unterschiedliche Punkte, und die Klasse weiss nicht, was eine gute Präsentation "
         "ausmacht.",
         "Scoring_Rubric",
+    ),
+    (
+        "Unser Amt will ein neues Programm einführen, in dem Angaben über Bürgerinnen und "
+        "Bürger gespeichert werden. Bevor es losgeht, müssen wir klären, was für die "
+        "Betroffenen schiefgehen könnte, wie schlimm das wäre und wie wir sie schützen, und "
+        "das schriftlich für die Datenschutzbeauftragte festhalten.",
+        "Data_Protection_Impact_Assessment",
     ),
 ]
 
