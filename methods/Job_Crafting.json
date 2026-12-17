@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "Job_Crafting",
+  "name": "Job Crafting",
+  "category": "change-management",
+  "use_case": "A person feels worn down by a job that has stopped fitting them, but does not want to leave it. They map the tasks, contacts and purpose of their own job, compare them with their strengths and passions, and reshape the role from within by adjusting tasks, relationships and the way they see their work, ideally with their manager's agreement.",
+  "strengths": [
+    "starts from the job a person already has, so it can help where a transfer, a promotion or a new hire is not on offer",
+    "covers three levers at once: the tasks themselves, the working relationships and the way a person understands the purpose of their work",
+    "the before-and-after sketch gives an employee something concrete to show a manager, instead of a vague wish to have a different job",
+    "cheap to run: a worksheet, an hour of reflection and a follow-up conversation are enough to begin",
+    "workshop studies report small to moderate gains in engagement and in how colleagues and managers rate a person's effectiveness some weeks later"
+  ],
+  "weaknesses": [
+    "cannot fix a job that is overloaded by design; when the workload or staffing is the problem, crafting asks the individual to absorb what the organisation should change",
+    "a change that suits one person can shift unwanted tasks onto colleagues or drift away from what the organisation needs, so it has to be discussed openly",
+    "depends on some room to manoeuvre; in tightly regulated or closely supervised roles the task lever may be very narrow",
+    "people who are already exhausted may lack the energy to start, and a manager who reads the exercise as a complaint can make things worse",
+    "the evidence comes mostly from short workshops and quasi-experiments; effects are modest and long-term results are less well studied"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Job_crafting",
+    "https://ggia.berkeley.edu/practice/job_crafting",
+    "https://www.gsb.stanford.edu/insights/should-employees-design-their-own-jobs",
+    "https://www.gsb.stanford.edu/faculty-research/publications/job-crafting-meaningful-work",
+    "https://doi.org/10.4102/sajip.v36i2.841",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9857908/",
+    "https://theconversation.com/our-research-shows-how-job-crafting-can-help-teachers-manage-and-enjoy-their-stressful-work-200087"
+  ],
+  "use_cases": [
+    "Over the years the part of my work I'm good at and care about has been pushed aside by chores that wear me down; rather than resign, I want to redesign the role I have.",
+    "I'd happily stay for years if I had more say over what my days are made of: fewer of the chores that wear me out, more of the things that give me energy.",
+    "A teacher with many years in the classroom has lost sight of why she chose the profession under all the marking and report writing; she wants to bring more of her love of music and project work into the post she already holds.",
+    "The administrator at our primary school has collected so many odd jobs that the work she was hired for and is good at gets squeezed; she and the head want to sit down and redraw her duties.",
+    "A long-serving case officer in a municipal department seems flat and joyless at work; his manager wants to explore with him which tasks he could swap with colleagues or approach in a new way so that the post fits his strengths again, without creating a new position.",
+    "Meine Arbeitsstelle besteht hauptsächlich aus Aufgaben, die mir nicht liegen; statt sie aufzugeben, will ich sie umgestalten, bis sie wieder zu meinen Stärken passt.",
+    "Die Aufgaben in meiner Stelle rauben mir Kraft und lassen meine Stärken brachliegen; statt den Arbeitgeber zu wechseln, will ich die Stelle neu zuschneiden.",
+    "My work has become a list of duties I tick off; I'd like to find out how I could shape it so that it feels worthwhile to me again, without changing employer."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit",
+    "personal"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 20
+  },
+  "audience": [
+    "individual employees",
+    "teachers and school staff",
+    "administrative staff",
+    "line managers and heads of school",
+    "public administration units",
+    "HR and staff development"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-17"
+}

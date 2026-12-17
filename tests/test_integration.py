@@ -1113,6 +1113,11 @@ PROBES = [
         "questionnaires never reach the families we most need to hear from.",
         "Photovoice",
     ),
+    (
+        "Over the years my job has filled up with tasks I'm not good at and the parts I loved "
+        "have shrunk; I don't want to quit, I'd like to reshape what I do day to day.",
+        "Job_Crafting",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2127,6 +2132,12 @@ PROBES_DE = [
         "Die Jugendlichen im Quartier sagen bei Umfragen nichts, wir wollen ihren Alltag mit "
         "ihren eigenen Augen sehen und den Gemeinderat davon überzeugen.",
         "Photovoice",
+    ),
+    (
+        "Meine Stelle passt nicht mehr zu mir, ich mache fast nur noch Dinge, die mich "
+        "auslaugen. Kündigen will ich nicht, aber ich möchte meine Arbeit so umbauen, dass "
+        "mehr von dem drin ist, was ich gut kann.",
+        "Job_Crafting",
     ),
 ]
 
