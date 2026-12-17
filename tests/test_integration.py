@@ -1101,6 +1101,13 @@ PROBES = [
         "parents talk it over together in their own words.",
         "Focus_Group",
     ),
+    (
+        "Our new school building opened a year ago; in summer the classrooms get unbearably hot "
+        "and the hallways echo so much that nobody can hear. How do we find out systematically "
+        "what works and what doesn't in the building, so the architect fixes it and the next "
+        "one is better?",
+        "Post_Occupancy_Evaluation",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2103,6 +2110,13 @@ PROBES_DE = [
         "möchten von ein paar von ihnen gemeinsam hören, was sie dort gut finden, was sie stört "
         "und was ihnen fehlt.",
         "Focus_Group",
+    ),
+    (
+        "Wir sind vor einem Jahr in den neuen Kindergarten eingezogen. Die Räume sind im Sommer "
+        "viel zu warm, es hallt, und die Heizkosten sind höher als versprochen. Wie prüfen wir "
+        "jetzt geordnet, ob der Bau hält, was geplant war, und was die nächsten Bauten besser "
+        "machen sollen?",
+        "Post_Occupancy_Evaluation",
     ),
 ]
 
