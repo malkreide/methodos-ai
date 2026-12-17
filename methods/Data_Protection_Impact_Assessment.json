@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "Data_Protection_Impact_Assessment",
+  "name": "Data Protection Impact Assessment (DPIA)",
+  "category": "analysis",
+  "use_case": "A school, public office or association wants to start using a new digital tool that processes personal information, and needs to assess beforehand its effects on the privacy of pupils, clients, residents or staff, decide which data and features are really necessary, choose technical and organisational measures, judge whether the remaining risk is acceptable, and document the result for the data protection officer.",
+  "strengths": [
+    "looks at harm from the point of view of the people whose information it is, not only at risks to the organisation",
+    "done before the start, when changing the design, the supplier contract or the amount of data collected is still cheap",
+    "the necessity check often removes data fields or features nobody needed, which reduces risk more than any later safeguard",
+    "produces a written record that a data protection officer, a supervisory authority, a board or parents can be shown",
+    "a common structure (describe, justify, assess, mitigate, decide) is shared by the European, British, French, German and Swiss guidance, so templates transfer well",
+    "brings IT, the business owner, the data protection officer and, where appropriate, the people affected into one conversation"
+  ],
+  "weaknesses": [
+    "easily turns into a box-ticking form completed after the purchase decision, when it can no longer change anything",
+    "risk ratings for harm to individuals are judgements; different teams rate the same processing differently",
+    "depends on accurate information from suppliers about where data is stored and who can access it, which is often vague",
+    "does not replace legal advice: whether a legal basis exists, and whether an assessment is mandatory, is a question for the responsible lawyer or data protection officer",
+    "a document written once goes stale when the tool, the purpose or the supplier changes and nobody revisits it",
+    "can be time-consuming for small organisations; for routine, low-risk uses a short screening is usually enough"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 180,
+    "max_minutes": 960
+  },
+  "references": [
+    "https://gdpr-info.eu/art-35-gdpr/",
+    "https://ec.europa.eu/newsroom/article29/items/611236",
+    "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/",
+    "https://www.cnil.fr/en/privacy-impact-assessment-pia",
+    "https://www.datenschutzkonferenz-online.de/media/kp/dsk_kpnr_5.pdf",
+    "https://www.edoeb.admin.ch/en/data-protection-impact-assessment",
+    "https://doi.org/10.1016/j.clsr.2011.11.007",
+    "https://doi.org/10.1016/j.clsr.2009.02.002",
+    "https://en.wikipedia.org/wiki/Privacy_impact_assessment"
+  ],
+  "use_cases": [
+    "Our school is choosing a digital class book where teachers record marks, absences and remarks on behaviour; before we commit, the school board wants to know how the children's privacy is protected and what could happen to a pupil if those records got out.",
+    "The new case-management software for our social welfare office will store applicants' income, health and family circumstances. Before it is switched on we have to set out for our data protection officer how those applicants could be harmed by it, how serious that would be, and how we will protect them.",
+    "Our counselling service is considering an AI tool that summarises client files full of health and family details; before a single file goes into it we need to know whether that is defensible and how the clients' privacy stays protected.",
+    "A public authority plans to introduce new software that records information about the people it serves; before launch, the project lead writes an impact assessment on their privacy for the data protection officer to review.",
+    "A town council wants video surveillance in the underpass by the station and has to demonstrate, before any camera goes up, that filming people there is necessary, how far it intrudes on their privacy, and how long recordings are kept and who may watch them.",
+    "The cloud software we are about to buy would keep sensitive details of thousands of residents on an outside company's servers abroad; before the contract is signed our data protection adviser wants a written evaluation of the dangers for those residents and of our safeguards.",
+    "We are replacing door keys with a fingerprint reader for staff, and the staff council wants to know whether a less intrusive option would work just as well and what protects employees if the fingerprint records were stolen.",
+    "Is it okay to collect this much about our members? Our association wants a new online membership platform that also stores health conditions and emergency contacts, and nobody has checked yet what could hurt the members or what we should leave out.",
+    "Before a new research project starts interviewing vulnerable young people, the university's ethics and privacy office asks for a documented assessment of how their identities are protected and what remaining danger the project accepts."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 8
+  },
+  "audience": [
+    "data protection officers and advisers",
+    "school leadership and school IT",
+    "public administration",
+    "social services and care providers",
+    "nonprofit and association boards",
+    "IT and procurement",
+    "project owners introducing new software"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-16"
+}

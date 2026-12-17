@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Communication_Plan",
+  "name": "Communication Plan (audience-channel-timing matrix)",
+  "category": "change-management",
+  "use_case": "Employees learn about a closure, a merger or new hours from the newspaper, from rumour or from customers before anyone has told them, and whole groups are left out. A table fixes for each group when it is told relative to the others, through which channel and by whom, and how its questions return; it is then worked through row by row.",
+  "strengths": [
+    "a written list of every affected group makes forgotten ones visible before the announcement, not after the complaint",
+    "deciding the order in advance means the people who will be asked questions, such as managers, front-line staff or teachers, hear first and have time to prepare",
+    "naming a sender per group keeps news from arriving through a circular when it ought to come from a familiar person face to face",
+    "matching the channel to each group catches people a single mass email never reaches, such as part-time staff without a work account or volunteers",
+    "the feedback column turns the plan into two-way traffic, so questions and misunderstandings surface early and later steps can be adjusted",
+    "simple to build in a spreadsheet or on a wall chart, and reusable for the next change"
+  ],
+  "weaknesses": [
+    "evidence is practitioner-based: it comes from project and change-management guidance, and there are no controlled studies comparing planned with unplanned rollouts of news",
+    "it decides who hears what, when and how, not the wording itself; a clear core message still has to be written separately",
+    "a careful sequence can be overtaken by a leak, so the plan needs a fallback for news that escapes early",
+    "a grid for a large organisation can grow into dozens of rows that nobody maintains once the first announcement is out",
+    "planning the order of telling is no substitute for involving people in the decision when they have a right to be consulted",
+    "the list of groups is only as complete as the knowledge of the people drawing it up"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 180
+  },
+  "references": [
+    "https://bpmoportal.berkeley.edu/step-3-document-communications-plan",
+    "https://www.uvic.ca/communicationsmarketing/internal/plan/index.php",
+    "https://www.prosci.com/blog/5-tips-for-better-communication-around-change",
+    "https://www.k-state.edu/it/projects/documents/Change%20Communications%20-%20Template.pdf",
+    "https://www.kus.uni-hamburg.de/themen/digitalisierung-it/kommunikation-digitalisierungsprojekte/leitfaden-kommunikation-digitalisierungsprojekte.pdf"
+  ],
+  "use_cases": [
+    "The last time we reorganised, our own employees found out from a journalist's phone call and the rest heard it as gossip; this time I want to settle beforehand who is told first, who next, and by what route each group learns of it.",
+    "When the library moved to its new building, the cleaners, the caretaker and the evening volunteers were simply never informed, because nobody had listed them among the people who needed to know.",
+    "The new service hours of our administration start soon, and we want employees, clients, partner agencies and the website all updated in time and in a sensible sequence.",
+    "The two schools in our town will merge at the start of the next school year; the teaching staff must be told first and by the head, then pupils' families, and only then the newspaper.",
+    "Whenever something changes at our school, the families seem to know before the staff, who are then caught out by questions about news they were never given.",
+    "We announced the merger with one mass email on a Friday afternoon: the supervisors were as surprised as everyone else, the part-timers without an account never saw it, and questions had nowhere to go.",
+    "Our municipality is closing one of its service points next spring; the employees there, residents, the neighbouring municipality and the local press each have to hear at a different moment and in a different way, and I need a simple overview of who learns what, when, how and from whom.",
+    "Two hospital wards are being combined; the nurses must hear it in person from the head of nursing before patients and relatives are told, not through a circular or a notice on the board.",
+    "Our association is raising its membership fees, and members, volunteers, donors and partner organisations should each be told in time and by the right person, so that nobody learns it second-hand."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "business",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 8
+  },
+  "audience": [
+    "school leadership",
+    "public administration",
+    "project leads",
+    "change managers",
+    "communications officers",
+    "human resources",
+    "nonprofit boards"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-16"
+}

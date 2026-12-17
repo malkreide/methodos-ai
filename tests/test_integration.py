@@ -1058,6 +1058,31 @@ PROBES = [
         "different scores, and applicants keep asking what we actually expect from them.",
         "Scoring_Rubric",
     ),
+    (
+        "Our school wants to introduce a learning app that records how each pupil is doing, "
+        "and before we sign up we need to work out what could go wrong for the children with "
+        "their information and what protections we put in place, written up for our privacy "
+        "officer.",
+        "Data_Protection_Impact_Assessment",
+    ),
+    (
+        "Our two schools are merging next summer and last time the teachers read about the "
+        "change in the local paper before we had told them ourselves. How do we make sure "
+        "every group hears it from us, in the right order?",
+        "Communication_Plan",
+    ),
+    (
+        "A blind father told us his screen reader gets stuck halfway through our online school "
+        "registration, and our videos have no subtitles for deaf parents. How do we track down "
+        "every place where our website shuts out people with disabilities?",
+        "Accessibility_Audit",
+    ),
+    (
+        "Our school has a written procedure for when a pupil goes missing on an outing, but it "
+        "sits in a folder and nobody has ever walked through it. Would the staff actually know "
+        "who calls whom and what to do in the first ten minutes?",
+        "Tabletop_Exercise",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2015,6 +2040,33 @@ PROBES_DE = [
         "unterschiedliche Punkte, und die Klasse weiss nicht, was eine gute Präsentation "
         "ausmacht.",
         "Scoring_Rubric",
+    ),
+    (
+        "Unser Amt will ein neues Programm einführen, in dem Angaben über Bürgerinnen und "
+        "Bürger gespeichert werden. Bevor es losgeht, müssen wir klären, was für die "
+        "Betroffenen schiefgehen könnte, wie schlimm das wäre und wie wir sie schützen, und "
+        "das schriftlich für die Datenschutzbeauftragte festhalten.",
+        "Data_Protection_Impact_Assessment",
+    ),
+    (
+        "Ab Januar ändern sich die Öffnungszeiten unserer Verwaltung, und beim letzten Mal "
+        "haben die Mitarbeitenden es von den Kundinnen erfahren statt von uns. Wie stellen "
+        "wir sicher, dass jede betroffene Gruppe rechtzeitig und auf dem passenden Weg "
+        "informiert wird?",
+        "Communication_Plan",
+    ),
+    (
+        "Eine sehbehinderte Mutter kommt mit ihrem Vorleseprogramm nicht durch unser "
+        "Online-Formular für die Kita-Anmeldung, und der hellgraue Text auf weissem Hintergrund "
+        "ist für viele kaum lesbar. Wie finden wir heraus, wo unsere Website Menschen mit "
+        "Behinderung überall aussperrt?",
+        "Accessibility_Audit",
+    ),
+    (
+        "Wir haben einen Ablauf für den Fall, dass ein Hackerangriff alle Computer lahmlegt, "
+        "aber er wurde nie geübt. Ich möchte mit den Verantwortlichen einmal durchspielen, ob "
+        "jeder weiss, was er in der ersten Stunde tun muss.",
+        "Tabletop_Exercise",
     ),
 ]
 
