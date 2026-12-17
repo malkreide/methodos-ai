@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "Photovoice",
+  "name": "Photovoice",
+  "category": "analysis",
+  "use_case": "The people a decision affects most, such as children, teenagers, recent arrivals or parents with little command of the local language, are the ones who never answer written surveys, stay silent at consultations and find it hard to say in words what helps or harms them in their daily lives. Instead of asking them, they are handed a camera or phone and one guiding question. Over a few weeks they photograph scenes from their own surroundings, talk through their pictures together using a small set of prompts, pick the images that say most, write their own captions and then present that selection themselves, in an exhibition or a forum, to the councillors, authorities or funders who decide.",
+  "strengths": [
+    "does not depend on reading, writing or fluent speech, so it reaches people that questionnaires and public meetings miss",
+    "participants decide what is worth showing, which brings up concerns and strengths outsiders would not have thought to ask about",
+    "pictures with captions in the participants' own words are hard for decision-makers to ignore and easy to share",
+    "the people affected stand in front of decision-makers themselves instead of being represented by professionals",
+    "participants learn to look at their surroundings critically and often stay involved after the project ends",
+    "works with young children as well as with adults and across language barriers"
+  ],
+  "weaknesses": [
+    "photographing other people, homes or risky places raises questions of consent, privacy and safety that need training and clear rules",
+    "takes weeks of contact with the same participants and a facilitator they trust; a single afternoon is not enough",
+    "raises expectations: if nobody with power looks at the pictures or acts on them, participants are left disappointed",
+    "facilitators can steer the talk towards the themes they find interesting, and participants may photograph what they think is expected",
+    "shows how a small group sees things, not how widespread a concern is",
+    "some issues, such as feelings, relationships or things that happen at night, are hard to photograph"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 600,
+    "max_minutes": 2400
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Photovoice",
+    "https://ctb.ku.edu/en/table-of-contents/assessment/assessing-community-needs-and-resources/photovoice/main",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1448361/"
+  ],
+  "use_cases": [
+    "Our youngest pupils say some places they pass every morning feel frightening, but none of them can explain what exactly. If each child photographed those spots, we would know which crossing, underpass or dark corner really needs attention.",
+    "Small children cannot tell us in an interview what worries them, and the parents we would most like to listen to are exactly the ones who skip every survey. We need a way of listening that does not rely on reading, writing or speaking up in front of others.",
+    "Mothers who have only recently arrived and speak hardly any German stay away from everything we organise for families. We want them to be able to show, without depending on words, what makes everyday life here hard or good for their children.",
+    "Teenagers on our estate will not write a single line for a consultation, yet they take pictures on their phones all day. We want them to capture the corners, bus stops and courtyards they avoid or love, add a sentence of their own to each picture and show the result to the local council themselves.",
+    "As a health promotion service we want people on low incomes to show us, through pictures from their own day, what gets in the way of eating well or moving more, and to present this themselves to the health department rather than through our reports.",
+    "Adults always describe our pupils with special needs in reports and meetings. We would like the children to show from their own point of view what helps them learn and what gets in their way, and to explain their pictures to the school authority themselves.",
+    "Our charity's annual report is full of figures about the homeless people we support, but nothing from their own perspective. We want them to photograph what safety and getting through the day mean to them and to choose themselves which images our funders get to see."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 6,
+    "max_people": 20
+  },
+  "audience": [
+    "municipal and social services",
+    "school leadership",
+    "teachers and school social workers",
+    "youth work",
+    "health promotion",
+    "community development and nonprofits",
+    "integration and migration services"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-17"
+}
