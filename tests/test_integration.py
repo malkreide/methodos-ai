@@ -1083,6 +1083,13 @@ PROBES = [
         "who calls whom and what to do in the first ten minutes?",
         "Tabletop_Exercise",
     ),
+    (
+        "Two people in our accounts team stopped speaking to each other after a row last "
+        "spring. They only write emails now, the rest of us carry messages between them and "
+        "the mood in the whole group has gone sour. Both say they would sit down to sort it "
+        "out, just not alone with each other.",
+        "Mediation",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2067,6 +2074,13 @@ PROBES_DE = [
         "aber er wurde nie geübt. Ich möchte mit den Verantwortlichen einmal durchspielen, ob "
         "jeder weiss, was er in der ersten Stunde tun muss.",
         "Tabletop_Exercise",
+    ),
+    (
+        "Eine Familie und unsere Schule streiten seit Monaten darüber, an welcher Schule ihr "
+        "Sohn künftig unterrichtet wird. Die Briefe werden immer schärfer, und der Vater droht "
+        "jetzt mit einem Anwalt. Gibt es noch einen Weg, dass wir uns gemeinsam einigen, bevor "
+        "es vor Gericht geht?",
+        "Mediation",
     ),
 ]
 

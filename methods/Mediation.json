@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Mediation",
+  "name": "Mediation",
+  "category": "facilitation",
+  "use_case": "Two or more parties are caught in a dispute they can no longer settle between themselves, such as colleagues who have stopped talking, a family and a school, neighbours and an institution, or business partners, and the next step would be a formal complaint or a lawyer. A neutral third person with no power to decide, from inside or outside the organisation, first talks with each side separately and then leads joint sessions in which the parties name the issues, explain what lies behind their demands, develop options and write down an agreement they both own. Taking part is voluntary, either side can stop at any time, and what is said stays confidential.",
+  "strengths": [
+    "the parties keep control of the outcome, so the agreement fits their real situation better than a ruling and they are more willing to keep it",
+    "separate talks before the joint session let each side be heard, calm down and prepare, which makes the first meeting face to face far less explosive",
+    "moving from what each side demands to why it demands it often reveals arrangements that neither had thought of while they were fighting over positions",
+    "much cheaper, faster and less public than a grievance procedure, an appeal to an authority or a court case, and it leaves the door open to working together afterwards",
+    "a confidential setting lets people admit their own share of the trouble without fearing that it will be used against them later"
+  ],
+  "weaknesses": [
+    "only works if every party takes part willingly; people who feel pushed into it by their employer or the authority may sign an agreement they never intend to keep",
+    "a mediator can keep the conversation fair but cannot remove a deep imbalance of power, for example between a manager and a junior employee, or between an institution and a single family",
+    "unsuited where someone is in danger, where violence, harassment or abuse has to be stopped, or where facts must be established and a rule enforced; those cases need protection, investigation or a formal decision",
+    "an internal mediator from the same organisation may not be seen as impartial, while an external one costs money and may not stay long enough to follow up",
+    "agreements often fade after a few months when nobody checks them; in a small Acas interview study of workplace mediation, about half of the agreements reached did not last",
+    "confidentiality limits what the wider organisation can learn from the dispute and can hide an underlying problem that management ought to fix"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 90,
+    "max_minutes": 480
+  },
+  "references": [
+    "https://www.gesetze-im-internet.de/mediationsg/__1.html",
+    "https://www.gesetze-im-internet.de/mediationsg/__2.html",
+    "https://www.gesetze-im-internet.de/mediationsg/__4.html",
+    "https://eur-lex.europa.eu/eli/dir/2008/52/oj",
+    "https://www.acas.org.uk/mediation",
+    "https://www.acas.org.uk/mediation/introducing-mediation-in-your-workplace",
+    "https://clok.uclan.ac.uk/9049/1/Workplace-mediation-the-participant-experience.pdf",
+    "https://en.wikipedia.org/wiki/Mediation",
+    "https://de.wikipedia.org/wiki/Mediation"
+  ],
+  "use_cases": [
+    "Two colleagues in my unit have been avoiding each other for months after an argument; nobody else can work normally around them, and they have agreed to talk if someone neutral leads the conversation.",
+    "Two colleagues who sit side by side have barely spoken since one accused the other of taking credit for her work; the atmosphere affects everyone, and both have agreed to a confidential meeting led by a trained colleague from another department.",
+    "Our school and a child's parents have been at odds ever since we recommended moving their daughter to a special school; their solicitor has now written to us, and before it becomes a legal case we would like an outside person to help us reach an agreement together.",
+    "Two managers keep fighting over who gets the shared equipment and who pays for its repairs; I do not want to take sides, I want them to agree on rules themselves with help from someone outside.",
+    "People living next to a youth centre have complained for a year about noise and cars late at night; every exchange with the centre's staff ends in shouting, and both sides have agreed to let a neutral person lead talks in which they work out house rules everyone can accept.",
+    "The two founders of our small company have fallen out over money and where the business should go; they no longer trust each other's word, and before the lawyers take over they want an independent person to help them settle it between themselves.",
+    "My sister and I cannot agree on what should happen to our late parents' house; every phone call ends in accusations, and neither of us wants to go to court against the other."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit",
+    "personal"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 12
+  },
+  "audience": [
+    "managers and HR staff",
+    "school leaders",
+    "public administrations",
+    "internal and external mediators",
+    "association and club boards",
+    "families and neighbours"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-17"
+}
