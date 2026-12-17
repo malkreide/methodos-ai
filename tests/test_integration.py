@@ -1108,6 +1108,11 @@ PROBES = [
         "one is better?",
         "Post_Occupancy_Evaluation",
     ),
+    (
+        "The children can't put into words what bothers them on their way to school, and our "
+        "questionnaires never reach the families we most need to hear from.",
+        "Photovoice",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2117,6 +2122,11 @@ PROBES_DE = [
         "jetzt geordnet, ob der Bau hält, was geplant war, und was die nächsten Bauten besser "
         "machen sollen?",
         "Post_Occupancy_Evaluation",
+    ),
+    (
+        "Die Jugendlichen im Quartier sagen bei Umfragen nichts, wir wollen ihren Alltag mit "
+        "ihren eigenen Augen sehen und den Gemeinderat davon überzeugen.",
+        "Photovoice",
     ),
 ]
 
