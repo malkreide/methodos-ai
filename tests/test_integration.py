@@ -1095,6 +1095,12 @@ PROBES = [
         "staff say they are swamped and nobody ever settled what counts as quick enough.",
         "Service_Level_Agreement",
     ),
+    (
+        "The survey says many parents are unhappy with the lunchtime care, but the figures don't "
+        "tell us what actually bothers them. Before we add more days, I'd like to hear a few "
+        "parents talk it over together in their own words.",
+        "Focus_Group",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2091,6 +2097,12 @@ PROBES_DE = [
         "Die Schulen beschweren sich, dass der Informatik-Support ewig braucht, und der Support "
         "sagt, er sei überlastet - niemand hat je festgelegt, was eigentlich als schnell gilt.",
         "Service_Level_Agreement",
+    ),
+    (
+        "Wie erleben Jugendliche eigentlich unser Jugendhaus? Es kommen immer weniger, und wir "
+        "möchten von ein paar von ihnen gemeinsam hören, was sie dort gut finden, was sie stört "
+        "und was ihnen fehlt.",
+        "Focus_Group",
     ),
 ]
 

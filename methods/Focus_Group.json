@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "Focus_Group",
+  "name": "Focus Group",
+  "category": "analysis",
+  "use_case": "We need to understand how one particular group of people, such as parents, pupils, clients, patients or residents, sees a service, a planned change or a draft, and above all the reasons and feelings behind their views, which questionnaire scores and complaint counts do not show. Six to ten people from that group are invited to a moderated conversation of about ninety minutes. A neutral moderator works through a short guide of open questions, lets participants respond to one another rather than only to the moderator, and a second person takes notes. After two or more such sessions the notes and recordings are sorted into recurring themes, points of disagreement and telling quotations, and the findings go back to those who will shape the service.",
+  "strengths": [
+    "participants react to each other's remarks, so views are explained, challenged and refined in a way a questionnaire never captures",
+    "brings out the everyday words a group uses for a service, which helps with later letters, questionnaires and campaigns",
+    "people who would not fill in a form or are uneasy talking alone with an official often speak more freely among peers",
+    "several people are heard in one sitting, which is quicker than the same number of separate conversations",
+    "works early, while a change or a draft can still be altered cheaply",
+    "needs little equipment: a quiet room or a video call, a guide of questions, a recorder and a note-taker"
+  ],
+  "weaknesses": [
+    "a handful of sessions shows the range of opinions and their reasons, not how widespread they are",
+    "talkative or high-status participants can steer the group, and others may go along with them",
+    "people describe what they think and intend, which can differ from what they actually do",
+    "a moderator who has a stake in the result, or asks leading questions, colours what is said",
+    "recruiting the right mix of people takes longer than teams expect, and some invited participants do not turn up",
+    "confidentiality cannot be guaranteed: the organisers cannot control what participants repeat afterwards",
+    "transcribing and sorting several recorded sessions takes days, not hours"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 150
+  },
+  "references": [
+    "https://www.epa.gov/international-cooperation/public-participation-guide-focus-groups",
+    "https://www.fws.gov/stakeholder-engagement/technique/focus-group",
+    "https://jsna.camden.gov.uk/guidance/qualitative-methods/talk-based-methods/focus-groups/index.html",
+    "https://www.nngroup.com/articles/focus-groups-definition/",
+    "https://www.nngroup.com/articles/focus-groups/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2550365/",
+    "https://en.wikipedia.org/wiki/Focus_group",
+    "https://books.google.com/books?vid=ISBN9781483365244"
+  ],
+  "use_cases": [
+    "Our parent survey shows that many are dissatisfied with the canteen meals, but the percentages do not say what is wrong. We want a few groups of parents to discuss it with each other before we talk to the caterer.",
+    "We run a youth centre and want to know how the young people who come, and those who no longer come, see it. Eight or so of them at a time tell us their views on the activities, the mood and what would win them back.",
+    "We have drafted a flyer and a short web page for families who are new to our services. Before they go out, we want small groups of those families to look at the drafts and tell us their first reactions, what puts them off and what is missing.",
+    "Our town plans new rubbish collection rules. Before anything is settled we want to hear small groups of pensioners, young families and shopkeepers discuss what it would mean for them day to day.",
+    "People who use our counselling service seldom return feedback forms, and those who do just tick boxes. We want to sit down with a few small groups of clients and hear, in their own language, how they experience the service and what they miss.",
+    "Teachers want to change how pupils get comments on their written work. First, small groups of pupils from different classes discuss among themselves, led by an adult who does not teach them, how they would feel about it.",
+    "Before launching a new membership package we want to hear how customers from our main target group react to the idea, which words they use for it and what makes them hesitate, in a few small moderated rounds rather than a large survey."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 6,
+    "max_people": 12
+  },
+  "audience": [
+    "school leadership",
+    "youth and social services",
+    "public administration",
+    "health services",
+    "user research and service design teams",
+    "marketing and communication teams",
+    "programme evaluators"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-17"
+}
