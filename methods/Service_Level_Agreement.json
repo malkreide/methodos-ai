@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "Service_Level_Agreement",
+  "name": "Service Level Agreement (SLA)",
+  "category": "decision-making",
+  "use_case": "The people who rely on a service, such as teachers waiting for IT support, departments ordering through central purchasing, or a school whose cleaning and catering are done by an outside firm, are dissatisfied, while those providing it feel overrun, and neither side can say what was ever promised: how quickly a request is answered and fixed, when the service can be reached, what it includes and what users have to do themselves. A service level agreement settles this in writing together with the users: the services on offer, a handful of measurable targets per kind of request such as response time, time to resolve and availability, the duties of both sides, how results are reported, and a date on which the agreement is reviewed and adjusted.",
+  "strengths": [
+    "replaces vague complaints ('they never come') and vague defences ('we do our best') with a few figures both sides accepted in advance",
+    "makes the provider's limits visible: if users want faster answers or longer reachable hours, they can see what that would take in staff or money",
+    "spells out what users owe the provider too, such as reporting faults through one channel, giving complete information and keeping devices accessible",
+    "gives a fair basis for deciding which faults are handled first, because categories and target times were agreed rather than shouted",
+    "works the same way for an in-house team and for an outside contractor, so an internal service can be compared with an offer from outside",
+    "regular reports and a fixed review date turn one-off arguments into a routine conversation about the service"
+  ],
+  "weaknesses": [
+    "a target that is measured becomes the thing people work towards: a request can be 'answered' within the hour and still not be solved for weeks",
+    "writing and measuring takes effort; a small service with only a few users may be better off with a short conversation and a one-page note",
+    "an agreement drafted by the provider alone and handed down is rarely accepted; it needs the users at the table",
+    "targets without the staff or budget to meet them only move the frustration onto the report",
+    "for outside contractors the service levels, reports and consequences must be in the contract itself, which usually means they have to be settled before the tender",
+    "too many measures bury the few that matter; long agreements end up unread"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": { "min_minutes": 180, "max_minutes": 960 },
+  "references": [
+    "https://en.wikipedia.org/wiki/Service-level_agreement",
+    "https://wiki.en.it-processmaps.com/index.php/Service_Level_Management",
+    "https://www.gov.uk/guidance/buying-procedures-and-procurement-law-for-schools/writing-contracts-and-managing-a-contract",
+    "https://merton.gov.uk/education-and-learning/schools/services-for-schools/overview"
+  ],
+  "use_cases": [
+    "Our teachers say the IT helpdesk is hopelessly slow, the technicians reply that they are buried in tickets, and there has never been an agreement on how long a dead projector or a locked account may take to sort out.",
+    "Whoever phones the caretaker loudest gets helped first, because we never agreed which faults count as emergencies, which are repaired within two days and which wait for the school holidays.",
+    "Teachers grumble about dusty floors and cold lunches, the cleaning and catering firm says it delivers everything it signed up for, and we have no agreed figures to hold it to.",
+    "Departments order their supplies through the central purchasing unit, and each one has its own idea of what that unit owes it. The unit has never written down what it offers, how quickly, and what it needs from us with an order.",
+    "A municipal IT department looks after the town hall, the libraries and the schools, and wants to settle with each of them which support hours, reaction times and system availability they can count on, and report every quarter whether it kept its word.",
+    "Our small association buys bookkeeping and payroll from a service centre; the payslips have been late twice and nobody here knows which deadlines the centre actually committed to.",
+    "The support unit once published its own list of reaction times without asking anyone. The schools never accepted it and still judge us by what each of them happens to expect."
+  ],
+  "contexts": ["public-sector", "education", "business", "nonprofit"],
+  "formats": ["in-person", "hybrid", "remote"],
+  "group_size": { "min_people": 4, "max_people": 15 },
+  "audience": [
+    "school IT support",
+    "school administration",
+    "caretaking and facility services",
+    "central purchasing",
+    "municipal IT departments",
+    "shared service centres",
+    "contract managers",
+    "nonprofit back office"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-17"
+}

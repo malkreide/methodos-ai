@@ -1090,6 +1090,11 @@ PROBES = [
         "out, just not alone with each other.",
         "Mediation",
     ),
+    (
+        "Teachers keep complaining that IT support takes ages to fix anything, while the support "
+        "staff say they are swamped and nobody ever settled what counts as quick enough.",
+        "Service_Level_Agreement",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2081,6 +2086,11 @@ PROBES_DE = [
         "jetzt mit einem Anwalt. Gibt es noch einen Weg, dass wir uns gemeinsam einigen, bevor "
         "es vor Gericht geht?",
         "Mediation",
+    ),
+    (
+        "Die Schulen beschweren sich, dass der Informatik-Support ewig braucht, und der Support "
+        "sagt, er sei überlastet - niemand hat je festgelegt, was eigentlich als schnell gilt.",
+        "Service_Level_Agreement",
     ),
 ]
 
