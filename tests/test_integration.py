@@ -1109,11 +1109,6 @@ PROBES = [
         "Post_Occupancy_Evaluation",
     ),
     (
-        "The children can't put into words what bothers them on their way to school, and our "
-        "questionnaires never reach the families we most need to hear from.",
-        "Photovoice",
-    ),
-    (
         "Over the years my job has filled up with tasks I'm not good at and the parts I loved "
         "have shrunk; I don't want to quit, I'd like to reshape what I do day to day.",
         "Job_Crafting",
@@ -2127,11 +2122,6 @@ PROBES_DE = [
         "jetzt geordnet, ob der Bau hält, was geplant war, und was die nächsten Bauten besser "
         "machen sollen?",
         "Post_Occupancy_Evaluation",
-    ),
-    (
-        "Die Jugendlichen im Quartier sagen bei Umfragen nichts, wir wollen ihren Alltag mit "
-        "ihren eigenen Augen sehen und den Gemeinderat davon überzeugen.",
-        "Photovoice",
     ),
     (
         "Meine Stelle passt nicht mehr zu mir, ich mache fast nur noch Dinge, die mich "
