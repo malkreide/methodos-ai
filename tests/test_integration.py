@@ -1136,6 +1136,11 @@ PROBES = [
         "before she goes?",
         "Expert_Debriefing",
     ),
+    (
+        "Our new initiatives get their whole budget signed off on day one, and nobody ever checks "
+        "partway through whether we should keep paying for them.",
+        "Stage_Gate_Process",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2174,6 +2179,11 @@ PROBES_DE = [
         "durchgeht, welche Firma man wofür anruft und warum vieles so eingerichtet ist. Wie "
         "sichern wir dieses Wissen, bevor er weg ist?",
         "Expert_Debriefing",
+    ),
+    (
+        "Bei uns laufen Pilotprojekte ewig weiter, auch wenn längst klar ist, dass nichts daraus "
+        "wird; abgebrochen wurde noch nie eines.",
+        "Stage_Gate_Process",
     ),
 ]
 
