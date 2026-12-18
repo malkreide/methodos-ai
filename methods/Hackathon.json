@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Hackathon",
+  "name": "Hackathon",
+  "category": "strategy",
+  "use_case": "An organisation wants outside software developers, data people, designers, students and residents to code working apps, data visualisations or service mock-ups from its data and its practical challenges, together with its own staff, within 24 to 48 hours, and to demonstrate them to a jury at the end so that the most promising ones can be carried on afterwards.",
+  "strengths": [
+    "turns data or a problem that has sat untouched into working apps, maps and mock-ups within a day or two",
+    "brings in skills and points of view the organisation does not have on its payroll, from coders to residents",
+    "staff from policy or operations build alongside outsiders, which makes digital work less mysterious to them",
+    "shows potential recruits and partners what working with the organisation is like, at low cost",
+    "a fixed end with demonstrations forces groups to finish something that runs rather than talk about it"
+  ],
+  "weaknesses": [
+    "most prototypes stop when the weekend ends unless someone has planned and funded what happens next",
+    "needs weeks of preparation: clear challenge statements, data that is clean and licensed, mentors, rooms or an online platform",
+    "relies on participants' unpaid time, which raises fairness questions and favours people without care duties",
+    "a competition with prizes can push groups towards flashy demos over solutions the problem owner can actually use",
+    "in public bodies, intellectual property, data protection and procurement rules can block taking a winning prototype into service"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 480,
+    "max_minutes": 2880
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Hackathon",
+    "https://hackathon-planning-kit.org/",
+    "https://arxiv.org/abs/2008.08025",
+    "https://par.nsf.gov/servlets/purl/10284449",
+    "https://arxiv.org/abs/2211.08963",
+    "https://dwpdigital.blog.gov.uk/2018/04/05/how-to-run-a-hackathon/",
+    "https://mhclgdigital.blog.gov.uk/2024/11/21/data-hackathon-exploring-how-open-data-can-help-transform-the-planning-system/"
+  ],
+  "use_cases": [
+    "Our municipality's open data is free to download but hardly used; we want developers, students and residents who don't work for us to build working apps with it over two days.",
+    "Our data has been free to download for years, yet hardly any apps have come of it; we would like programmers, designers and residents to build some in a couple of days.",
+    "A public transport authority wants app makers, students and its own planners to spend two days producing running prototypes from its departure, delay and passenger-count feeds, judged at the end by a panel.",
+    "A university wants its computing students to write working software for problems that local charities bring in, coded in one weekend and shown to a jury.",
+    "Our developers never get to try anything outside the roadmap; management wants to give them 24 hours in mixed groups to build whatever working prototype they think would help customers, and show it at the end.",
+    "A city IT department has trouble attracting young programmers and wants to let them build something that actually runs with its staff over a weekend, so they see what working for a public employer is like.",
+    "A hospital wants nurses, patients and software developers to code working tools for problems on its wards within one or two days, with a jury at the end.",
+    "A public agency wants coders, residents and its own caseworkers to turn three concrete service problems into running software in two days, with a jury picking which to continue."
+  ],
+  "contexts": [
+    "public-sector",
+    "business",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 15,
+    "max_people": 500
+  },
+  "audience": [
+    "public administration",
+    "open data team",
+    "digital service team",
+    "university",
+    "software developers",
+    "innovation unit"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-18"
+}
