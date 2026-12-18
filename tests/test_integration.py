@@ -1118,6 +1118,12 @@ PROBES = [
         "questionnaires never reach the families we most need to hear from.",
         "Photovoice",
     ),
+    (
+        "Our city has been putting bus, parking and air-quality data on an open portal for two "
+        "years, yet almost nobody does anything with it. How do we get programmers and students "
+        "from outside to turn it into something useful?",
+        "Hackathon",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2138,6 +2144,12 @@ PROBES_DE = [
         "Die Jugendlichen im Quartier sagen bei Umfragen nichts, wir wollen ihren Alltag mit "
         "ihren eigenen Augen sehen und den Gemeinderat davon überzeugen.",
         "Photovoice",
+    ),
+    (
+        "Wir stellen seit zwei Jahren Verkehrs- und Umweltdaten frei ins Netz, aber kaum jemand "
+        "macht etwas daraus. Wie bringen wir Programmiererinnen, Studierende und Bürger dazu, "
+        "damit rasch brauchbare Anwendungen zu bauen?",
+        "Hackathon",
     ),
 ]
 
