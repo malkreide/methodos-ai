@@ -1083,6 +1083,36 @@ PROBES = [
         "who calls whom and what to do in the first ten minutes?",
         "Tabletop_Exercise",
     ),
+    (
+        "Two people in our accounts team stopped speaking to each other after a row last "
+        "spring. They only write emails now, the rest of us carry messages between them and "
+        "the mood in the whole group has gone sour. Both say they would sit down to sort it "
+        "out, just not alone with each other.",
+        "Mediation",
+    ),
+    (
+        "Teachers keep complaining that IT support takes ages to fix anything, while the support "
+        "staff say they are swamped and nobody ever settled what counts as quick enough.",
+        "Service_Level_Agreement",
+    ),
+    (
+        "The survey says many parents are unhappy with the lunchtime care, but the figures don't "
+        "tell us what actually bothers them. Before we add more days, I'd like to hear a few "
+        "parents talk it over together in their own words.",
+        "Focus_Group",
+    ),
+    (
+        "Our new school building opened a year ago; in summer the classrooms get unbearably hot "
+        "and the hallways echo so much that nobody can hear. How do we find out systematically "
+        "what works and what doesn't in the building, so the architect fixes it and the next "
+        "one is better?",
+        "Post_Occupancy_Evaluation",
+    ),
+    (
+        "Over the years my job has filled up with tasks I'm not good at and the parts I loved "
+        "have shrunk; I don't want to quit, I'd like to reshape what I do day to day.",
+        "Job_Crafting",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2067,6 +2097,37 @@ PROBES_DE = [
         "aber er wurde nie geübt. Ich möchte mit den Verantwortlichen einmal durchspielen, ob "
         "jeder weiss, was er in der ersten Stunde tun muss.",
         "Tabletop_Exercise",
+    ),
+    (
+        "Eine Familie und unsere Schule streiten seit Monaten darüber, an welcher Schule ihr "
+        "Sohn künftig unterrichtet wird. Die Briefe werden immer schärfer, und der Vater droht "
+        "jetzt mit einem Anwalt. Gibt es noch einen Weg, dass wir uns gemeinsam einigen, bevor "
+        "es vor Gericht geht?",
+        "Mediation",
+    ),
+    (
+        "Die Schulen beschweren sich, dass der Informatik-Support ewig braucht, und der Support "
+        "sagt, er sei überlastet - niemand hat je festgelegt, was eigentlich als schnell gilt.",
+        "Service_Level_Agreement",
+    ),
+    (
+        "Wie erleben Jugendliche eigentlich unser Jugendhaus? Es kommen immer weniger, und wir "
+        "möchten von ein paar von ihnen gemeinsam hören, was sie dort gut finden, was sie stört "
+        "und was ihnen fehlt.",
+        "Focus_Group",
+    ),
+    (
+        "Wir sind vor einem Jahr in den neuen Kindergarten eingezogen. Die Räume sind im Sommer "
+        "viel zu warm, es hallt, und die Heizkosten sind höher als versprochen. Wie prüfen wir "
+        "jetzt geordnet, ob der Bau hält, was geplant war, und was die nächsten Bauten besser "
+        "machen sollen?",
+        "Post_Occupancy_Evaluation",
+    ),
+    (
+        "Meine Stelle passt nicht mehr zu mir, ich mache fast nur noch Dinge, die mich "
+        "auslaugen. Kündigen will ich nicht, aber ich möchte meine Arbeit so umbauen, dass "
+        "mehr von dem drin ist, was ich gut kann.",
+        "Job_Crafting",
     ),
 ]
 

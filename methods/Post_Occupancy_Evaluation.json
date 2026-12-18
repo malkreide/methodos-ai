@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "Post_Occupancy_Evaluation",
+  "name": "Post-Occupancy Evaluation (POE)",
+  "category": "analysis",
+  "use_case": "Some months to two years after people have moved into a new or refurbished building, it is too hot in summer, too cold in winter, echoing, glaring or stuffy, and the meters show more energy than the design promised. The owner checks the occupied building against its brief with a walk-through alongside occupants and the caretaker, questionnaires, interviews and logged measurements of temperature, CO2, acoustics, daylight and energy, gets defects fixed under warranty and writes the findings into the design standards for the next building.",
+  "strengths": [
+    "judges the finished building against what the brief and design promised, using the experience of the people who actually use it every day",
+    "combines what occupants say with what instruments measure, so complaints about heat, noise or stale air can be confirmed, quantified and traced to a cause",
+    "finds defects while the contractor's warranty and the designers' memory still help to fix them cheaply",
+    "turns one building's experience into concrete changes to the brief, design standards and specifications of the next projects of the same type",
+    "repeating the same questionnaire in several buildings lets an owner who builds often compare them and see which design choices work",
+    "shows users that someone listens after moving in, which helps them accept a building that took years to plan"
+  ],
+  "weaknesses": [
+    "needs a budget and a responsible owner after the project team has disbanded; without both it is planned and then quietly dropped",
+    "designers and contractors may fear blame or claims, so the findings must be framed as learning, not fault-finding",
+    "complaints in the first months often mix building faults with settling-in, unfamiliar controls and unadjusted heating or ventilation settings",
+    "one season of measurement can mislead; overheating and heating problems need data across summer and winter",
+    "questionnaires reflect mood and expectations as well as the building, and the youngest users are hard to survey fairly",
+    "lessons help only if someone feeds them into the next brief; a report filed with the project closes nothing"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 480,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Post-occupancy_evaluation",
+    "https://de.wikipedia.org/wiki/Post_Occupancy_Evaluation",
+    "https://www.alberta.ca/system/files/custom_downloaded_images/tr-poe-methodology.pdf"
+  ],
+  "use_cases": [
+    "Eighteen months after we moved into the new secondary school, the south-facing classrooms reach thirty degrees in June, the stairwell is so loud that teachers shout, and the windows can only be tilted. The building department says everything was built to plan, but nobody has ever asked the teachers and pupils what living with it is like.",
+    "Our school moved into its new building last year. The classrooms overheat every summer and the corridors are loud and echoing. We want to check properly, together with teachers and pupils, how the building performs and get the architect to put it right.",
+    "The architects handed over our new kindergarten and we never heard from them again. The children's rooms are bright but glaring, the cloakroom is far too small for winter clothing, and the sun blinds are controlled centrally so the staff cannot lower them.",
+    "Our library extension was designed as a low-energy building, but the meters show it uses a third more heat and electricity than calculated, and the caretaker cannot say whether the ventilation is set up wrongly or the design figures were too optimistic.",
+    "Before the two-year guarantee on our new sports hall and day-care centre runs out, we want a structured check of what does not work for the people using them, so that the contractor still fixes the defects at his own cost.",
+    "Staff on our refurbished open-plan floor complain of constant noise, cold draughts by the windows and nowhere quiet to take a call. Before the remaining floors are converted the same way, we want measurements and a staff survey to show whether the refurbishment did what it was meant to.",
+    "The caretakers of each school we have opened report the same overheating and echo once it is in use, but none of it reaches the brief we give the architects of the next school.",
+    "Die neue Wohnsiedlung ist seit einem Jahr bewohnt: Die Wohnungen sind im Sommer stickig, die Wände hellhörig, die Heizkosten höher als berechnet. Bevor die zweite Etappe nach denselben Plänen gebaut wird, soll geklärt werden, was am Bau liegt und was an der Bedienung."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "business",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 12
+  },
+  "audience": [
+    "public building and property departments",
+    "school and kindergarten building owners",
+    "architects and building engineers",
+    "facility managers and caretakers",
+    "school leadership and staff of new buildings",
+    "housing associations"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-17"
+}
