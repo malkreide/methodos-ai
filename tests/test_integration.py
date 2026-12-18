@@ -1124,6 +1124,12 @@ PROBES = [
         "from outside to turn it into something useful?",
         "Hackathon",
     ),
+    (
+        "As a department head I only ever hear what my own boss thinks of me; I'd like the "
+        "people who work for me, my colleagues and I myself to rate how I lead, anonymously, "
+        "and compare the results.",
+        "Three_Sixty_Degree_Feedback",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2150,6 +2156,12 @@ PROBES_DE = [
         "macht etwas daraus. Wie bringen wir Programmiererinnen, Studierende und Bürger dazu, "
         "damit rasch brauchbare Anwendungen zu bauen?",
         "Hackathon",
+    ),
+    (
+        "Als Schulleiterin bekomme ich nur Rückmeldungen von der Schulpflege; wie mein "
+        "Kollegium meine Führung erlebt, weiss ich nicht. Ich möchte eine anonyme Einschätzung "
+        "von Lehrpersonen, Vorgesetzten und mir selbst nebeneinanderlegen.",
+        "Three_Sixty_Degree_Feedback",
     ),
 ]
 

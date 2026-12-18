@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "Three_Sixty_Degree_Feedback",
+  "name": "360-Degree Feedback",
+  "category": "analysis",
+  "use_case": "A manager, head of department or school principal hears about their own conduct only from the person above them and does not know how the people they supervise, their peers or others they serve experience them. The same questionnaire on observable behaviour is answered by their supervisor, by colleagues at the same level, by the people who report to them and sometimes by clients or parents, with answers pooled so no individual can be identified, and by the person themselves. The scores from each group are set against the self-rating, talked through with a coach or the supervisor, and turned into a short personal development plan.",
+  "strengths": [
+    "shows a person how different groups experience them, where a single appraisal from above reflects only one relationship",
+    "putting the self-rating next to each group's average makes blind spots and hidden strengths visible in a way that is hard to dismiss as one person's opinion",
+    "pooled, anonymous answers let people who depend on the person rate behaviour they would never criticise face to face",
+    "the same questionnaire can be repeated after a year with the same groups, so the person can see whether others notice a change",
+    "a well-built questionnaire describes concrete behaviours, which gives the development plan something specific to work on"
+  ],
+  "weaknesses": [
+    "needs enough raters per group for anonymity to hold; with only two or three direct reports, answers can be traced back and either softened or turned into a settling of scores",
+    "a report full of numbers can hurt or bewilder; without a trained person to help read it, recipients often reject it or fix on the single worst comment",
+    "linking the results to pay or promotion changes how people rate: colleagues inflate, compete or trade favourable scores, and the developmental value is lost",
+    "takes considerable time from many raters, and survey fatigue sets in when a whole organisation runs it for everyone at once",
+    "a meta-analysis of longitudinal studies found that average improvement after receiving the feedback is small; gains depend on the person accepting it, setting goals and following up with raters"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 240,
+    "max_minutes": 960
+  },
+  "references": [
+    "https://www.ccl.org/wp-content/uploads/2026/02/360-degree-feedback-best-practices-research-paper-center-for-creative-leadership.pdf",
+    "https://leeds-faculty.colorado.edu/dahe7472/Smither%20performance.pdf",
+    "https://academic.oup.com/academicmedicine/article/89/3/511/8351596",
+    "https://en.wikipedia.org/wiki/360-degree_feedback"
+  ],
+  "use_cases": [
+    "The only judgement of my work as head of a primary school comes from the school board once a year. I want my teachers, my deputy and a few parents to fill in the same short questionnaire about what I do, without names, and to see where their scores differ from my own.",
+    "A section head in a cantonal office gets a report in which her staff, two fellow section heads and her director rate her far lower on listening and on keeping her promises than she rated herself; she needs someone to help her read the gap and choose two things to work on in the coming year.",
+    "Our yearly appraisal of supervisors reflects only what their own superior thinks. HR wants to add ratings from the people each supervisor manages and from colleagues on the same level, averaged so no single answer can be traced, and use them for a development plan rather than for pay.",
+    "Junior doctors are rated on communication and professionalism by nurses, fellow doctors, their consultant and a sample of patients, rate themselves on the same form, and go through the combined report with their educational supervisor.",
+    "I am convinced I am patient and fair with my staff, yet a couple of remarks make me doubt it. I would like a confidential survey of my director, the other department heads and the people reporting to me, with my own answers to the same items next to theirs.",
+    "My picture of myself as a manager may be far rosier than what my employees, my colleagues and my own superior experience day to day. I would like all of them to answer the same questions about my behaviour, with names withheld, and then lay their answers beside mine.",
+    "The board of a charity wants its executive director assessed not only by the chair but also by staff, volunteers and partner organisations through a short anonymous form, followed by a coached conversation about what the results mean.",
+    "A year after her first round of multi-rater results, a ward manager asks the same groups to answer the same questions again to find out whether the people around her have noticed any change in the areas she worked on."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "async",
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 6,
+    "max_people": 25
+  },
+  "audience": [
+    "managers and supervisors",
+    "school principals and heads of department",
+    "public administration section heads",
+    "HR and personnel development",
+    "coaches",
+    "physicians and clinical staff in training",
+    "nonprofit executives and boards"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-18"
+}
