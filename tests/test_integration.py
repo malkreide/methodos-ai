@@ -1113,6 +1113,11 @@ PROBES = [
         "have shrunk; I don't want to quit, I'd like to reshape what I do day to day.",
         "Job_Crafting",
     ),
+    (
+        "The children can't put into words what bothers them on their way to school, and our "
+        "questionnaires never reach the families we most need to hear from.",
+        "Photovoice",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2128,6 +2133,11 @@ PROBES_DE = [
         "auslaugen. Kündigen will ich nicht, aber ich möchte meine Arbeit so umbauen, dass "
         "mehr von dem drin ist, was ich gut kann.",
         "Job_Crafting",
+    ),
+    (
+        "Die Jugendlichen im Quartier sagen bei Umfragen nichts, wir wollen ihren Alltag mit "
+        "ihren eigenen Augen sehen und den Gemeinderat davon überzeugen.",
+        "Photovoice",
     ),
 ]
 
