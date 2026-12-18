@@ -1130,6 +1130,12 @@ PROBES = [
         "and compare the results.",
         "Three_Sixty_Degree_Feedback",
     ),
+    (
+        "Our school secretary of thirty years retires in spring and she is the only one who "
+        "really knows how half of our processes work. How do we get that out of her head "
+        "before she goes?",
+        "Expert_Debriefing",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2162,6 +2168,12 @@ PROBES_DE = [
         "Kollegium meine Führung erlebt, weiss ich nicht. Ich möchte eine anonyme Einschätzung "
         "von Lehrpersonen, Vorgesetzten und mir selbst nebeneinanderlegen.",
         "Three_Sixty_Degree_Feedback",
+    ),
+    (
+        "Unser Hauswart geht nach 25 Jahren in Pension und nur er weiss, wo welche Leitung "
+        "durchgeht, welche Firma man wofür anruft und warum vieles so eingerichtet ist. Wie "
+        "sichern wir dieses Wissen, bevor er weg ist?",
+        "Expert_Debriefing",
     ),
 ]
 

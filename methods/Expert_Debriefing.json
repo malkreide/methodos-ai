@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Expert_Debriefing",
+  "name": "Expert Debriefing",
+  "category": "facilitation",
+  "use_case": "An experienced specialist will soon retire or leave, and much of the know-how built up over many years exists only in that person's memory: which contacts to call for what, unwritten rules and exceptions, the reasons behind earlier decisions, where records, keys and access codes are kept. Before the last working day, a moderator holds a planned series of interviews with the expert and, where there is one, the successor; together they map what the expert knows, pick out what would be costly to lose, record it as a knowledge map and transfer notes, and let the successor try the critical tasks while the expert can still correct them.",
+  "strengths": [
+    "gets at unwritten experience (contacts, exceptions, reasons behind past decisions) that ordinary documentation and exit paperwork leave out",
+    "a neutral moderator asks the naive questions the expert no longer thinks of, and keeps the conversations from drifting into anecdotes",
+    "prioritising early keeps the effort on the knowledge that would really hurt to lose, instead of trying to copy a whole career",
+    "leaves a written knowledge map and transfer notes that later colleagues can use even when no successor has been appointed yet",
+    "often felt as recognition by the departing person, which makes them more willing to share",
+    "letting the successor try the critical tasks before the last day shows which gaps the notes have not closed"
+  ],
+  "weaknesses": [
+    "needs months of lead time and regular sessions; started in the last two weeks it captures little",
+    "depends on the departing person's goodwill, which may be absent after a dispute, a dismissal or burnout",
+    "a moderator who knows nothing of the field may miss the critical points; one who knows too much may stop asking",
+    "much skilled judgement cannot be written down at all and still has to be built through practice afterwards",
+    "notes and maps go stale quickly unless someone owns them after the expert has gone",
+    "evidence is mostly practitioner guides and company case reports, not controlled studies"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 480,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://doi.org/10.1108/13673270810884246",
+    "https://wissensmanagement.ipk.fraunhofer.de/wp-content/uploads/2019/01/Leitfaden-Wissen-erfolgreich-bewahren-2.pdf",
+    "https://www.humanresourcesmanager.de/personalmanagement/wissensmanagemet-wissenstransfer-wie-das-wissen-im-unternehmen-bleibt/",
+    "https://chemanager-online.com/de/themen/perfekte-wissensuebergabe",
+    "https://www.nasa.gov/wp-content/uploads/2025/10/sustaining-knowledge-through-transitions.pdf",
+    "https://hbr.org/2004/09/deep-smarts"
+  ],
+  "use_cases": [
+    "Someone who has been with us for decades is leaving soon, and almost everything they know was never put on paper; I want the important parts drawn out of them and recorded before their last day, not discovered missing afterwards.",
+    "A senior clerk in our planning department retires next spring; for decades every tricky case has gone to him, and the precedents, contacts and reasons he relies on exist nowhere but in his memory.",
+    "The engineer who built our production line in the nineties moves to our sister plant next year, and no one else can say why the machines are set the way they are or which supplier to ring when a particular part breaks.",
+    "Our club's long-time secretary is stepping down, and whom to ask at the council for permits, where the contracts and old minutes are kept and why past arrangements were made is all in his head, not on paper.",
+    "Our school's long-serving administrator retires at the end of the year; for decades she has dealt with the authorities, the suppliers and the building, and almost none of what she knows is recorded.",
+    "The head of the municipal land registry retires after thirty-five years; she knows which old contracts still bind the town and why certain plots were treated as exceptions, and hardly any of it is on file.",
+    "When our previous expert retired, her contacts and her reasons for arranging things as she did left with her, and rebuilding them took a year; another long-timer leaves next year and we want to start recording what he knows now."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 5
+  },
+  "audience": [
+    "departing experts and retiring staff",
+    "successors",
+    "line managers",
+    "human resources",
+    "public administration",
+    "school leadership",
+    "knowledge managers"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-18"
+}
