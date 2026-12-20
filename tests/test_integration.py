@@ -1141,6 +1141,12 @@ PROBES = [
         "partway through whether we should keep paying for them.",
         "Stage_Gate_Process",
     ),
+    (
+        "We are about to cut the evening bus route to save money, and I want to know "
+        "beforehand whether older residents, night-shift workers or people without a car "
+        "will be hit much harder than everyone else.",
+        "Equality_Impact_Assessment",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2184,6 +2190,12 @@ PROBES_DE = [
         "Bei uns laufen Pilotprojekte ewig weiter, auch wenn längst klar ist, dass nichts daraus "
         "wird; abgebrochen wurde noch nie eines.",
         "Stage_Gate_Process",
+    ),
+    (
+        "Wir wollen die Aufnahmeregeln für die Kita ändern, und ich fürchte, dass "
+        "Alleinerziehende oder Familien, die kaum Deutsch sprechen, dabei ins Hintertreffen "
+        "geraten, ohne dass es jemand merkt.",
+        "Equality_Impact_Assessment",
     ),
 ]
 
