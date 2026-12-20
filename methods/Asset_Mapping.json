@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "Asset_Mapping",
+  "name": "Asset Mapping",
+  "category": "analysis",
+  "use_case": "People in a neighbourhood, village or school catchment only ever see reports on what their area lacks, while what its residents can do and what is already there to use has never been recorded. Residents and local partners inventory the gifts and skills of individuals, the clubs and informal groups, the local businesses and public institutions, and the rooms, land and meeting places, put them on a street map or wall chart, and then connect several of them to start something the community runs itself instead of waiting for help from outside.",
+  "strengths": [
+    "turns attention from a list of deficits to resources people can act on now, which gives residents a reason to take part",
+    "makes visible the contributions of people usually treated only as clients, such as older residents, unemployed people or recent arrivals",
+    "the inventory itself creates contacts: asking neighbours what they can do invites them to offer it",
+    "cheap to run with paper maps, sticky notes and door-to-door conversations; no specialist software is needed",
+    "produces a concrete, shareable directory that later projects and newcomers can reuse"
+  ],
+  "weaknesses": [
+    "collecting individual skills house by house takes many volunteers and weeks of time",
+    "a finished map changes nothing by itself; many inventories end in a drawer because nobody organises the connecting step",
+    "can be misused to suggest that a poor area needs no public money or services, a criticism raised against the wider asset-based approach",
+    "marginalised groups may be missed or undervalued unless they help design the questions and do the asking",
+    "the map dates quickly as people move, clubs fold and shops close, so it needs a keeper who updates it"
+  ],
+  "complexity_score": 2,
+  "estimated_duration": {
+    "min_minutes": 180,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://archive.org/details/buildingcommunit0000kret",
+    "https://ctb.ku.edu/en/table-of-contents/assessment/assessing-community-needs-and-resources/identify-community-assets/main",
+    "https://dspace.library.uvic.ca/items/046c7a5f-4a32-4c10-a761-53c57fb5aa7e",
+    "https://en.wikipedia.org/wiki/Asset-based_community_development"
+  ],
+  "use_cases": [
+    "Newspaper stories about our part of town mention only unemployment, vandalism and poverty. Before we plan anything ourselves, I'd like us to write down what our neighbours are good at, which groups already meet here, and which halls and patches of green stand empty or underused.",
+    "Our village has lost its shop and its pub, and the council only ever hears what is missing. A few of us want to list who can repair, cook, drive, teach or garden, and what the church hall, the sports club and the farms could offer, and then see what we could get going with that.",
+    "Our school has no money for afternoon and holiday activities, so we want to find out which parents, grandparents, retired neighbours, associations, companies and premises in the school's surroundings could offer time, skills or space.",
+    "Neighbours on my street have talents hardly anyone has heard of: a retired electrician, a woman who sews, a man who speaks four languages. I'd like to ask every household what they could share or teach and put it all in one place.",
+    "A social-services department wants to stop seeing older residents only as cases with needs and to find out which neighbours, faith groups, cafés and associations in each district already look out for them, so that its support can build on those ties.",
+    "District social workers in a deprived quarter are tired of needs surveys and want residents to list, street by street, the clubs, workshops, corner shops, prayer rooms and informal meeting spots they actually use, and who keeps each of them going.",
+    "We'd like to start a repair café and a tool library in our part of town but have no funding. Who in the area could lend a room, fix things, donate tools or spread the word?"
+  ],
+  "contexts": [
+    "public-sector",
+    "nonprofit",
+    "education"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 5,
+    "max_people": 60
+  },
+  "audience": [
+    "community and neighbourhood workers",
+    "residents' and neighbourhood associations",
+    "municipal social and urban-renewal services",
+    "school leadership and parents' councils",
+    "village councils and local volunteers",
+    "nonprofit and church community projects"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-20"
+}

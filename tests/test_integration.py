@@ -1147,6 +1147,12 @@ PROBES = [
         "will be hit much harder than everyone else.",
         "Equality_Impact_Assessment",
     ),
+    (
+        "Every study of our neighbourhood only counts what is wrong here. I want to find out "
+        "which skills, clubs, shops and places the people around us actually have that we "
+        "could build on.",
+        "Asset_Mapping",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2196,6 +2202,12 @@ PROBES_DE = [
         "Alleinerziehende oder Familien, die kaum Deutsch sprechen, dabei ins Hintertreffen "
         "geraten, ohne dass es jemand merkt.",
         "Equality_Impact_Assessment",
+    ),
+    (
+        "Wir möchten am Nachmittag ein Angebot für die Kinder unserer Schule aufziehen, haben "
+        "aber kein Geld. Welche Leute, Vereine, Betriebe und Räume rund um die Schule könnten "
+        "wir dafür gewinnen?",
+        "Asset_Mapping",
     ),
 ]
 
