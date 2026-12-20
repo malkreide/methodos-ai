@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "Equality_Impact_Assessment",
+  "name": "Equality Impact Assessment (EqIA)",
+  "category": "analysis",
+  "use_case": "Before a new policy, rule, service change, budget cut or selection procedure is decided, the people responsible need to find out whether it would treat some groups of people worse than others, for example by sex, age, ethnic origin, language, religion, disability, family situation or income; gather figures and the views of those groups; change or soften the plan where someone would be put at a disadvantage; and record the result and how the actual effects will be watched afterwards.",
+  "strengths": [
+    "asks the question while the decision is still open, when criteria, exceptions or support measures can still be added cheaply",
+    "makes indirect disadvantage visible: a rule that treats everyone the same on paper can still land very differently on different groups",
+    "forces the decision-maker to look at evidence about the people concerned and, ideally, to hear from them, instead of relying on assumptions",
+    "produces a written record of what was considered and what was changed, which UK courts treat as important evidence that a public body has had due regard to equality",
+    "the same basic sequence (screen, analyse, weigh, act, monitor) is used for gender impact assessment in EU member states and for health equity assessment in local government, so guidance and examples transfer",
+    "an evaluation in one Australian local council found that almost every assessment led to concrete changes in the policy or programme assessed"
+  ],
+  "weaknesses": [
+    "easily becomes a form filled in after the decision has been made, which only documents it",
+    "good data broken down by group is often missing, especially for small groups, so judgements rest on thin evidence",
+    "the groups most likely to be disadvantaged are often the hardest to reach in a consultation",
+    "looking at one characteristic at a time can miss people who belong to several groups at once, such as older migrant women",
+    "it identifies disadvantage but does not decide how much of it is acceptable for the aim pursued; that remains a political or management judgement",
+    "whether an assessment is required, and in which form, depends on the jurisdiction; the UK Equality Act 2010 requires due regard, not a particular document"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 120,
+    "max_minutes": 960
+  },
+  "references": [
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/149",
+    "https://www.gov.uk/government/publications/letter-to-ministers-on-public-sector-equality-duty-assessments/letter-to-ministers-on-public-sector-equality-duty-assessments",
+    "https://www.gov.uk/government/publications/public-sector-equality-duty",
+    "https://eige.europa.eu/gender-mainstreaming/toolkits/gender-impact-assessment",
+    "https://doi.org/10.1186/s12939-024-02266-5",
+    "https://en.wikipedia.org/wiki/Equality_impact_assessment"
+  ],
+  "use_cases": [
+    "It sounds fair because the new rule is the same for everyone, but I suspect it will land much harder on some people than on others. How do we check that properly before it is adopted, and write down what we will do about it?",
+    "We plan to cut some bus services to balance the budget. Before deciding, we want to find out which passengers, for example pupils, pensioners or people who cannot drive, would suffer far more from it than others, and what we could do for them.",
+    "Before we change the rules on who gets a nursery place, we want to check whether single parents or families who speak little German would be put at a disadvantage.",
+    "The council wants to raise the charges for swimming lessons, adult education courses and the after-school club. Before it goes to the vote, we want to see which households would struggle most to pay, such as single parents or people on low wages, and whether a reduced rate is needed.",
+    "Our school authority wants new criteria for allocating places at oversubscribed secondary schools. Before the board votes, we need to show whether children from poorer households, pupils with a disability, or girls compared with boys would come off worse under the new criteria than under the old ones.",
+    "The council has to save money and proposes closing two of its five citizens' advice branches. Councillors want evidence, before the decision, of which residents would lose most by age, origin, disability or income, what those residents themselves say, and what could soften the blow.",
+    "Our hospital is introducing a new uniform and dress code for all staff. Before it is signed off, HR wants to know whether it disadvantages employees who wear a headscarf or turban, pregnant staff, or people of one sex, and whether the hygiene aim could be met in a way that excludes nobody.",
+    "As a public body we have to show that equality was properly considered before the committee decides on the spending cuts; the papers need a record of the likely effects on each protected group, what we learned from them, and what we will change.",
+    "Our food bank wants to replace walk-in collection with booked slots. Before switching, we want to find out which of our clients would find it harder to get food, for instance people who speak little English, older clients or those without phone credit, and how to keep a way in for them.",
+    "The university plans new rules for awarding hardship grants to students. Before they apply, the equality office asks whether students with caring duties, international students, disabled students or those from families with no money behind them would gain or lose compared with now."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 10
+  },
+  "audience": [
+    "public administration and councils",
+    "policy officers",
+    "school authorities and school leadership",
+    "equality and diversity officers",
+    "HR",
+    "nonprofit boards and service managers",
+    "universities"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-20"
+}

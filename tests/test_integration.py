@@ -1141,6 +1141,28 @@ PROBES = [
         "partway through whether we should keep paying for them.",
         "Stage_Gate_Process",
     ),
+    (
+        "We are about to cut the evening bus route to save money, and I want to know "
+        "beforehand whether older residents, night-shift workers or people without a car "
+        "will be hit much harder than everyone else.",
+        "Equality_Impact_Assessment",
+    ),
+    (
+        "Every study of our neighbourhood only counts what is wrong here. I want to find out "
+        "which skills, clubs, shops and places the people around us actually have that we "
+        "could build on.",
+        "Asset_Mapping",
+    ),
+    (
+        "We want to know how loud it gets at night in every street of our district, but we "
+        "can't pay staff to go out and measure everywhere.",
+        "Citizen_Science",
+    ),
+    (
+        "The construction estimate for our new fire station came in 15 percent above the approved "
+        "credit, and we don't want to simply delete rooms the crews actually need.",
+        "Value_Engineering",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2184,6 +2206,28 @@ PROBES_DE = [
         "Bei uns laufen Pilotprojekte ewig weiter, auch wenn längst klar ist, dass nichts daraus "
         "wird; abgebrochen wurde noch nie eines.",
         "Stage_Gate_Process",
+    ),
+    (
+        "Wir wollen die Aufnahmeregeln für die Kita ändern, und ich fürchte, dass "
+        "Alleinerziehende oder Familien, die kaum Deutsch sprechen, dabei ins Hintertreffen "
+        "geraten, ohne dass es jemand merkt.",
+        "Equality_Impact_Assessment",
+    ),
+    (
+        "Wir möchten am Nachmittag ein Angebot für die Kinder unserer Schule aufziehen, haben "
+        "aber kein Geld. Welche Leute, Vereine, Betriebe und Räume rund um die Schule könnten "
+        "wir dafür gewinnen?",
+        "Asset_Mapping",
+    ),
+    (
+        "Unsere Schülerinnen und Schüler sollen erleben, wie echte Forschung funktioniert, und "
+        "selbst Daten für ein laufendes Projekt der Uni sammeln.",
+        "Citizen_Science",
+    ),
+    (
+        "Der Kostenvoranschlag für den neuen Werkhof liegt deutlich über dem bewilligten Kredit, und "
+        "wir wollen sparen, ohne dass das Gebäude für die Leute, die darin arbeiten, schlechter wird.",
+        "Value_Engineering",
     ),
 ]
 
