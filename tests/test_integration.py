@@ -1158,6 +1158,11 @@ PROBES = [
         "can't pay staff to go out and measure everywhere.",
         "Citizen_Science",
     ),
+    (
+        "The construction estimate for our new fire station came in 15 percent above the approved "
+        "credit, and we don't want to simply delete rooms the crews actually need.",
+        "Value_Engineering",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2218,6 +2223,11 @@ PROBES_DE = [
         "Unsere Schülerinnen und Schüler sollen erleben, wie echte Forschung funktioniert, und "
         "selbst Daten für ein laufendes Projekt der Uni sammeln.",
         "Citizen_Science",
+    ),
+    (
+        "Der Kostenvoranschlag für den neuen Werkhof liegt deutlich über dem bewilligten Kredit, und "
+        "wir wollen sparen, ohne dass das Gebäude für die Leute, die darin arbeiten, schlechter wird.",
+        "Value_Engineering",
     ),
 ]
 

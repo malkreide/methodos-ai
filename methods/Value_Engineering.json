@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Value_Engineering",
+  "name": "Value Engineering (Value Analysis)",
+  "category": "analysis",
+  "use_case": "A building, product or service as designed costs more than the money available, and the usual reflex is to strike whole parts or to downgrade everything a little until the result is poor. Value engineering takes the design apart by what each element has to do rather than by what it is: a mixed team names every function in two words, a verb and a noun such as 'keep rain out' or 'admit daylight', estimates what each function costs today, separates the functions the users really need from those that exist out of habit or for show, looks for cheaper ways to deliver the expensive ones and checks the alternatives, so that cost comes down while what the users depend on stays.",
+  "strengths": [
+    "saves money without deleting what the users need, because the question is what a part must do, not which part can go",
+    "shows where the money really sits: a few functions usually carry most of the cost",
+    "a team that did not draw the design sees habits and gold-plating the designers no longer notice",
+    "works on buildings, roads, products, forms and services alike, since every one of them can be described by its functions",
+    "the verb-noun descriptions open the search to solutions that look nothing like the present one",
+    "leaves a written trail of what was changed, what it saves and what it costs in function, which a council or a board can check"
+  ],
+  "weaknesses": [
+    "costing each function is laborious; when the cost data are rough, the priorities are rough too",
+    "comes too late if it is run after the design is frozen: changes then cost redesign fees and delay",
+    "designers can feel judged by an outside team and defend every detail instead of looking for better answers",
+    "easily slides into plain cost-cutting under the label, with the function analysis skipped",
+    "savings that move costs into later years, such as cheaper materials that need more upkeep, are only caught if running costs are counted too",
+    "a full study with a trained facilitator takes several days of a whole team's time"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": { "min_minutes": 480, "max_minutes": 2400 },
+  "references": [
+    "https://en.wikipedia.org/wiki/Value_engineering",
+    "https://de.wikipedia.org/wiki/Wertanalyse",
+    "https://en.wikipedia.org/wiki/Lawrence_D._Miles",
+    "https://www.txdot.gov/manuals/des/pdp/chapter-4--preliminary-engineering/4-5-value-engineering.html",
+    "https://www.acquisition.gov/far/part-48"
+  ],
+  "use_cases": [
+    "The tenders for our new swimming hall came back far above the sum the voters approved, and instead of crossing out whole parts of the building we want to see which features cost a lot for what they actually do.",
+    "The plans for the care home extension are over the funding by a fifth; the architect, the head of nursing, the caretaker and the finance officer sit together to name what each room, wall and installation has to achieve before anyone decides where to save.",
+    "The quote for the new community centre is over the credit we were granted, and I don't want to just strike out rooms that the people using it need every day.",
+    "The cost estimate for our new building is a good tenth higher than the budget that was approved, and we'd rather not just drop rooms or facilities that people need.",
+    "Our new building is over its approved budget, and we need to cut costs without taking away what the occupants need.",
+    "Our product is too expensive to produce for the price buyers will pay; it has to get cheaper without taking away what they rely on.",
+    "We must spend less on running a service without it getting worse for the people who use it.",
+    "The housing of our household appliance is made of twelve parts; the engineers ask what each one is for and whether fewer or cheaper parts could do the same job.",
+    "Every item in the drawings seems necessary, yet the total is too high. How do we tell what the building really has to do from what is there only out of habit or for appearance?",
+    "Before a road bridge goes to tender, engineers who did not draw it go through the design looking for cheaper ways to meet the same requirements for load, safety and lifespan.",
+    "The waste collection round has to cost the municipality less; instead of trimming every part of it, we want to find out which parts residents really depend on and which are expensive habits.",
+    "The town hall renovation costs more than the council approved. Cheaper floors, windows and fittings everywhere would make it shabby; we want to save where the money buys little and keep paying for what the staff and visitors rely on."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": { "min_people": 4, "max_people": 12 },
+  "audience": [
+    "building and construction committees",
+    "architects and engineers",
+    "municipal building departments",
+    "product development teams",
+    "procurement and cost planning",
+    "service managers",
+    "project owners"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-20"
+}
