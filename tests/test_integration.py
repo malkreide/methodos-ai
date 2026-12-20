@@ -1118,6 +1118,29 @@ PROBES = [
         "questionnaires never reach the families we most need to hear from.",
         "Photovoice",
     ),
+    (
+        "Our city has been putting bus, parking and air-quality data on an open portal for two "
+        "years, yet almost nobody does anything with it. How do we get programmers and students "
+        "from outside to turn it into something useful?",
+        "Hackathon",
+    ),
+    (
+        "As a department head I only ever hear what my own boss thinks of me; I'd like the "
+        "people who work for me, my colleagues and I myself to rate how I lead, anonymously, "
+        "and compare the results.",
+        "Three_Sixty_Degree_Feedback",
+    ),
+    (
+        "Our school secretary of thirty years retires in spring and she is the only one who "
+        "really knows how half of our processes work. How do we get that out of her head "
+        "before she goes?",
+        "Expert_Debriefing",
+    ),
+    (
+        "Our new initiatives get their whole budget signed off on day one, and nobody ever checks "
+        "partway through whether we should keep paying for them.",
+        "Stage_Gate_Process",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2138,6 +2161,29 @@ PROBES_DE = [
         "Die Jugendlichen im Quartier sagen bei Umfragen nichts, wir wollen ihren Alltag mit "
         "ihren eigenen Augen sehen und den Gemeinderat davon überzeugen.",
         "Photovoice",
+    ),
+    (
+        "Wir stellen seit zwei Jahren Verkehrs- und Umweltdaten frei ins Netz, aber kaum jemand "
+        "macht etwas daraus. Wie bringen wir Programmiererinnen, Studierende und Bürger dazu, "
+        "damit rasch brauchbare Anwendungen zu bauen?",
+        "Hackathon",
+    ),
+    (
+        "Als Schulleiterin bekomme ich nur Rückmeldungen von der Schulpflege; wie mein "
+        "Kollegium meine Führung erlebt, weiss ich nicht. Ich möchte eine anonyme Einschätzung "
+        "von Lehrpersonen, Vorgesetzten und mir selbst nebeneinanderlegen.",
+        "Three_Sixty_Degree_Feedback",
+    ),
+    (
+        "Unser Hauswart geht nach 25 Jahren in Pension und nur er weiss, wo welche Leitung "
+        "durchgeht, welche Firma man wofür anruft und warum vieles so eingerichtet ist. Wie "
+        "sichern wir dieses Wissen, bevor er weg ist?",
+        "Expert_Debriefing",
+    ),
+    (
+        "Bei uns laufen Pilotprojekte ewig weiter, auch wenn längst klar ist, dass nichts daraus "
+        "wird; abgebrochen wurde noch nie eines.",
+        "Stage_Gate_Process",
     ),
 ]
 

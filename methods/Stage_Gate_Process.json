@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "Stage_Gate_Process",
+  "name": "Stage-Gate Process",
+  "category": "decision-making",
+  "use_case": "Money and staff for a new project are committed in full at the outset, and after that nobody has to decide again whether it should go on, so weak projects are never stopped and keep using resources that better ones need. Splitting the work into stages, each closed by a checkpoint at which the people who hold the budget and the staff judge the project against criteria known in advance and decide to continue, stop, pause or send it back, releases funding one stage at a time and makes stopping a project a planned decision.",
+  "strengths": [
+    "commits money and people in small instalments, so the amount at stake is lowest exactly when least is known about the project",
+    "stopping a project becomes an expected outcome of a meeting that was scheduled anyway, rather than a loss of face for whoever proposed it",
+    "the criteria are agreed before the project is presented, which makes it harder to wave through a favourite or to sink an unloved one",
+    "puts several projects in front of the same decision-makers with the same questions, so weak ones free up resources for strong ones",
+    "each checkpoint states what evidence must be ready next time, which tells the project team what to work on in the coming stage",
+    "can be scaled: a small, low-risk project may go through two or three checkpoints, a large one through five"
+  ],
+  "weaknesses": [
+    "turns into paperwork when the checkpoints ask for long documents instead of a few decisive pieces of evidence",
+    "checkpoints that never say no are worse than none: they give a weak project an official stamp of approval",
+    "the decision-makers must really hold the money and the staff for the next stage; a committee that can only recommend cannot stop anything",
+    "a fixed sequence of stages suits work whose shape is known in advance; exploratory or software work changes direction too often for long linear stages",
+    "projects can be cut too early when the criteria favour quick, measurable returns over ideas that need time to mature",
+    "takes up senior people's time regularly, and delays build up when a checkpoint has to wait for a meeting slot"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 60,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://www.stage-gate.com/blog/the-stage-gate-model-an-overview/",
+    "https://en.wikipedia.org/wiki/Phase-gate_process",
+    "https://www.gov.uk/government/publications/gate-review-0-strategic-assessment"
+  ],
+  "use_cases": [
+    "Every idea that makes it onto our development list is still alive two years later; we have dozens of half-built products and not one has ever been cancelled.",
+    "The entire budget for a new project is approved when it starts, and no one is ever required to ask midway whether the money is still well spent.",
+    "We start pilot schemes readily, yet none has ever been cancelled: even those that clearly are not working keep their funding, because nobody holding the budget is ever asked to decide on it.",
+    "The board approves the full sum for a new digital service at the outset and only hears about it again when the money has been used up.",
+    "Once a project has a senior sponsor it is never stopped, so weak projects keep tying up the staff time that our promising ones would need.",
+    "A government office funds innovation projects and wants to pay out the money in tranches, each released only after a panel has seen agreed evidence and confirmed that the project should carry on.",
+    "A university's teaching-innovation fund hands out each grant in full at the start; it wants to pay in instalments and end projects that do not reach the results they promised at the agreed checkpoints.",
+    "Before we sign off a large investment, we want to commit only the share the next phase needs and agree now the point at which we would pull out."
+  ],
+  "contexts": [
+    "business",
+    "public-sector",
+    "education"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote"
+  ],
+  "group_size": {
+    "min_people": 3,
+    "max_people": 12
+  },
+  "audience": [
+    "executive boards",
+    "innovation and product managers",
+    "portfolio and programme offices",
+    "public-sector funding bodies",
+    "university research and teaching funds"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-18"
+}
