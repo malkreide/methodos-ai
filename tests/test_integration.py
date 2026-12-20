@@ -1153,6 +1153,11 @@ PROBES = [
         "could build on.",
         "Asset_Mapping",
     ),
+    (
+        "We want to know how loud it gets at night in every street of our district, but we "
+        "can't pay staff to go out and measure everywhere.",
+        "Citizen_Science",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2208,6 +2213,11 @@ PROBES_DE = [
         "aber kein Geld. Welche Leute, Vereine, Betriebe und Räume rund um die Schule könnten "
         "wir dafür gewinnen?",
         "Asset_Mapping",
+    ),
+    (
+        "Unsere Schülerinnen und Schüler sollen erleben, wie echte Forschung funktioniert, und "
+        "selbst Daten für ein laufendes Projekt der Uni sammeln.",
+        "Citizen_Science",
     ),
 ]
 

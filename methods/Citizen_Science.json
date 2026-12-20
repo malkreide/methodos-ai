@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "Citizen_Science",
+  "name": "Citizen Science",
+  "category": "analysis",
+  "use_case": "We need observations or measurements from far more places, nights or seasons than our own people could ever cover: noise or air readings across a district, counts of animals and plants across a region, water samples along a river, damaged pavements across a town, or thousands of handwritten pages to be typed up. Volunteers, residents or pupils could gather them, but only if everyone follows the same simple procedure, gets trained and supported, has their records checked and later hears what came out of the work they contributed to.",
+  "strengths": [
+    "covers far more places, dates and hours than paid fieldwork could, at a fraction of the cost",
+    "volunteers notice things locally that professionals passing through would miss",
+    "participants, pupils included, learn how measuring, sampling and checking evidence actually work",
+    "residents who collected the figures themselves trust and use the results more than a report handed to them",
+    "a long-running scheme builds a time series that no single study could afford",
+    "can start from a question residents raise themselves, which brings neglected local issues onto the research agenda"
+  ],
+  "weaknesses": [
+    "data quality varies between volunteers; without training, plausibility checks and expert verification the results will not be trusted",
+    "volunteers go where they live and when they have time, so coverage is uneven and must be corrected for in the analysis",
+    "recruiting, training, answering questions and keeping people motivated takes a coordinator for the whole duration",
+    "participants who never hear what happened to their records drop out and do not come back",
+    "measuring devices, apps and data handling cost money and raise questions of privacy and data ownership",
+    "the organisers' research question can crowd out what participants care about unless both are agreed at the start"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 1200,
+    "max_minutes": 9600
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Citizen_science",
+    "https://nora.nerc.ac.uk/id/eprint/20678/1/N020678BK.pdf",
+    "https://ecologyandsociety.org/vol17/iss2/art29/"
+  ],
+  "use_cases": [
+    "Residents keep complaining about traffic din and bad air, but the authority has two fixed monitoring stations for the whole town. We would like householders to put a small sensor on their balcony or take readings with a phone at agreed times, all following one instruction sheet, so that we get a map we could never pay for ourselves.",
+    "I would like my class to do genuine science instead of worksheets: count, sample or measure something for a study that researchers at a university really depend on, see their own entries appear in the shared dataset and hear later what the scientists concluded from it.",
+    "The regional authority expects us to report how hedgehogs, butterflies and amphibians are faring, but a handful of rangers cannot survey every meadow and pond. Hundreds of volunteers could count on the same weekend each year, using one counting sheet and an identification guide.",
+    "A river association wants anglers, walkers and nearby households to test the water at fixed spots every month with the same test kit, so the environment agency gets a long series of results from stretches it never samples.",
+    "Our archive holds thousands of handwritten registers, ship logs and old weather diaries that nobody has time to type up. Online volunteers could transcribe and tag the pages, with every page done by several people and disagreements sent to an expert.",
+    "Wheelchair users and parents with prams know exactly where kerbs are too high, lifts are broken or crossings are unsafe. We want them to record these spots with a phone, photo and location in a fixed format, so the roads department can plan repairs from their records.",
+    "As researchers we need observations from across the whole country, year after year. Only volunteers can provide that coverage, but reviewers will ask whether amateurs' records are reliable, so the procedure, training and checking have to be designed for it from the start."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 10,
+    "max_people": 10000
+  },
+  "audience": [
+    "environment and planning departments",
+    "municipal administrations",
+    "teachers and schools",
+    "universities and research institutes",
+    "museums, archives and libraries",
+    "nature conservation organisations",
+    "community and residents' associations"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-20"
+}
