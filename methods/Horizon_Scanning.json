@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Horizon_Scanning",
+  "name": "Horizon Scanning",
+  "category": "strategy",
+  "use_case": "Changes that were foreseeable, such as a law debated for years, a slowly spreading technology or a shift in the population an organisation serves, keep taking it by surprise. A few scanners keep watch over chosen sources for early signs of change, record them in one shared format, and meet regularly to group them into emerging issues and judge which ones need attention while there is still time.",
+  "strengths": [
+    "turns noticing change from luck and individual reading habits into a routine with named people, sources and dates",
+    "catches developments at the fringe, in other countries or in other fields, long before they reach the mainstream news",
+    "a shared record of hints shows when scattered small signs start to point the same way",
+    "cheap to start: a few scanners, a shared table and one review session a month are enough",
+    "builds an outward-looking habit among staff and gives decision-makers early warning instead of a late briefing",
+    "its findings feed directly into scenario work, risk registers and strategy reviews"
+  ],
+  "weaknesses": [
+    "most hints lead nowhere, and the value only shows over months, which makes the routine easy to cut",
+    "scanners see what they already expect unless sources and people are deliberately varied",
+    "without an agreed route to decision-makers the findings pile up unread",
+    "keeping volunteers contributing over a long period is hard; reminders are often ignored",
+    "it detects and flags changes, but does not by itself work out their consequences or what to do about them",
+    "automated news and text-mining tools produce volume quickly but miss the odd, faint signs that matter most"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 90,
+    "max_minutes": 240
+  },
+  "references": [
+    "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+    "https://www.eea.europa.eu/en/analysis/publications/horizon-scanning-tips",
+    "https://www.gov.uk/government/publications/a-practical-review-of-horizon-scanning-approaches-tools-and-techniques",
+    "https://en.wikipedia.org/wiki/Horizon_scanning"
+  ],
+  "use_cases": [
+    "Legislation and technology keep moving on and we are always the last to hear, so we end up rushing to comply; we would like to know about such things years before they take effect.",
+    "A social services department wants a few staff to keep an eye on draft bills, court rulings, research reports and what caseworkers hear from clients, and to bring those early hints to a standing monthly review where management chooses what to follow up.",
+    "A hospital keeps learning about new treatments and devices only when patients ask for them; it wants someone to follow trial registers, approval decisions and specialist conferences continuously and warn the budget planners a year or two ahead.",
+    "Our department only learns about upcoming legislation when the implementation deadline is a few weeks off; we want an early-warning habit that flags such developments long before.",
+    "Our membership is changing and we only notice when people stop coming; as a small association we want volunteers to jot down anything odd they see in our field and to look at those notes together every quarter.",
+    "A mid-sized firm heard about a change to packaging and recycling regulations only when its largest customer demanded proof of compliance, and now wants an ongoing watch on regulators, trade press and pilot projects abroad.",
+    "Between our strategy reviews, which come every four or five years, nobody looks outward at all; we need a light routine that keeps collecting small hints of change, sorts them into themes and flags the few worth a closer look.",
+    "A university library realised too late that students had switched to new ways of finding and reading sources; it wants staff to log early sightings of changing habits and tools and discuss them each term before deciding on services."
+  ],
+  "contexts": [
+    "public-sector",
+    "business",
+    "nonprofit",
+    "education"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 2,
+    "max_people": 15
+  },
+  "audience": [
+    "foresight and policy teams",
+    "public administrations and agencies",
+    "strategy and planning staff",
+    "health and social care planners",
+    "associations and nonprofits",
+    "universities and libraries"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-21"
+}

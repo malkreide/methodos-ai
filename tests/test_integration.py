@@ -1163,6 +1163,11 @@ PROBES = [
         "credit, and we don't want to simply delete rooms the crews actually need.",
         "Value_Engineering",
     ),
+    (
+        "Every time a new regulation or technology hits us we only find out when it is already "
+        "too late to prepare; we want a regular way of spotting such things early.",
+        "Horizon_Scanning",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2228,6 +2233,11 @@ PROBES_DE = [
         "Der Kostenvoranschlag für den neuen Werkhof liegt deutlich über dem bewilligten Kredit, und "
         "wir wollen sparen, ohne dass das Gebäude für die Leute, die darin arbeiten, schlechter wird.",
         "Value_Engineering",
+    ),
+    (
+        "Neue Gesetze oder Entwicklungen erwischen unser Amt jedes Mal kalt, obwohl man sie hätte "
+        "kommen sehen können. Wie bemerken wir so etwas künftig früh genug?",
+        "Horizon_Scanning",
     ),
 ]
 
