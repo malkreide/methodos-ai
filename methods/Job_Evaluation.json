@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Job_Evaluation",
+  "name": "Job Evaluation (Point-Factor Method)",
+  "category": "analysis",
+  "use_case": "Staff doing quite different kinds of work in the same organisation feel paid unfairly against one another, a newly created post has to be placed in the salary scale, or jobs held mostly by women seem to earn less than jobs held mostly by men although they ask as much. Instead of judging the people who hold the posts, a joint group describes each job and rates what it demands on the same weighted factors, such as knowledge and skill, responsibility, mental and physical effort and working conditions, adds up the points and places the jobs in pay grades whose order can be explained.",
+  "strengths": [
+    "rates the job, not the person holding it, so the discussion moves away from who is liked or who negotiated hardest",
+    "every job is assessed on the same factors, which makes demands visible that are easily overlooked, such as the physical strain of care work or the responsibility of handling people in distress",
+    "the written factor plan, the level descriptions and the score of each job give a reason for every grade that can be shown to staff, staff representatives or a court",
+    "the point method breaks demands into separate factors, which the ILO guide on equal pay recommends over whole-job ranking because hidden bias against jobs held mostly by women can then be found and corrected",
+    "once the scheme exists, a new or changed post can be graded in an afternoon against posts that are already scored",
+    "used for decades in public pay systems, for example in the nine-factor system of the US federal civil service, so tested factor plans and guidance are available"
+  ],
+  "weaknesses": [
+    "the choice of factors and their weights is itself a value judgement; a scheme that weights physical strength or budget size heavily and ignores emotional or caring demands reproduces the old pay order with a scientific look",
+    "it gives the internal order of jobs, not the money: what a grade is paid still depends on budgets, the labour market and collective agreements",
+    "describing and scoring every job takes weeks to months and needs trained evaluators, job holders and their managers",
+    "results can be inflated when job descriptions are written to collect points, so descriptions need checking with job holders and supervisors",
+    "a grade that goes down raises hard questions about protecting current pay, and a grade that goes up costs money that may not have been planned",
+    "it says nothing about how well a person does the job; individual performance and pay progression need separate procedures"
+  ],
+  "complexity_score": 4,
+  "estimated_duration": {
+    "min_minutes": 480,
+    "max_minutes": 4800
+  },
+  "references": [
+    "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_norm/%40declaration/documents/publication/wcms_122372.pdf",
+    "https://www.acas.org.uk/equal-pay/equal-pay-law",
+    "https://www.opm.gov/policy-data-oversight/classification-qualifications/classifying-general-schedule-positions/introduction-to-position-classification-standards.pdf",
+    "https://de.wikipedia.org/wiki/Arbeitsbewertung",
+    "https://en.wikipedia.org/wiki/Comparable_worth"
+  ],
+  "use_cases": [
+    "Our salary scale for porters, cleaners and receptionists was fixed post by post over the decades, and there is no written reason why one of these jobs sits in a higher salary grade than another.",
+    "Our maintenance staff are convinced they are paid less than the clerical staff for work that is every bit as hard, and the salary grade of each job was never justified.",
+    "We have created a post for a digital coordinator and must decide which salary grade it goes into. Its manager wants a high grade, the head of finance a low one, and we have no yardstick for grading posts.",
+    "Our kitchen staff, nearly all women, are paid two salary grades below our drivers, nearly all men, and the staff representatives want to know whether the two jobs really differ that much in what they demand.",
+    "A new law obliges us to show that women and men get equal pay for work of equal value, and we can only do that if we can say which of our very different jobs are worth the same.",
+    "Why does the mechanic who looks after our vans earn more than the woman who runs payroll? Both jobs ask a lot, just in different ways, and I want a fair way of weighing one against the other.",
+    "In unserer Verwaltung fühlen sich ganze Berufsgruppen beim Lohn zurückgesetzt, und die Einreihung der Funktionen in die Lohnklassen beruht auf keiner nachvollziehbaren Bewertung.",
+    "Warum die Bibliothekarin in einer tieferen Lohnklasse ist als der Mitarbeiter im Werkdienst, obwohl ihre Arbeit mindestens so viel verlangt, lässt sich mit nichts belegen.",
+    "Für eine neu geschaffene Funktion müssen wir die Lohnklasse festlegen und haben keinen Massstab, um sie mit dem Lohn der bestehenden Funktionen zu vergleichen."
+  ],
+  "contexts": [
+    "public-sector",
+    "business",
+    "nonprofit",
+    "education"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid"
+  ],
+  "group_size": {
+    "min_people": 4,
+    "max_people": 12
+  },
+  "audience": [
+    "HR and pay specialists",
+    "public administration and municipal employers",
+    "staff representatives and unions",
+    "equal opportunities officers",
+    "executive boards and school authorities as employers",
+    "nonprofit management"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-21"
+}

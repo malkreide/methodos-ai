@@ -1174,6 +1174,12 @@ PROBES = [
         "stays, what gets rewritten and what goes.",
         "Content_Audit",
     ),
+    (
+        "Our caretakers say they earn less than the school secretaries although their work is "
+        "just as demanding, and we have no consistent way to decide which pay band each kind of "
+        "position belongs in.",
+        "Job_Evaluation",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2250,6 +2256,12 @@ PROBES_DE = [
         "doppelt, und niemand weiss, wem welche Seite gehört. Vor dem Umzug auf das neue System "
         "wollen wir jede Seite erfassen und entscheiden, was bleibt und was weg kann.",
         "Content_Audit",
+    ),
+    (
+        "In unserer Gemeindeverwaltung fühlen sich die Hauswarte gegenüber dem Sekretariatspersonal "
+        "lohnmässig benachteiligt, und wir können nicht begründen, warum eine Stelle in welcher "
+        "Lohnklasse eingereiht ist.",
+        "Job_Evaluation",
     ),
 ]
 
