@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "Content_Audit",
+  "name": "Content Audit (Content Inventory)",
+  "category": "analysis",
+  "use_case": "A website, intranet or shared document collection has grown for years without anyone keeping count: the editors cannot say how many pages and files it holds, who is responsible for each one, or which are out of date, duplicated or no longer linked from anywhere. Before moving to a new content management system, a relaunch or a clean-up, every page and file is listed in a spreadsheet with its address, owner, last update, visits and a quality rating, and each item then gets a decision — keep, update, merge or delete — and a named person who carries it out.",
+  "strengths": [
+    "replaces guesses about the size and state of a site with a complete, countable register of what is actually published",
+    "every item ends with an explicit decision and an owner, so outdated and duplicated material is removed rather than carried into the next system",
+    "combines facts that can be exported automatically (address, date, visits, links) with human judgement on accuracy and usefulness",
+    "shows which topics are covered several times with conflicting information and which ones are missing altogether",
+    "gives a migration project a realistic workload estimate: how many items must be rewritten, merged or moved",
+    "the same spreadsheet becomes the basis for regular reviews and for assigning responsibility after the project"
+  ],
+  "weaknesses": [
+    "large collections take weeks of tedious work; without sampling, prioritising or a time limit the audit stalls halfway",
+    "visit figures mislead on their own: a rarely opened page may be legally required or vital for a small group",
+    "quality ratings vary between reviewers unless the criteria are agreed and tried on a few items first",
+    "the register is out of date as soon as new pages are published; without a review cycle the problem returns",
+    "decisions to delete meet resistance from authors and units who feel their material is being judged",
+    "it shows what exists and how good it is, not whether people can understand, reach or use it; those questions need other methods"
+  ],
+  "complexity_score": 3,
+  "estimated_duration": {
+    "min_minutes": 960,
+    "max_minutes": 9600
+  },
+  "references": [
+    "https://www.nngroup.com/articles/content-audits/",
+    "https://dxtraining.iowa.gov/auditing-content",
+    "https://sites.georgetown.edu/content-strategy/content-process/review-your-content/",
+    "https://boxesandarrows.com/content-analysis-heuristics/",
+    "https://en.wikipedia.org/wiki/Content_audit",
+    "https://en.wikipedia.org/wiki/Content_inventory"
+  ],
+  "use_cases": [
+    "The regional transport authority's website holds more than four thousand pages and PDFs and its editors have lost count. When the new content management system arrives we do not want to carry expired fare notices, abandoned construction project pages and three versions of the same fee table across with it.",
+    "Our staff intranet dates back to 2013. Many pages have lost their author because the person left, some are opened twice a year, and some policies exist in several contradicting versions. We need a register of every page with its owner and last edit date, and a decision for each.",
+    "Our faculty's web pages still advertise courses that ended years ago, staff profiles list people who have retired, and hundreds of linked PDFs have never been checked; before the university-wide website move we want a complete record of what is published and what should happen to each item.",
+    "The statistics show that a small share of our pages gets almost all the visits while thousands are never opened, and search engines keep sending people to outdated price lists. The director asks what can be deleted, what must be rewritten and who is responsible for the rest.",
+    "Our charity's website has collected fifteen years of blog posts, campaign pages and annual reports as PDFs, and the same subject appears on five pages with different figures. We want to list it all and settle which pieces to merge and which to take offline.",
+    "No one has been assigned to keep our online help articles current, so customers follow instructions for product versions we no longer sell. We want to record every article with its owner, date and usage and then set up a regular review."
+  ],
+  "contexts": [
+    "public-sector",
+    "education",
+    "nonprofit",
+    "business"
+  ],
+  "formats": [
+    "in-person",
+    "hybrid",
+    "remote",
+    "async"
+  ],
+  "group_size": {
+    "min_people": 1,
+    "max_people": 10
+  },
+  "audience": [
+    "web editors and communications staff",
+    "intranet and knowledge managers",
+    "digital and IT project teams preparing a migration",
+    "university and school communications offices",
+    "content owners in departments",
+    "public administration web teams"
+  ],
+  "language": "en",
+  "owner": "Hayal Özkan",
+  "last_reviewed": "2026-12-21"
+}

@@ -1168,6 +1168,12 @@ PROBES = [
         "too late to prepare; we want a regular way of spotting such things early.",
         "Horizon_Scanning",
     ),
+    (
+        "Our website has grown to thousands of pages over the years and nobody can say which ones "
+        "are still current; before the relaunch we need to go through every page and decide what "
+        "stays, what gets rewritten and what goes.",
+        "Content_Audit",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2238,6 +2244,12 @@ PROBES_DE = [
         "Neue Gesetze oder Entwicklungen erwischen unser Amt jedes Mal kalt, obwohl man sie hätte "
         "kommen sehen können. Wie bemerken wir so etwas künftig früh genug?",
         "Horizon_Scanning",
+    ),
+    (
+        "Unser Intranet ist über die Jahre auf Tausende Seiten angewachsen, vieles ist veraltet oder "
+        "doppelt, und niemand weiss, wem welche Seite gehört. Vor dem Umzug auf das neue System "
+        "wollen wir jede Seite erfassen und entscheiden, was bleibt und was weg kann.",
+        "Content_Audit",
     ),
 ]
 
