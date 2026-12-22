@@ -1163,6 +1163,23 @@ PROBES = [
         "credit, and we don't want to simply delete rooms the crews actually need.",
         "Value_Engineering",
     ),
+    (
+        "Every time a new regulation or technology hits us we only find out when it is already "
+        "too late to prepare; we want a regular way of spotting such things early.",
+        "Horizon_Scanning",
+    ),
+    (
+        "Our website has grown to thousands of pages over the years and nobody can say which ones "
+        "are still current; before the relaunch we need to go through every page and decide what "
+        "stays, what gets rewritten and what goes.",
+        "Content_Audit",
+    ),
+    (
+        "Our caretakers say they earn less than the school secretaries although their work is "
+        "just as demanding, and we have no consistent way to decide which pay band each kind of "
+        "position belongs in.",
+        "Job_Evaluation",
+    ),
 ]
 
 # The same problems as a German-speaking user would put them. Not literal
@@ -2228,6 +2245,23 @@ PROBES_DE = [
         "Der Kostenvoranschlag für den neuen Werkhof liegt deutlich über dem bewilligten Kredit, und "
         "wir wollen sparen, ohne dass das Gebäude für die Leute, die darin arbeiten, schlechter wird.",
         "Value_Engineering",
+    ),
+    (
+        "Neue Gesetze oder Entwicklungen erwischen unser Amt jedes Mal kalt, obwohl man sie hätte "
+        "kommen sehen können. Wie bemerken wir so etwas künftig früh genug?",
+        "Horizon_Scanning",
+    ),
+    (
+        "Unser Intranet ist über die Jahre auf Tausende Seiten angewachsen, vieles ist veraltet oder "
+        "doppelt, und niemand weiss, wem welche Seite gehört. Vor dem Umzug auf das neue System "
+        "wollen wir jede Seite erfassen und entscheiden, was bleibt und was weg kann.",
+        "Content_Audit",
+    ),
+    (
+        "In unserer Gemeindeverwaltung fühlen sich die Hauswarte gegenüber dem Sekretariatspersonal "
+        "lohnmässig benachteiligt, und wir können nicht begründen, warum eine Stelle in welcher "
+        "Lohnklasse eingereiht ist.",
+        "Job_Evaluation",
     ),
 ]
 
