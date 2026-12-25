@@ -94,7 +94,7 @@ survives restarts in a named volume.
 
 | Endpoint | |
 |---|---|
-| `GET /` | The Methodos page — describe a problem, pick a method, apply it step by step |
+| `GET /` | The Methodos page — describe a problem, pick a method, apply it step by step. German or English like the console; method texts are English |
 | `GET /console` | Developer console — ask, read the explanation, rate a method, propose one, see raw scores. German or English, by browser language; `?lang=de` / `?lang=en` forces one |
 | `GET /docs` | OpenAPI, with every field documented |
 | `POST /query` | `{problem, top_k, category, explain, rerank}` → matches + explanation + `query_id` |
@@ -331,10 +331,11 @@ can tell the difference rather than guess:
   not what the person wants from it. It asks the caller to find out the goal
   and search again. On the 55 benchmark problems it catches 12 of the 15 whose
   first result is wrong and asks needlessly on 8 of the 40 that are right; it
-  fires on 5 of the 158 pinned probes. The console turns it into *«Was möchten
-  Sie erreichen?»* with ten goals to click, each adding one sentence to the
-  problem — no model call. Because a goal pushes a right answer down about as
-  often as it lifts one up, the console keeps the earlier first match on screen
+  fires on 5 of the 158 pinned probes. The Methodos page and the
+  console turn it into *«Was möchten Sie erreichen?»* with ten goals to click, each adding one sentence to the
+  problem — no model call of its own, though the new search brings a new
+  explanation when that is on. Because a goal pushes a right answer down about as
+  often as it lifts one up, both pages keep the earlier first match on screen
   when the refined search drops it. The numbers are in `mcp_tools.UNSURE_TOP_SCORE`;
   `scripts/verify_goals.py` re-measures them in German and English, on the
   benchmark problems and their English translations (`search_queries_en.json`,
@@ -423,7 +424,7 @@ console asks people not to upload recordings of others without their
 consent — but the transcript does reach the LLM provider when the draft is
 on, and a name spoken in a recording becomes a name in that text.
 
-The console, the OpenAPI field descriptions and the CLI help all tell the person
+The Methodos page, the console, the OpenAPI field descriptions and the CLI help all tell the person
 typing to leave out personal data. That is a notice, not a filter: nothing
 scrubs names out of free text. If you operate a public instance you are the one
 processing that data, so publish a privacy notice that names the LLM provider,
@@ -469,7 +470,11 @@ phrase them — *"Lohnt sich der Bau einer eigenen Mensa finanziell?"* — each 
 the methods that would be a right answer. On 2026-10-11: top-1 33/40 and top-3
 38/40 on `scripts/search_queries.json`, which use cases were written against,
 and 7/15 and 10/15 on `scripts/search_queries_holdout.json`, which they were
-not; the second pair is the honest one. The same problems in English
+not; the second pair is the honest one. That holdout has since been replaced
+(see docs/curation.md): on the current, harder one, search scores top-1 3/17 and
+top-3 6/17 in German, 5/17 and 5/17 in English, against 40/57 and 48/57 on the
+main German file (187 methods, 2026-12-25). The older figures in this section
+used the earlier holdout. The same problems in English
 (`search_queries_en.json`, `search_queries_holdout_en.json`) scored 32/40 and
 8/15 on 87 methods (2026-10-13); three problem-voice lines (Eisenhower Matrix,
 Pre-Mortem, Ishikawa Diagram) and one reworded Morphological Box line that
@@ -491,7 +496,7 @@ problem before search does not close that gap: `scripts/verify_rewrite.py` with
 against 33/40 and 7/15 as typed. The restatements were accurate but alike — many
 became "the person wants to understand why this keeps happening" — and lost the
 words that told methods apart. Not built in. What is built in instead is a
-question back: when the ranking is unsure, the console asks for the goal
+question back: when the ranking is unsure, both pages ask for the goal
 (`clarify`, above). With the goal a person would pick, 5 of 10 wrong first
 places became right and 8 of 10 got a right method into the top three — but 4
 of 8 right first places were pushed down, which is why the earlier first match

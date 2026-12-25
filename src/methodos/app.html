@@ -8,6 +8,10 @@
   ranking logic — it renders what /query and /methods/{id} return. Anything a
   developer needs (raw scores aside from the "Details" disclosure, the rerank
   toggle, the LLM check, raw JSON) lives in /console, not here.
+
+  Two languages, chosen as in the console: `?lang=`, then the viewer's last
+  choice, then the browser. The catalog itself is English, so method texts are
+  marked lang="en" and the German page says so.
 -->
 <html lang="en">
 <head>
@@ -33,6 +37,13 @@
   }
   main { max-width: 64rem; margin: 0 auto; }
   [hidden] { display: none !important; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+  .lang { display: flex; gap: .25rem; }
+  .lang button { padding: .15rem .5rem; font-size: .75rem; font-weight: 500; background: transparent; color: var(--accent); }
+  .lang button[aria-pressed="true"], .goals button[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg); }
+  .privacy { font-size: .8rem; color: var(--muted); margin: .7rem 0 0; }
+  .goals { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .6rem; }
+  .goals button { padding: .25rem .7rem; font-size: .82rem; font-weight: 500; background: transparent; color: var(--accent); }
   h1 { font-size: 1.6rem; margin: 0; letter-spacing: -.01em; }
   h2 { font-size: 1.15rem; margin: 0 0 .25rem; }
   .tag { color: var(--muted); margin: .2rem 0 1.5rem; }
@@ -40,7 +51,7 @@
     font: 600 .72rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em;
     color: var(--muted); margin: 0 0 .5rem; display: block;
   }
-  .label span { text-transform: none; letter-spacing: 0; font-weight: 400; }
+  .label span:not(.up) { text-transform: none; letter-spacing: 0; font-weight: 400; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem; }
   section { margin: 0 0 1rem; }
   textarea {
@@ -133,20 +144,25 @@
 <body>
 <main>
   <header>
-    <h1>Methodos</h1>
-    <p class="tag">Stuck on a problem or a next step? Find a method that fits, see why, and work through it.</p>
+    <div class="top">
+      <h1>Methodos</h1>
+      <div class="lang" role="group" aria-label="Sprache / Language">
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <p class="tag" data-i18n="tagline"></p>
   </header>
 
   <section class="card">
-    <form id="form">
-      <label class="label" for="problem">01 · Your problem</label>
-      <textarea id="problem" required minlength="3"
-        placeholder="Describe the situation or the decision, not a method. e.g. Tickets take six weeks end to end, but the actual work is only a few hours."></textarea>
-      <label class="label" for="already-done" style="margin-top:.9rem">What you've already done <span>(optional)</span></label>
-      <textarea id="already-done" maxlength="2000"
-        placeholder="e.g. Ran a Five Whys last week; the delay comes from the approval step."></textarea>
+    <form id="form" novalidate>
+      <label class="label" for="problem" data-i18n="problem"></label>
+      <textarea id="problem" required minlength="3" data-i18n-placeholder="problem_ph"></textarea>
+      <label class="label" for="already-done" style="margin-top:.9rem"><span class="up" data-i18n="done_before"></span> <span data-i18n="optional"></span></label>
+      <textarea id="already-done" maxlength="2000" data-i18n-placeholder="done_before_ph"></textarea>
       <div id="next-steps"></div>
-      <div class="row"><button type="submit" id="go">Find methods</button></div>
+      <p class="privacy" data-i18n="privacy"></p>
+      <div class="row"><button type="submit" id="go" data-i18n="find"></button></div>
     </form>
   </section>
 
@@ -157,13 +173,15 @@
   <section id="results" hidden>
     <div class="grid">
       <div class="card">
-        <span class="label">02 · Methods that fit</span>
+        <span class="label" data-i18n="ranking"></span>
         <div id="guidance"></div>
+        <div id="clarify"></div>
         <ol id="ranking"></ol>
-        <details><summary>Details</summary><div id="raw" class="raw"></div></details>
+        <div id="kept"></div>
+        <details><summary data-i18n="details"></summary><div id="raw" class="raw"></div></details>
       </div>
       <div class="card" id="why-card">
-        <span class="label">Why these methods?</span>
+        <span class="label" data-i18n="why"></span>
         <div id="why"></div>
       </div>
     </div>
@@ -174,12 +192,210 @@
 </main>
 
 <script>
+const I18N = {
+  de: {
+    tagline: 'Sie stecken bei einem Problem oder beim nächsten Schritt fest? Finden Sie eine passende Methode, sehen Sie, warum sie passt, und wenden Sie sie Schritt für Schritt an.',
+    problem: '01 · Ihr Problem',
+    problem_ph: 'Beschreiben Sie die Situation oder den Entscheid, nicht eine Methode. Zum Beispiel: Anträge dauern bei uns sechs Wochen, obwohl die eigentliche Arbeit nur wenige Stunden braucht.',
+    done_before: 'Was Sie schon unternommen haben',
+    optional: '(freiwillig)',
+    done_before_ph: 'Zum Beispiel: Letzte Woche Five Whys durchgeführt; die Verzögerung entsteht bei der Freigabe.',
+    privacy: 'Bitte lassen Sie Namen und alles weg, was eine Person erkennbar macht. Ihre Problembeschreibung und Ihre Rückmeldungen werden im Klartext auf diesem Server gespeichert. Die Problembeschreibung und das, was Sie schon unternommen haben, gehen für die Erklärung zudem an den konfigurierten KI-Anbieter.',
+    find: 'Methoden finden',
+    ranking: '02 · Passende Methoden',
+    details: 'Details',
+    why: 'Warum diese Methoden?',
+    thanks_noted: 'Danke, ist notiert.',
+    thanks: 'Danke, Ihre Rückmeldung hilft, Methodos zu verbessern.',
+    minutes: 'Minuten',
+    hours: 'Stunden',
+    fit_closest: 'nächstliegend',
+    fit_best: 'beste Übereinstimmung',
+    fit_near: 'fast gleich gut',
+    fit_other: 'Alternative',
+    weak: 'Keine dieser Methoden passt wirklich gut zu Ihrer Beschreibung. Beschreiben Sie eher den Entscheid oder das Symptom als das Thema, oder prüfen Sie, ob eine davon trotzdem hilft.',
+    none: 'Keine Methode im Katalog passt. Beschreiben Sie eher den Entscheid oder das Symptom als das Thema.',
+    no_llm: 'Die Erklärung ist im Moment nicht verfügbar. Die Rangliste ist vollständig.',
+    no_explanation: 'Zu dieser Antwort gibt es keine Erklärung.',
+    clarify: 'Was möchten Sie erreichen? Die vordersten Treffer passen nicht eindeutig. Mit einem Ziel kann die Suche besser unterscheiden.',
+    clarify_goal: 'Gesucht mit dem Ziel «{goal}». Ein anderes Ziel wählen oder ohne Ziel suchen:',
+    clarify_none: 'ohne Ziel',
+    clarify_kept: 'Vor der Präzisierung an erster Stelle',
+    goal_cause: 'Ursache verstehen',
+    goal_cause_q: 'Wir wollen herausfinden, woran es liegt.',
+    goal_learn: 'aus Wiederholtem lernen',
+    goal_learn_q: 'Es geht immer wieder gleich schief; wir wollen daraus lernen.',
+    goal_decide: 'entscheiden',
+    goal_decide_q: 'Wir müssen zwischen Möglichkeiten entscheiden.',
+    goal_prioritise: 'Prioritäten setzen',
+    goal_prioritise_q: 'Wir müssen festlegen, was zuerst kommt.',
+    goal_involve: 'Beteiligte einbeziehen',
+    goal_involve_q: 'Wir wollen alle Beteiligten einbeziehen und miteinander ins Gespräch bringen.',
+    goal_ideas: 'Ideen finden',
+    goal_ideas_q: 'Wir brauchen viele neue Ideen.',
+    goal_anticipate: 'Folgen vorausdenken',
+    goal_anticipate_q: 'Wir wollen vorher durchdenken, was passieren könnte.',
+    goal_impact: 'Wirkung zeigen',
+    goal_impact_q: 'Wir wollen zeigen können, ob es wirkt.',
+    goal_pilot: 'im Kleinen ausprobieren',
+    goal_pilot_q: 'Wir wollen es zuerst im Kleinen ausprobieren.',
+    goal_conflict: 'Konflikt klären',
+    goal_conflict_q: 'Wir wollen einen Konflikt klären.',
+    loading: 'Die Methode wird geladen …',
+    selected: 'Ausgewählte Methode',
+    english: 'Die Methodentexte sind vorerst auf Englisch.',
+    outline: 'Ablauf: {time}',
+    effort: 'Aufwand',
+    steps: 'Schritte',
+    strengths: 'Stärken',
+    not_fit: 'Passt nicht, wenn …',
+    nothing: 'Nichts vermerkt.',
+    instead: 'Stattdessen prüfen',
+    fit_q: 'Passt das zu Ihrem Problem?',
+    of5: '{n} von 5',
+    fit_scale: '1 = gar nicht · 5 = genau',
+    start: '{name} anwenden',
+    start_hint: '{n} Schritte zum Abhaken',
+    apply: '03 · Anwenden',
+    progress: '{done} von {total} Schritten erledigt',
+    step_done: 'Schritt {n} erledigt',
+    pitfalls: 'Häufige Stolpersteine',
+    finish: 'Ich bin mit dieser Methode fertig',
+    helped: 'Hat {name} geholfen?',
+    helped_scale: '1 = gar nicht · 5 = sehr',
+    note_ph: 'Was war unklar oder hat gefehlt? (freiwillig, bitte ohne Namen)',
+    send: 'Rückmeldung senden',
+    history: 'Ihre letzten Anwendungen',
+    history_local: '(nur auf diesem Gerät gespeichert)',
+    how_went: 'Wie lief es mit {name}?',
+    steps_of: '{done} von {total} Schritten',
+    rated: 'bewertet',
+    use: 'Übernehmen',
+    remove: 'Entfernen',
+    ran: '{name} am {date} durchgeführt ({done} von {total} Schritten): {problem}',
+    next: 'Mögliche nächste Schritte nach {name}:',
+    too_short: 'Bitte beschreiben Sie zuerst das Problem in ein paar Worten.',
+    searching: 'Passende Methoden werden gesucht. Das kann ein paar Sekunden dauern.',
+    failed: 'Etwas ist schiefgelaufen: {error}',
+  },
+  en: {
+    tagline: 'Stuck on a problem or a next step? Find a method that fits, see why, and work through it.',
+    problem: '01 · Your problem',
+    problem_ph: 'Describe the situation or the decision, not a method. e.g. Tickets take six weeks end to end, but the actual work is only a few hours.',
+    done_before: 'What you’ve already done',
+    optional: '(optional)',
+    done_before_ph: 'e.g. Ran a Five Whys last week; the delay comes from the approval step.',
+    privacy: 'Please leave out names and anything that identifies a person. Your problem description and your feedback are stored in plain text on this server. The problem description and what you have already done are also sent to the configured AI provider for the explanation.',
+    find: 'Find methods',
+    ranking: '02 · Methods that fit',
+    details: 'Details',
+    why: 'Why these methods?',
+    thanks_noted: 'Thanks — noted.',
+    thanks: 'Thanks — your feedback helps improve Methodos.',
+    minutes: 'minutes',
+    hours: 'hours',
+    fit_closest: 'closest match',
+    fit_best: 'best match',
+    fit_near: 'close alternative',
+    fit_other: 'alternative',
+    weak: 'None of these is a close match for what you described. Try describing the decision or the symptom rather than the subject — or see whether one of these still helps.',
+    none: 'No method in the catalog matched. Try describing the decision or the symptom rather than the subject.',
+    no_llm: 'The explanation is unavailable right now — the ranking is complete.',
+    no_explanation: 'No explanation for this answer.',
+    clarify: 'What do you want to achieve? None of the top matches clearly fits. A goal helps the search tell them apart.',
+    clarify_goal: 'Searched with the goal “{goal}”. Pick another goal or search without one:',
+    clarify_none: 'no goal',
+    clarify_kept: 'First before the goal was added',
+    goal_cause: 'understand the cause',
+    goal_cause_q: 'We want to find out what is causing it.',
+    goal_learn: 'learn from what keeps happening',
+    goal_learn_q: 'The same things keep going wrong; we want to learn from it.',
+    goal_decide: 'decide',
+    goal_decide_q: 'We have to decide between options.',
+    goal_prioritise: 'set priorities',
+    goal_prioritise_q: 'We have to settle what comes first.',
+    goal_involve: 'involve the people concerned',
+    goal_involve_q: 'We want to involve everyone concerned and get them talking to each other.',
+    goal_ideas: 'find ideas',
+    goal_ideas_q: 'We need many new ideas.',
+    goal_anticipate: 'think ahead',
+    goal_anticipate_q: 'We want to think through beforehand what could happen.',
+    goal_impact: 'show impact',
+    goal_impact_q: 'We want to be able to show whether it works.',
+    goal_pilot: 'try it small first',
+    goal_pilot_q: 'We want to try it on a small scale first.',
+    goal_conflict: 'resolve a conflict',
+    goal_conflict_q: 'We want to resolve a conflict.',
+    loading: 'Loading the method…',
+    selected: 'Selected method',
+    english: '',
+    outline: 'outline: {time}',
+    effort: 'effort',
+    steps: 'steps',
+    strengths: 'Strengths',
+    not_fit: 'Not a fit when…',
+    nothing: 'Nothing noted.',
+    instead: 'Consider instead',
+    fit_q: 'Does this fit your problem?',
+    of5: '{n} of 5',
+    fit_scale: '1 = not at all · 5 = exactly',
+    start: 'Start applying {name}',
+    start_hint: '{n} steps to check off as you go',
+    apply: '03 · Apply',
+    progress: '{done} of {total} steps done',
+    step_done: 'Step {n} done',
+    pitfalls: 'Common pitfalls',
+    finish: 'I’m done with this method',
+    helped: 'Did {name} help?',
+    helped_scale: '1 = not at all · 5 = a lot',
+    note_ph: 'What was unclear or missing? (optional, no names please)',
+    send: 'Send feedback',
+    history: 'Your recent work',
+    history_local: '(kept on this device only)',
+    how_went: 'How did {name} go?',
+    steps_of: '{done} of {total} steps',
+    rated: 'rated',
+    use: 'Use this',
+    remove: 'Remove',
+    ran: 'Ran {name} on {date} ({done} of {total} steps): {problem}',
+    next: 'Possible next steps after {name}:',
+    too_short: 'Please describe the problem in a few words first.',
+    searching: 'Finding methods for your problem… this can take a few seconds.',
+    failed: 'Something went wrong: {error}',
+  },
+};
+
 const $ = (id) => document.getElementById(id);
 
 function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   }[c]));
+}
+
+// The only two functions that touch browser storage. Both swallow failures
+// (private windows, blocked site data): without storage the page still works,
+// it just has no memory.
+function readStored(key) {
+  try { return window.localStorage.getItem(key); } catch { return null; }
+}
+function writeStored(key, value) {
+  try { window.localStorage.setItem(key, value); } catch { /* nothing remembered, nothing breaks */ }
+}
+
+function pickLang() {
+  const asked = new URLSearchParams(location.search).get('lang');
+  const saved = readStored('methodos.lang');  // shared with /console
+  for (const l of [asked, saved]) if (l && Object.hasOwn(I18N, l)) return l;
+  return (navigator.languages || [navigator.language || 'en'])
+    .some((l) => String(l).toLowerCase().startsWith('de')) ? 'de' : 'en';
+}
+let lang = pickLang();
+
+// Fills in {placeholders} and escapes nothing: a caller that puts the result
+// into innerHTML passes server or user text through esc() first.
+function t(key, vars = {}) {
+  return (I18N[lang][key] ?? key).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
 }
 
 async function api(path, opts) {
@@ -204,9 +420,17 @@ function showError(container, message) {
   container.insertAdjacentHTML('beforeend', `<p class="err-msg" style="color:var(--bad)">${esc(message)}</p>`);
 }
 
-const state = { queryId: null, problem: '', matches: [], selectedId: null, guide: null };
+// `data` is the answer on screen. `base` is the search as typed, before any
+// goal: {problem, alreadyDone, top, queryId}. `goal` is the goal added to it.
+const state = { data: null, base: null, goal: null, matches: [], kept: null, selectedId: null };
+
+// The goals offered when the server sets `clarify` (mcp_tools.UNSURE_TOP_SCORE).
+// Keys and sentences are the console's, because scripts/verify_goals.py
+// measured those; a test keeps the two pages identical.
+const GOALS = ['cause', 'learn', 'decide', 'prioritise', 'involve', 'ideas',
+               'anticipate', 'impact', 'pilot', 'conflict'];
 const details = {};          // method id -> GET /methods/{id} payload
-const fitRated = new Set();  // method ids rated for this query
+const fitRated = new Set();  // `queryId/methodId` already rated
 
 // The explanation is Markdown prose. Escape first, then allow only bold and
 // line breaks back in — nothing the model writes can become markup.
@@ -221,9 +445,9 @@ function dots(n) { return '●'.repeat(n) + '○'.repeat(5 - n); }
 
 // "240–1200 minutes" reads badly; past two hours, say hours.
 function duration(min, max) {
-  if (max < 120) return [`${min}–${max}`, 'minutes'];
+  if (max < 120) return [`${min}–${max}`, t('minutes')];
   const h = (m) => String(Math.round(m / 6) / 10);
-  return [`${h(min)}–${h(max)}`, 'hours'];
+  return [`${h(min)}–${h(max)}`, t('hours')];
 }
 
 // Bar width is each method's score as a share of the top score in this answer,
@@ -241,21 +465,51 @@ function widths(matches) {
 }
 
 function fitWord(i, w, weak) {
-  if (i === 0) return weak ? 'closest match' : 'best match';
-  return w >= 75 ? 'close alternative' : 'alternative';
+  if (i === 0) return t(weak ? 'fit_closest' : 'fit_best');
+  return t(w >= 75 ? 'fit_near' : 'fit_other');
 }
 
-function setStatus(html) {
-  $('status').innerHTML = html;
-  $('status').hidden = !html;
+// Takes a function, so that a language switch can say the same thing again.
+let statusView = null;
+function setStatus(view) {
+  statusView = view;
+  $('status').innerHTML = view ? view() : '';
+  $('status').hidden = !view;
 }
 
-function renderResults(data) {
-  state.queryId = data.query_id;
+// The first match from before the goal belongs to the search as typed; its
+// ratings and its history entry carry that search's id.
+function queryIdOf(methodId) {
+  return state.kept?.id === methodId ? state.base.queryId : state.data.query_id;
+}
+
+// Asked when the ranking is unsure, and kept while a goal is applied so the
+// reader can switch goals or go back without retyping.
+function renderClarify(data) {
+  if (!data.clarify && !state.goal) return '';
+  const chips = GOALS.map((g) =>
+    `<button type="button" data-goal="${g}" aria-pressed="${g === state.goal}">${t(`goal_${g}`)}</button>`);
+  if (state.goal) chips.push(`<button type="button" data-goal="">${t('clarify_none')}</button>`);
+  const ask = state.goal ? t('clarify_goal', { goal: t(`goal_${state.goal}`) }) : t('clarify');
+  return `<div class="note" style="margin-bottom:.8rem">${ask}<div class="goals">${chips.join('')}</div></div>`;
+}
+
+function showResults(data) {
+  state.data = data;
   state.matches = data.matches;
-  fitRated.clear();
+  // A goal pushes a right method down about as often as it lifts one up, so the
+  // first match from before stays on screen when the new answer drops it.
+  const top = state.goal ? state.base.top : null;
+  state.kept = top && !data.matches.some((m) => m.id === top.id) ? top : null;
   $('results').hidden = false;
   $('apply').hidden = true;
+  drawResults();
+  if (data.matches.length) selectMethod(data.matches[0].id);
+  else $('method').hidden = true;
+}
+
+function drawResults() {
+  const data = state.data;
 
   // `guidance` is worded for a calling model (scores, tool names). Its presence
   // is the signal; the words shown here are for a person. The original text
@@ -263,8 +517,9 @@ function renderResults(data) {
   const weak = Boolean(data.guidance);
   $('guidance').innerHTML = !weak ? '' : `<div class="note" style="margin-bottom:.8rem">${
     data.matches.length
-      ? 'None of these is a close match for what you described. Try describing the decision or the symptom rather than the subject — or see whether one of these still helps.'
-      : 'No method in the catalog matched. Try describing the decision or the symptom rather than the subject.'}</div>`;
+      ? t('weak')
+      : t('none')}</div>`;
+  $('clarify').innerHTML = renderClarify(data);
 
   const w = widths(data.matches);
   $('ranking').innerHTML = data.matches.map((m, i) => `<li>
@@ -273,6 +528,10 @@ function renderResults(data) {
         <span><span class="name">${esc(m.name)}</span><span class="fit">${fitWord(i, w[i], weak)}</span></span>
         <span class="bar"><i style="width:${w[i]}%"></i></span>
       </button></li>`).join('');
+  $('kept').innerHTML = !state.kept ? '' : `<span class="label" style="margin-top:.8rem">${t('clarify_kept')}</span>
+      <button type="button" class="rank" data-id="${esc(state.kept.id)}">
+        <span class="n">·</span><span class="name">${esc(state.kept.name)}</span>
+      </button>`;
 
   $('raw').innerHTML = (weak ? `${esc(data.guidance)}<br><br>` : '') +
     `ordered by ${esc(data.ranking_basis)}<br>` + data.matches.map((m) =>
@@ -282,25 +541,24 @@ function renderResults(data) {
   if (data.explanation) {
     $('why').innerHTML = prose(data.explanation);
   } else if (data.explanation_error) {
-    $('why').innerHTML = '<p class="muted">The explanation is unavailable right now — the ranking is complete.</p>';
+    $('why').innerHTML = `<p class="muted">${t('no_llm')}</p>`;
   } else {
-    $('why').innerHTML = '<p class="muted">No explanation for this answer.</p>';
+    $('why').innerHTML = `<p class="muted">${t('no_explanation')}</p>`;
   }
   $('why-card').hidden = data.matches.length === 0;
+  markSelected();
+}
 
-  if (data.matches.length) {
-    selectMethod(data.matches[0].id);
-  } else {
-    $('method').hidden = true;
-  }
+function markSelected() {
+  for (const b of document.querySelectorAll('.rank')) b.classList.toggle('on', b.dataset.id === state.selectedId);
 }
 
 async function selectMethod(id) {
   state.selectedId = id;
-  for (const b of document.querySelectorAll('.rank')) b.classList.toggle('on', b.dataset.id === id);
-  const m = state.matches.find((x) => x.id === id);
+  markSelected();
+  const m = state.matches.find((x) => x.id === id) || state.kept;
   $('method').hidden = false;
-  $('method').innerHTML = `<h2>${esc(m.name)}</h2><p class="muted">Loading the method…</p>`;
+  $('method').innerHTML = `<h2>${esc(m.name)}</h2><p class="muted">${t('loading')}</p>`;
   try {
     details[id] = details[id] || await api(`/methods/${encodeURIComponent(id)}`);
   } catch (e) {
@@ -308,13 +566,12 @@ async function selectMethod(id) {
     return;
   }
   if (state.selectedId !== id) return;  // the user clicked on while this loaded
-  state.guide = details[id].guide;
   renderMethod(details[id]);
 }
 
 function renderMethod(d) {
   const g = d.guide;
-  const inAnswer = new Set(state.matches.map((m) => m.id));
+  const inAnswer = new Set([...state.matches, state.kept].filter(Boolean).map((m) => m.id));
   const instead = g.see_also.filter((l) => l.method_id).map((l) => {
     const name = inAnswer.has(l.method_id)
       ? `<button type="button" class="link" data-goto="${esc(l.method_id)}">${esc(l.label)}</button>`
@@ -324,40 +581,39 @@ function renderMethod(d) {
 
   const [span, unit] = duration(d.duration_min, d.duration_max);
   $('method').innerHTML = `
-    <span class="label">Selected method</span>
+    <span class="label">${t('selected')}</span>
     <h2>${esc(d.name)}</h2>
-    <p class="use">${esc(d.use_case)}</p>
+    ${t('english') ? `<p class="privacy" style="margin:0">${t('english')}</p>` : ''}
+    <p class="use" lang="en">${esc(d.use_case)}</p>
     <div class="tiles">
-      <div class="tile"><b>${span}</b><small>${unit}${g.outline_duration ? ` · outline: ${esc(g.outline_duration)}` : ''}</small></div>
-      <div class="tile"><b>${dots(d.complexity_score)}</b><small>effort</small></div>
-      <div class="tile"><b>${g.steps.length}</b><small>steps</small></div>
+      <div class="tile"><b>${span}</b><small>${unit}${g.outline_duration ? ` · ${t('outline', { time: esc(g.outline_duration) })}` : ''}</small></div>
+      <div class="tile"><b>${dots(d.complexity_score)}</b><small>${t('effort')}</small></div>
+      <div class="tile"><b>${g.steps.length}</b><small>${t('steps')}</small></div>
     </div>
     <div class="cols">
-      <div><span class="label">Strengths</span><ul>${d.strengths.slice(0, 3).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>
-      <div><span class="label">Not a fit when…</span><ul>${g.not_a_fit_when.map((s) => `<li>${esc(s)}</li>`).join('') || '<li class="muted">Nothing noted.</li>'}</ul></div>
+      <div><span class="label">${t('strengths')}</span><ul lang="en">${d.strengths.slice(0, 3).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>
+      <div><span class="label">${t('not_fit')}</span>${g.not_a_fit_when.length
+        ? `<ul lang="en">${g.not_a_fit_when.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`
+        : `<p class="muted">${t('nothing')}</p>`}</div>
     </div>
-    ${instead ? `<span class="label" style="margin-top:1rem">Consider instead</span><ul>${instead}</ul>` : ''}
-    <div class="rate" id="fit">${fitRated.has(d.id) ? 'Thanks — noted.' : `Does this fit your problem?
-      ${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-fit="${n}" title="${n} of 5">${n}</button>`).join('')}
-      <span class="muted">1 = not at all · 5 = exactly</span>`}</div>
+    ${instead ? `<span class="label" style="margin-top:1rem">${t('instead')}</span><ul lang="en">${instead}</ul>` : ''}
+    <div class="rate" id="fit">${fitRated.has(`${queryIdOf(d.id)}/${d.id}`) ? t('thanks_noted') : `${t('fit_q')}
+      ${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-fit="${n}" title="${t('of5', { n })}">${n}</button>`).join('')}
+      <span class="muted">${t('fit_scale')}</span>`}</div>
     <div class="row" id="method-actions">
-      ${g.steps.length ? `<button type="button" id="start">Start applying ${esc(d.name)}</button>
-        <span class="muted">${g.steps.length} steps to check off as you go</span>` : ''}
+      ${g.steps.length ? `<button type="button" id="start">${t('start', { name: esc(d.name) })}</button>
+        <span class="muted">${t('start_hint', { n: g.steps.length })}</span>` : ''}
     </div>`;
 }
 
 // --- history: this device only -------------------------------------------
-// The only two functions that touch browser storage. Both swallow failures
-// (private windows, blocked site data): without storage the page still works,
-// it just has no memory.
-
 const HISTORY_KEY = 'methodos.history.v1';
 const HISTORY_KEEP = 20;
 const HISTORY_SHOW = 3;
 
 function loadHistory() {
   try {
-    const v = JSON.parse(window.localStorage.getItem(HISTORY_KEY) || '[]');
+    const v = JSON.parse(readStored(HISTORY_KEY) || '[]');
     return Array.isArray(v) ? v.filter((e) => e && typeof e.methodId === 'string') : [];
   } catch {
     return [];
@@ -365,9 +621,7 @@ function loadHistory() {
 }
 
 function saveHistory(entries) {
-  try {
-    window.localStorage.setItem(HISTORY_KEY, JSON.stringify(entries.slice(0, HISTORY_KEEP)));
-  } catch { /* no storage: nothing is remembered, nothing breaks */ }
+  writeStored(HISTORY_KEY, JSON.stringify(entries.slice(0, HISTORY_KEEP)));
 }
 
 function sameEntry(a, b) { return a.queryId === b.queryId && a.methodId === b.methodId; }
@@ -379,7 +633,7 @@ function upsertEntry(entry) {
 
 function day(iso) {
   const d = new Date(iso);
-  return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  return isNaN(d) ? '' : d.toLocaleDateString(lang === 'de' ? 'de-CH' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
 function stepsDone(e) { return Array.isArray(e.stepsDone) ? e.stepsDone.length : 0; }
@@ -390,10 +644,11 @@ let applying = null;  // { entry, detail }
 
 function startApplying() {
   const d = details[state.selectedId];
-  const existing = loadHistory().find((e) => e.queryId === state.queryId && e.methodId === d.id);
+  const queryId = queryIdOf(d.id);
+  const existing = loadHistory().find((e) => sameEntry(e, { queryId, methodId: d.id }));
   const entry = existing || {
-    queryId: state.queryId, methodId: d.id, methodName: d.name, date: new Date().toISOString(),
-    problem: state.problem, stepsDone: [], stepsTotal: d.guide.steps.length, feedbackGiven: false,
+    queryId, methodId: d.id, methodName: d.name, date: new Date().toISOString(),
+    problem: state.base.problem, stepsDone: [], stepsTotal: d.guide.steps.length, feedbackGiven: false,
   };
   applying = { entry, detail: d };
   upsertEntry(entry);
@@ -411,30 +666,30 @@ function renderApply() {
 
   $('apply').hidden = false;
   $('apply').innerHTML = `<div class="card">
-    <span class="label">03 · Apply</span>
+    <span class="label">${t('apply')}</span>
     <h2>${esc(d.name)}</h2>
     <div class="track">${steps.map((_, i) =>
       `<span class="${done.has(i) ? 'done' : i === now ? 'now' : ''}"></span>`).join('')}</div>
-    <div class="muted">${done.size} of ${steps.length} steps done${d.guide.outline_duration ? ` · outline: ${esc(d.guide.outline_duration)}` : ''}</div>
+    <div class="muted">${t('progress', { done: done.size, total: steps.length })}${d.guide.outline_duration ? ` · ${t('outline', { time: esc(d.guide.outline_duration) })}` : ''}</div>
     <ol class="steps">${steps.map((s, i) => `<li class="step ${done.has(i) ? 'done' : i === now ? 'now' : ''}">
-      <input type="checkbox" data-step="${i}" ${done.has(i) ? 'checked' : ''} aria-label="Step ${i + 1} done">
-      <div><span class="text">${s.time_box ? `<span class="box">${esc(s.time_box)}</span>` : ''}${esc(s.text)}</span></div>
+      <input type="checkbox" data-step="${i}" ${done.has(i) ? 'checked' : ''} aria-label="${t('step_done', { n: i + 1 })}">
+      <div lang="en"><span class="text">${s.time_box ? `<span class="box">${esc(s.time_box)}</span>` : ''}${esc(s.text)}</span></div>
     </li>`).join('')}</ol>
-    ${d.guide.pitfalls.length ? `<details><summary>Common pitfalls</summary><ul>${d.guide.pitfalls.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}
+    ${d.guide.pitfalls.length ? `<details><summary>${t('pitfalls')}</summary><ul lang="en">${d.guide.pitfalls.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}
     <div id="outcome-slot" style="margin-top:1rem">${
-      entry.feedbackGiven ? '<p class="muted">Thanks — your feedback helps improve Methodos.</p>'
+      entry.feedbackGiven ? `<p class="muted">${t('thanks')}</p>`
       : finished ? outcomeForm(entry)
-      : '<button type="button" class="ghost" id="finish">I\'m done with this method</button>'}</div>
+      : `<button type="button" class="ghost" id="finish">${t('finish')}</button>`}</div>
   </div>`;
 }
 
 function outcomeForm(entry) {
   return `<div class="outcome" data-query="${esc(entry.queryId)}" data-method="${esc(entry.methodId)}">
-    <div class="rate">Did ${esc(entry.methodName)} help?
+    <div class="rate">${t('helped', { name: esc(entry.methodName) })}
       ${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-outcome="${n}">${n}</button>`).join('')}
-      <span class="muted">1 = not at all · 5 = a lot</span></div>
-    <textarea class="note-in" maxlength="2000" placeholder="What was unclear or missing? (optional)"></textarea>
-    <div class="row"><button type="button" class="send-outcome" disabled>Send feedback</button></div>
+      <span class="muted">${t('helped_scale')}</span></div>
+    <textarea class="note-in" maxlength="2000" placeholder="${t('note_ph')}"></textarea>
+    <div class="row"><button type="button" class="send-outcome" disabled>${t('send')}</button></div>
   </div>`;
 }
 
@@ -499,35 +754,39 @@ document.addEventListener('click', async (ev) => {
     renderApply();
   }
   const inHistory = Boolean(form.closest('#history'));
-  form.outerHTML = '<p class="muted">Thanks — your feedback helps improve Methodos.</p>';
+  form.outerHTML = `<p class="muted">${t('thanks')}</p>`;
   renderHistory(false, inHistory);
 });
 
 // --- history panel and next steps ------------------------------------------
 
+let historyView = [false, false];  // the arguments last drawn with, for a language switch
 function renderHistory(askHowItWent, thanked = false) {
+  historyView = [askHowItWent, thanked];
   const entries = loadHistory();
   if (!entries.length) { $('history').hidden = true; return; }
   const newest = entries[0];
   const ask = askHowItWent && !newest.feedbackGiven;
   $('history').hidden = false;
   $('history').innerHTML = `<div class="card">
-    <span class="label">Your recent work <span>(kept on this device only)</span></span>
-    ${thanked ? '<p class="muted">Thanks — your feedback helps improve Methodos.</p>' : ''}
-    ${ask ?`<div class="note" style="margin-bottom:.8rem"><b>How did ${esc(newest.methodName)} go?</b>
+    <span class="label">${t('history')} <span>${t('history_local')}</span></span>
+    ${thanked ? `<p class="muted">${t('thanks')}</p>` : ''}
+    ${ask ?`<div class="note" style="margin-bottom:.8rem"><b>${t('how_went', { name: esc(newest.methodName) })}</b>
       <small class="muted">— ${esc(day(newest.date))}</small>${outcomeForm(newest)}</div>` : ''}
     ${entries.slice(0, HISTORY_SHOW).map((e, i) => `<div class="entry">
-      <div class="what"><b>${esc(e.methodName)}</b> · ${esc(day(e.date))} · ${stepsDone(e)} of ${Number(e.stepsTotal) || 0} steps${e.feedbackGiven ? ' · rated' : ''}
+      <div class="what"><b>${esc(e.methodName)}</b> · ${esc(day(e.date))} · ${t('steps_of', { done: stepsDone(e), total: Number(e.stepsTotal) || 0 })}${e.feedbackGiven ? ` · ${t('rated')}` : ''}
         <small>${esc(String(e.problem || '').slice(0, 140))}</small></div>
-      <button type="button" class="link" data-use="${i}">Use this</button>
-      <button type="button" class="link" data-remove="${i}">Remove</button>
+      <button type="button" class="link" data-use="${i}">${t('use')}</button>
+      <button type="button" class="link" data-remove="${i}">${t('remove')}</button>
     </div>`).join('')}
   </div>`;
 }
 
 function describeEntry(e) {
-  const date = String(e.date || '').slice(0, 10);
-  return `Ran ${e.methodName} on ${date} (${stepsDone(e)} of ${Number(e.stepsTotal) || 0} steps): ${e.problem || ''}`;
+  return t('ran', {
+    name: e.methodName, date: String(e.date || '').slice(0, 10), problem: e.problem || '',
+    done: stepsDone(e), total: Number(e.stepsTotal) || 0,
+  });
 }
 
 $('history').addEventListener('click', (ev) => {
@@ -557,13 +816,13 @@ async function renderNextSteps() {
     details[newest.methodId] = d;
     const next = d.guide.see_also.filter((l) => l.method_id);
     if (next.length) {
-      $('next-steps').innerHTML = `Possible next steps after ${esc(d.name)}: ` +
+      $('next-steps').innerHTML = `${t('next', { name: esc(d.name) })} ` +
         next.map((l) => `<b>${esc(l.label)}</b>${l.note ? ` (${esc(l.note)})` : ''}`).join(' · ');
     }
   } catch { /* a removed or renamed method just shows no suggestions */ }
 }
 
-$('ranking').addEventListener('click', (ev) => {
+$('results').addEventListener('click', (ev) => {
   const b = ev.target.closest('.rank');
   if (b) selectMethod(b.dataset.id);
 });
@@ -574,6 +833,7 @@ $('method').addEventListener('click', async (ev) => {
   const fit = ev.target.closest('[data-fit]');
   if (!fit) return;
   const id = state.selectedId;
+  const queryId = queryIdOf(id);
   const box = $('fit');
   lockButtons(box, true);
   try {
@@ -581,47 +841,110 @@ $('method').addEventListener('click', async (ev) => {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({
-        method_id: id, rating: Number(fit.dataset.fit), query_id: state.queryId,
+        method_id: id, rating: Number(fit.dataset.fit), query_id: queryId,
         aspect: 'recommendation',
       }),
     });
-    fitRated.add(id);
-    box.textContent = 'Thanks — noted.';
+    fitRated.add(`${queryId}/${id}`);
+    box.textContent = t('thanks_noted');
   } catch (e) {
     lockButtons(box, false);
     showError(box, e.message);
   }
 });
 
-$('form').addEventListener('submit', async (ev) => {
-  ev.preventDefault();
-  const problem = $('problem').value.trim();
-  const alreadyDone = $('already-done').value.trim();
-  if (problem.length < 3) {
-    setStatus('<div class="note err">Please describe the problem in a few words first.</div>');
-    return;
-  }
+// Runs the search in `base`, with `goal` added to the problem when there is one.
+// Returns whether it worked; on failure the state on screen is left as it was.
+async function search(base, goal, refining) {
   $('go').disabled = true;
   $('results').hidden = true;
-  setStatus('<div class="waiting"><div class="pulse"></div>Finding methods for your problem… this can take a few seconds.</div>');
+  setStatus(() => `<div class="waiting"><div class="pulse"></div>${t('searching')}</div>`);
   try {
     const data = await api('/query', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ problem, already_done: alreadyDone || null, top_k: 5, explain: true }),
+      body: JSON.stringify({
+        problem: goal ? `${base.problem} ${t(`goal_${goal}_q`)}` : base.problem,
+        already_done: base.alreadyDone || null, top_k: 5, explain: true,
+        // Logged with the query so `methodos goals` can tell what people picked.
+        goal, refines: refining ? base.queryId : null,
+      }),
     });
-    state.problem = problem;
-    setStatus('');
-    renderResults(data);
+    if (!refining) Object.assign(base, { top: data.matches[0] ?? null, queryId: data.query_id });
+    Object.assign(state, { base, goal });
+    setStatus(null);
+    showResults(data);
+    return true;
   } catch (e) {
-    setStatus(`<div class="note err">Something went wrong: ${esc(e.message)}</div>`);
+    setStatus(() => `<div class="note err">${t('failed', { error: esc(e.message) })}</div>`);
+    return false;
   } finally {
     $('go').disabled = false;
   }
+}
+
+// Typing and submitting starts over; only a goal button builds on the last search.
+$('form').addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  if ($('go').disabled) return;
+  const problem = $('problem').value.trim();
+  if (problem.length < 3) {
+    setStatus(() => `<div class="note err">${t('too_short')}</div>`);
+    return;
+  }
+  search({ problem, alreadyDone: $('already-done').value.trim(), top: null, queryId: null }, null, false);
 });
 
-renderHistory(true);
-renderNextSteps();
+$('clarify').addEventListener('click', async (ev) => {
+  const btn = ev.target.closest('[data-goal]');
+  if (!btn || $('go').disabled) return;
+  // The earlier answer is still valid when the refined search fails.
+  if (!await search(state.base, btn.dataset.goal || null, true)) $('results').hidden = false;
+});
+
+// A half-written feedback form survives the redraw of a language switch.
+function keepForms(redraw) {
+  const key = (f) => `${f.closest('section').id}/${f.dataset.query}/${f.dataset.method}`;
+  const typed = new Map([...document.querySelectorAll('.outcome')].map((f) =>
+    [key(f), { note: f.querySelector('.note-in').value, rating: f.dataset.rating }]));
+  redraw();
+  for (const f of document.querySelectorAll('.outcome')) {
+    const was = typed.get(key(f));
+    if (!was) continue;
+    f.querySelector('.note-in').value = was.note;
+    if (was.rating) f.querySelector(`[data-outcome="${was.rating}"]`).click();
+  }
+}
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+  for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.placeholder = t(el.dataset.i18nPlaceholder);
+  for (const b of document.querySelectorAll('.lang button')) {
+    b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+  }
+  setStatus(statusView);
+  keepForms(() => {
+    renderHistory(...historyView);
+    if (state.data) {
+      drawResults();
+      if (details[state.selectedId]) renderMethod(details[state.selectedId]);
+    }
+    if (applying && !$('apply').hidden) renderApply();
+  });
+  renderNextSteps();
+}
+
+for (const b of document.querySelectorAll('.lang button')) {
+  b.addEventListener('click', () => {
+    lang = b.dataset.lang;
+    writeStored('methodos.lang', lang);
+    applyLang();
+  });
+}
+
+historyView = [true, false];  // on arrival, ask how the last method went
+applyLang();
 </script>
 </body>
 </html>

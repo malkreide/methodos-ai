@@ -367,7 +367,8 @@ def test_app_escapes_server_text(env):
 def test_app_reaches_storage_only_through_the_guarded_helper(env):
     """Private windows and blocked site data throw on access; the page must survive."""
     html = env["client"].get("/").text
-    assert html.count("localStorage") == 2  # getItem in loadHistory, setItem in saveHistory
+    assert html.count("localStorage") == 2  # getItem in readStored, setItem in writeStored
+    assert "function readStored(" in html and "function writeStored(" in html
     assert "methodos.history.v1" in html
     assert "function loadHistory(" in html and "function saveHistory(" in html
 
@@ -478,39 +479,78 @@ def test_console_reads_the_contexts_off_the_openapi_schema(env):
     assert "education" in spec["components"]["schemas"]["Context"]["enum"]
 
 
-def test_console_has_every_string_in_both_languages(env):
+def _dictionaries(html: str) -> tuple[dict[str, str], dict[str, str]]:
+    """The German and English entries of a page's I18N, key -> source line."""
+    import re
+
+    de, en = html.split("const I18N = {", 1)[1].split("\n};", 1)[0].split("\n  en: {", 1)
+    entry = re.compile(r"^ {4}'?([\w-]+)'?: (.*)$", re.M)
+    return dict(entry.findall(de)), dict(entry.findall(en))
+
+
+@pytest.mark.parametrize(
+    "path, sample",
+    [
+        ("/console", {"tab_propose", "p_checking", "explain_failed"}),
+        ("/", {"tagline", "searching", "fit_q"}),
+    ],
+)
+def test_page_has_every_string_in_both_languages(env, path, sample):
     """A key missing from one dictionary would show the raw key to that reader."""
     import re
 
-    html = env["client"].get("/console").text
-    script = html.split("const I18N = {", 1)[1].split("\n};", 1)[0]
-    de, en = script.split("\n  en: {", 1)
-    keys = re.compile(r"^ {4}'?([\w-]+)'?:", re.M)
-    assert set(keys.findall(de)) == set(keys.findall(en))
+    html = env["client"].get(path).text
+    de, en = _dictionaries(html)
+    assert set(de) == set(en)
 
     used = set(re.findall(r'data-i18n(?:-html|-placeholder)?="([\w-]+)"', html))
     used |= set(re.findall(r"\bt\('([\w-]+)'", html))
-    assert {"tab_propose", "p_checking", "explain_failed"} <= used
-    assert used <= set(keys.findall(de))
+    assert sample <= used
+    assert used <= set(de)
+
+
+def _goals(html: str) -> list[str]:
+    import re
+
+    return re.findall(r"'(\w+)'", html.split("const GOALS = [", 1)[1].split("];", 1)[0])
 
 
 def test_console_offers_every_goal_in_both_languages(env):
     """The goal buttons are built from GOALS with keys the test above cannot see."""
-    import re
-
     html = env["client"].get("/console").text
-    goals = re.findall(r"'(\w+)'", html.split("const GOALS = [", 1)[1].split("];", 1)[0])
+    goals = _goals(html)
     assert len(goals) >= 5
-    de, en = html.split("const I18N = {", 1)[1].split("\n};", 1)[0].split("\n  en: {", 1)
-    for g in goals:
-        for d in (de, en):
-            assert f"    goal_{g}:" in d and f"    goal_{g}_q:" in d, g
+    for d in _dictionaries(html):
+        for g in goals:
+            assert f"goal_{g}" in d and f"goal_{g}_q" in d, g
+
+
+def test_app_offers_the_goals_the_console_was_measured_with(env):
+    """scripts/verify_goals.py reads the console's sentences; a different wording
+    on the user page would search with sentences nobody measured."""
+    app, console = env["client"].get("/").text, env["client"].get("/console").text
+    assert _goals(app) == _goals(console)
+    for a, c in zip(_dictionaries(app), _dictionaries(console), strict=True):
+        goal_lines = {k: v for k, v in c.items() if k.startswith("goal_")}
+        assert goal_lines == {k: v for k, v in a.items() if k.startswith("goal_")}
+
+
+def test_app_tells_people_what_is_stored_and_sent(env):
+    de, en = _dictionaries(env["client"].get("/").text)
+    assert "im Klartext" in de["privacy"] and "KI-Anbieter" in de["privacy"]
+    assert "plain text" in en["privacy"] and "AI provider" in en["privacy"]
+
+
+def test_german_texts_are_swiss(env):
+    for path in ("/", "/console"):
+        assert "ß" not in env["client"].get(path).text
 
 
 def test_query_carries_the_clarify_field_the_console_reads(env):
     spec = env["client"].get("/openapi.json").json()
     assert "clarify" in spec["components"]["schemas"]["QueryResponse"]["properties"]
-    assert "data.clarify" in env["client"].get("/console").text
+    for path in ("/", "/console"):
+        assert "data.clarify" in env["client"].get(path).text
 
 
 def test_query_logs_the_goal_and_the_search_it_refines(env):
