@@ -205,6 +205,8 @@ The history text must not be logged into the feedback JSONL beyond what
 ## Constraints
 
 - **Language:** English throughout the prototype — UI and method content.
+  *Superseded 2026-12-25 for the UI: German and English, chosen as in the
+  console. Method content is still English.*
 - **Same build shape as `console.html`:** one self-contained HTML file shipped
   inside the Python package, no build step, no external requests (fonts,
   scripts, CDNs), so it works in the Docker container with no egress.
@@ -263,6 +265,9 @@ The history text must not be logged into the feedback JSONL beyond what
 - Check-off guidance, no per-step data capture.
 - English for the prototype.
 - One blocking `/query` call is fine; waiting for the explanation is accepted.
+- 2026-12-25: a German UI, and the console's question for the goal when the
+  ranking is unsure. Picking a goal is a second `/query` call, linked to the
+  first through `refines`.
 
 ## Calls made by the designer (check these)
 
