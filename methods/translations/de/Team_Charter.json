@@ -1,0 +1,77 @@
+{
+  "id": "Team_Charter",
+  "source_hash": "179aa729c9a7dc3a",
+  "name": "Team-Charta (Team Charter, Team Canvas)",
+  "use_case": "Ein neu gebildetes oder neu zusammengelegtes Team beginnt seine Arbeit mit Annahmen, die niemand ausgesprochen hat: wozu es das Team gibt, was die Einzelnen beitragen, wie entschieden wird und welche Regeln für die Zusammenarbeit gelten. Innert Wochen entstehen aus diesen unterschiedlichen Annahmen Reibereien. Zu Beginn erarbeiten die Mitglieder deshalb gemeinsam eine Vereinbarung von ein bis zwei Seiten zu Zweck, Rollen, Entscheidungsregeln und Grundregeln der Zusammenarbeit und legen fest, wann sie diese überprüfen.",
+  "strengths": [
+    "Macht Erwartungen sichtbar, die sonst erst als Ärger auftauchen, solange die Gruppe neu ist und niemand etwas zu verteidigen hat",
+    "Behandelt die ganze Zusammenarbeit in einem Gespräch, statt jedes Thema erst beim ersten Konflikt auszufechten",
+    "Alle Mitglieder, nicht nur die Leitung, bestimmen die Regeln mit, an denen sie später gemessen werden. So lassen sich die Regeln leichter einfordern",
+    "Das schriftliche Ergebnis ist ein neutraler Bezugspunkt: Man verweist auf die Vereinbarung, statt eine Kollegin oder einen Kollegen zu kritisieren",
+    "Günstig und schnell: Eine einfache Fassung passt in eine Sitzung und braucht nur eine Wand, Haftnotizen und eine Moderation",
+    "Dient auch der Einführung, wenn später jemand zur Gruppe stösst"
+  ],
+  "weaknesses": [
+    "Eine Vereinbarung, die abgelegt und nie mehr angeschaut wird, bleibt Papier. Sie wirkt nur, wenn die Gruppe darauf zurückkommt und sie anpasst",
+    "Einer Charta, die die Leitung schreibt und zur Unterschrift verteilt, fehlt die Zustimmung, um die es eigentlich geht",
+    "Auf schön klingende Werte einigt man sich leicht. Schwierig und nützlich sind konkrete Regeln, und viele Gruppen hören vorher auf",
+    "Löst keinen tiefen Konflikt und keinen bestehenden Vertrauensbruch, sondern kann ihn sogar überdecken",
+    "Kann nicht ändern, was die Organisation vorgibt, etwa formelle Kompetenzen, Budgets oder Arbeitszeitregeln",
+    "Die Forschungslage ist bescheiden: Die bekannteste Studie untersuchte Teams von MBA-Studierenden in einer Simulation. Eine Charta half dort zusammen mit einem guten Arbeitsplan, nicht für sich allein"
+  ],
+  "outline_duration": "120 Min.",
+  "steps": [
+    {
+      "text": "Erklären Sie, weshalb Sie das tun: Alle bringen Annahmen aus früheren Teams mit, und es ist günstiger, sie jetzt zu vergleichen, als sie im Streit zu entdecken. Halten Sie fest, dass das Ergebnis der ganzen Gruppe gehört und später geändert werden kann.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Zweck. Alle schreiben in einem Satz, wozu es dieses Team gibt und was ohne das Team fehlen würde. Vergleichen Sie und formulieren Sie einen gemeinsamen Satz. Beschränken Sie sich auf den Grund für das Team, detaillierte Ziele gehören in einen separaten Plan.",
+      "time_box": "15 Min."
+    },
+    {
+      "text": "Personen und Rollen. Alle notieren ihren Namen, ihre formelle Rolle, ihre Fähigkeiten und was sie von den anderen brauchen. Lesen Sie die Notizen vor. Halten Sie Lücken und Überschneidungen fest, aber verteilen Sie hier nicht jede Aufgabe.",
+      "time_box": "15 Min."
+    },
+    {
+      "text": "Entscheide. Vereinbaren Sie, wie die Gruppe im Normalfall entscheidet (die Leitung nach Rücksprache, Mehrheit, Konsent, die für das Thema zuständige Person) und was gilt, wenn sie sich nicht einigt. Halten Sie fest, was durch Gesetz, Reglement oder die Organisation vorgegeben ist, damit niemand eine Abstimmung darüber erwartet.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Kommunikation und Sitzungen. Welcher Kanal wofür dient, wie rasch eine Antwort erwartet wird, wann sich die Gruppe trifft, wie Sitzungen vorbereitet und protokolliert werden, was vertraulich ist und wie Abwesende auf dem Laufenden bleiben.",
+      "time_box": "25 Min."
+    },
+    {
+      "text": "Meinungsverschiedenheiten und Verbindlichkeit. Wie Mitglieder ein Problem gegenüber jemandem ansprechen, was geschieht, wenn jemand eine vereinbarte Frist verpasst oder nichts mehr beiträgt, und wer verlangen kann, dass die Charta nochmals besprochen wird.",
+      "time_box": "15 Min."
+    },
+    {
+      "text": "Prüfen und abschliessen. Lesen Sie den ganzen Entwurf vor. Fragen Sie alle einzeln, ob sie damit arbeiten können, und ändern Sie, was jemand nicht annehmen kann. Legen Sie das Datum der ersten Überprüfung fest, meist vier bis acht Wochen später, und wer dazu einlädt.",
+      "time_box": "10 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Es besteht bereits ein ernster Konflikt oder ein Vertrauensbruch. Freundliche Regeln lösen ihn nicht und können ihn verdecken. Bearbeiten Sie zuerst den Konflikt, nötigenfalls mit Hilfe von aussen.",
+    "Die Leitung hat die Regeln schon geschrieben und will nur noch Unterschriften. Einer verordneten Charta fehlt die Verbindlichkeit, die sie wirksam macht. Nennen Sie sie, was sie ist: eine Weisung.",
+    "Niemand will sie später wieder anschauen. Eine abgelegte und vergessene Charta ist Papier. Wenn Sie keine erste Überprüfung zusagen können, halten Sie die Sitzung kurz und beschränken Sie sich auf zwei, drei wichtige Regeln.",
+    "Eigentlich geht es darum, welche Stelle welchen Prozessschritt ausführt und wer dafür geradesteht. Verwenden Sie eine RACI-Matrix.",
+    "Die Frage ist, wie viel ein Team ohne seine Leitung entscheiden darf. Verwenden Sie Delegation Poker. Eine Charta kann das Ergebnis festhalten, eignet sich aber nicht zum Aushandeln von Befugnissen.",
+    "Die Gruppe braucht messbare Ergebnisse für die nächste Periode. Dafür gibt es OKR. Der Zweck in der Charta sagt, wozu es das Team gibt, nicht, was es in diesem Quartal erreichen muss.",
+    "Die Leute schätzen einander falsch ein, und das Vertrauen bleibt oberflächlich. Das Johari-Fenster arbeitet daran, wie die Mitglieder einander sehen, eine Charta an den gemeinsamen Regeln.",
+    "Das Team trauert nach einer Reorganisation, die es nicht gewählt hat. Beginnen Sie mit dem Übergangsmodell von Bridges. Sitzungsregeln erreichen niemanden, der noch der alten Ordnung nachtrauert."
+  ],
+  "pitfalls": [
+    "Bei den Werten stehen bleiben. Auf «Respekt» und «Offenheit» einigt man sich leicht, die Anwendung ist schwierig. Zu jedem Wert gehört mindestens eine konkrete Regel, die zeigt, was er im Alltag bedeutet.",
+    "Zu viel schreiben. Eine Charta von zehn Seiten liest niemand. Ein bis zwei Seiten mit Regeln, die man sich merken kann, genügen.",
+    "Die ranghöchsten oder gesprächigsten Mitglieder alles formulieren lassen. Geben Sie allen Zeit, zuerst für sich zu schreiben.",
+    "Regeln vereinbaren, die niemand durchsetzt. Bleibt der erste Verstoss unkommentiert, verliert die Charta ihre Kraft. Legen Sie im Voraus fest, wie Verstösse angesprochen werden.",
+    "Sie nie anpassen. Neue Mitglieder, eine neue Arbeitsphase oder eine erste Krise sind Gründe, die Vereinbarung wieder zu öffnen. Gehen Sie sie mit neuen Mitgliedern durch, statt ihnen nur eine Kopie zu geben."
+  ],
+  "see_also": {
+    "RACI_Matrix": "wer einen Prozessschritt ausführt, dafür geradesteht, beigezogen und informiert wird",
+    "Delegation_Poker": "wie viel Entscheidungsbefugnis bei welcher Art von Entscheid beim Team liegt",
+    "Consent_Decision_Making": "ein Verfahren, das die Charta als übliche Entscheidungsform festlegen kann",
+    "Johari_Window": "gegenseitiges Verständnis aufbauen statt gemeinsame Regeln",
+    "OKR": "messbare Ergebnisse für eine Periode, die der Zweck in der Charta nicht ersetzt"
+  }
+}

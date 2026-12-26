@@ -1,0 +1,52 @@
+{
+  "id": "Eisenhower_Matrix",
+  "source_hash": "01f9a1e104dd60d9",
+  "name": "Eisenhower-Matrix (Eisenhower Matrix)",
+  "use_case": "Aufgaben werden nach Dringlichkeit und Wichtigkeit in vier Felder eingeteilt, aus denen sich vier Regeln ergeben: Dringendes und Wichtiges sofort erledigen, Wichtiges, aber nicht Dringendes einplanen, Dringendes, aber Unwichtiges delegieren und den Rest streichen. Am besten geeignet für Einzelpersonen oder Führungskräfte, deren Tag von Unterbrechungen aufgefressen wird und die sehen müssen, wie wenig Zeit in das Wichtige, aber nicht Dringende fliesst, wo die nachhaltige Arbeit stattfindet.",
+  "strengths": [
+    "Trennt Dringlichkeit von Wichtigkeit, was oft verwechselt wird",
+    "Macht sichtbar, wie wenig Zeit für wirklich wichtige Arbeit bleibt",
+    "Lässt sich auf die persönliche Aufgabenliste anwenden, ohne Team und ohne Sitzung",
+    "Das Feld «Streichen» erlaubt ausdrücklich, etwas fallen zu lassen"
+  ],
+  "weaknesses": [
+    "Wichtigkeit wird selbst eingeschätzt und verschiebt sich zu dem, was gerade drängt",
+    "Berücksichtigt weder Aufwand noch Abhängigkeiten oder Reihenfolge",
+    "Delegieren setzt voraus, dass es jemanden dafür gibt",
+    "Eignet sich für Aufgaben, nicht für den Vergleich grosser Vorhaben"
+  ],
+  "outline_duration": "30 Min., allein",
+  "steps": [
+    {
+      "text": "Alle offenen Aufgaben aufschreiben. Ungefiltert.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Jede Aufgabe einordnen. Fragen Sie «Dringend für wen?». Fremde Dringlichkeit verzerrt das Bild am meisten.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Zählen, wie viele Stunden dieser Woche im Feld «Einplanen» landen. Auf diese Zahl kommt es an.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Diese Stunden jetzt im Kalender eintragen, sonst finden sie nicht statt.",
+      "time_box": "5 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Um grosse Vorhaben zu vergleichen. Verwenden Sie RICE oder MoSCoW",
+    "Wenn wirklich alles dringend ist. Das ist ein Kapazitätsproblem, kein Sortierproblem",
+    "Als Ritual im Team. Sie ist ein persönliches Instrument und wirkt so am besten"
+  ],
+  "pitfalls": [
+    "Alles als wichtig einstufen. Dann wird aus der Matrix eine gewöhnliche Aufgabenliste",
+    "Die Dringlichkeit anderer mit der eigenen Wichtigkeit verwechseln",
+    "Nie etwas streichen, sodass das vierte Feld zum Friedhof wird, den Sie jede Woche neu sortieren",
+    "Sortieren, aber Schritt 4 auslassen"
+  ],
+  "see_also": {
+    "MoSCoW_Method": "für den Umfang eines Vorhabens unter Zeitdruck, auf Teamebene",
+    "RICE_Scoring": "wenn es eine Rangfolge braucht statt Kategorien"
+  }
+}

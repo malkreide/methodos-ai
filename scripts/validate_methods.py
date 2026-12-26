@@ -1,4 +1,5 @@
-"""Validate every method JSON in /methods/ against the Pydantic Method model.
+"""Validate every method JSON in /methods/ against the Pydantic Method model,
+and every translation in /methods/translations/ against its English method.
 
 Used by:
   * pre-commit hook (fast local feedback)
@@ -20,8 +21,31 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
+from methodos.guide import parse_guide
 from methodos.ingest import asset_problems
 from methodos.models import Method
+from methodos.translations import Translation, translation_problems
+
+
+def translation_errors(methods_dir: Path, methods: dict[str, Method]) -> list[str]:
+    """Outdated wording is not an error here; `audit_catalog.py` reports it."""
+    errors: list[str] = []
+    for path in sorted(methods_dir.glob("translations/*/*.json")):
+        method = methods.get(path.stem)
+        if method is None:
+            errors.append(f"{path}: no valid method '{path.stem}' to translate")
+            continue
+        raw = path.read_text(encoding="utf-8")
+        try:
+            tr = Translation.model_validate_json(raw)
+        except ValidationError as e:
+            errors.append(f"{path}: {e}")
+            continue
+        guide = parse_guide((methods_dir / f"{path.stem}.md").read_text(encoding="utf-8"))
+        errors.extend(f"{path}: {p}" for p in translation_problems(tr, method, guide))
+        if path.parent.name == "de" and "ß" in raw:
+            errors.append(f"{path}: Swiss spelling writes 'ss', not 'ß'")
+    return errors
 
 
 def main() -> int:
@@ -45,6 +69,7 @@ def main() -> int:
 
     errors: list[str] = []
     seen_ids: dict[str, Path] = {}
+    methods: dict[str, Method] = {}
 
     for path in files:
         try:
@@ -80,6 +105,9 @@ def main() -> int:
             )
             continue
         seen_ids[method.id] = path
+        methods[method.id] = method
+
+    errors.extend(translation_errors(args.methods_dir, methods))
 
     if errors:
         for e in errors:
@@ -88,6 +116,8 @@ def main() -> int:
         return 1
 
     print(f"All {len(files)} method(s) valid.")
+    if n := len(list(args.methods_dir.glob("translations/*/*.json"))):
+        print(f"All {n} translation(s) line up with their English method.")
     return 0
 
 

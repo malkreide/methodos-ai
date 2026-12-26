@@ -1,0 +1,65 @@
+{
+  "id": "Stakeholder_Map",
+  "source_hash": "c566d93058fffaaf",
+  "name": "Stakeholder-Analyse (Stakeholder Mapping, Einfluss-Interesse-Matrix)",
+  "use_case": "Vor dem Start eines Projekts, einer Regelung oder einer Reform wissen die Verantwortlichen nicht, welche Personen und Gruppen das Vorhaben blockieren könnten, welche es tragen könnten und wie viel Aufmerksamkeit sie jeweils brauchen. Die Methode listet alle auf, die vom Vorhaben betroffen sind oder es beeinflussen können. Sie ordnet sie danach ein, wie viel Einfluss sie auf das Ergebnis haben und wie wichtig es ihnen ist. Daraus entsteht ein Plan, wer eng einbezogen, wer zufriedengestellt, wer informiert und wer nur beobachtet wird.",
+  "strengths": [
+    "Macht die politische Seite eines Vorhabens sichtbar, bevor es auf Widerstand stösst",
+    "Mit Haftnotizen und einer Wand rasch erstellt, Daten braucht es keine",
+    "Unterscheidet Gruppen, die mit am Tisch sitzen müssen, von solchen, die Informationen brauchen",
+    "Zeigt einflussreiche, aber unbeteiligte Akteure, die spät aufwachen und das Vorhaben stoppen könnten",
+    "Eignet sich für eine städtische Reform oder eine Veränderung an der Schule ebenso wie für ein Firmenprojekt"
+  ],
+  "weaknesses": [
+    "Die Einordnung beruht auf Einschätzungen der Planungsgruppe und kann deren blinde Flecken spiegeln",
+    "Eine Momentaufnahme: Interesse und Einfluss verschieben sich, sobald das Vorhaben öffentlich wird",
+    "Die beiden Achsen sagen nichts darüber, ob jemand für oder gegen die Veränderung ist",
+    "Die Übersicht ist heikel und kann Vertrauen beschädigen, wenn sie unbedacht verteilt wird",
+    "Lässt sich missbrauchen, um Leute an einem Entscheid vorbeizulenken, statt ihnen zuzuhören"
+  ],
+  "outline_duration": "90 Min.",
+  "steps": [
+    {
+      "text": "Das Vorhaben in einem konkreten Satz festhalten: Was ändert sich, für wen, bis wann? Ein vages Vorhaben ergibt eine vage Übersicht.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Alle sammeln, die betroffen sind oder Einfluss nehmen können, ein Name pro Haftnotiz. Nennen Sie konkrete Gruppen («Elternrat der Schule A»), nicht Kategorien («die Öffentlichkeit»). Fragen Sie, wer fehlt: Wer könnte an die Medien, an die Politik oder vor Gericht gehen?",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Jede Notiz in der Matrix platzieren. Einfluss heisst, das Vorhaben formell oder informell stoppen, verzögern, finanzieren oder umgestalten zu können. Interesse heisst, wie stark das Ergebnis jemanden betrifft oder wie wichtig es ihm oder ihr ist. Gehen Sie reihum vor, damit nicht eine Person alles platziert, und verschieben Sie die Notizen, bis die Gruppe einverstanden ist.",
+      "time_box": "25 Min."
+    },
+    {
+      "text": "Jede Notiz mit der vermuteten Haltung markieren, unterstützend, neutral oder ablehnend, mit einer Farbe oder einem Symbol. Die Matrix allein zeigt das nicht.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Für jeden Quadranten ein Vorgehen vereinbaren und danach für jeden Namen oben rechts: Wer nimmt Kontakt auf, worüber, wie oft? Schauen Sie oben links genau hin. Diese Akteure sind jetzt still und später entscheidend.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Festlegen, wo die Übersicht liegt, wer sie sehen darf und wann sie überprüft wird.",
+      "time_box": "5 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Sie wollen herausfinden, warum eine Veränderung bereits stockt. Dafür eignet sich die Kraftfeldanalyse (Force Field Analysis)",
+    "Sie wollen klären, wer bei einem einzelnen Entscheid im Team entscheidet, beigezogen und informiert wird. Dafür gibt es DACI",
+    "Es geht um unpersönliche Entwicklungen im Umfeld wie Gesetzgebung oder Demografie. Verwenden Sie PESTEL",
+    "Als Ersatz für das Gespräch mit den Leuten, die auf der Übersicht stehen"
+  ],
+  "pitfalls": [
+    "Abstrakte Kategorien auflisten statt Personen und Gruppen, die Sie anrufen könnten",
+    "Sichtbarkeit mit Einfluss verwechseln: Die lauteste Gruppe ist nicht immer jene, die das Vorhaben stoppen kann",
+    "Die Übersicht nach der Ankündigung nicht anpassen, obwohl das Interesse dann bei jenen meist stark steigt, die vorher wenig davon zeigten",
+    "Die Gruppen unten rechts als Leute behandeln, die man besänftigt. Organisiert können sie ein Bündnis mit echtem Gewicht bilden",
+    "Die kommentierte Übersicht breit verteilen. Vermerke wie «nur beobachten» lesen sich schlecht für jene, die gemeint sind"
+  ],
+  "see_also": {
+    "Force_Field_Analysis": "für die Kräfte, die eine bereits laufende Veränderung bremsen",
+    "DACI_Matrix": "für die Rollen bei einem einzelnen Entscheid",
+    "PESTEL_Analysis": "für das Umfeld über die benannten Akteure hinaus"
+  }
+}

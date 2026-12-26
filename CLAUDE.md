@@ -39,6 +39,12 @@ On Windows without `make`: run the inner commands directly (`pytest`, `ruff chec
 3. `python -m methodos.cli ingest`
 4. `methodos query "<test problem>"`, then `pytest -m integration`
 
+## How to translate a method
+- `methods/translations/<lang>/<Id>.json`, display only, never indexed. Stamp it
+  with `scripts/stamp_translation.py`; rules in `docs/method-format.md`.
+- Adding or removing a step, pitfall etc. in an English `.md` breaks its
+  translation (`validate_methods.py` fails): change both in the same PR.
+
 ## Curating the catalog
 - `scripts/audit_catalog.py` lists what needs work; the `method-curator` and
   `method-author` agents in `.claude/agents/` do it as draft PRs.

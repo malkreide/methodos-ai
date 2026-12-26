@@ -39,6 +39,12 @@ from methodos.guide import MethodGuide, parse_guide
 from methodos.models import Asset, Category, Context, Format, GroupSize, Method
 from methodos.providers.base import EmbeddingProvider, RerankProvider
 from methodos.search import Candidate, collection_size, retrieve
+from methodos.translations import (
+    Translation,
+    load_translation,
+    translated_guide,
+    translation_path,
+)
 
 WEAK_MATCH_SIMILARITY = 0.33
 """Below this cosine similarity, `recommend_methods` attaches `guidance`.
@@ -237,7 +243,7 @@ class MethodDetail(BaseModel):
     )
     owner: str | None = None
     last_reviewed: str | None = Field(default=None, description="ISO date, or null.")
-    documentation: str = Field(description="Full Markdown companion document.")
+    documentation: str = Field(description="Full Markdown companion document, in English.")
     guide: MethodGuide = Field(
         description="Steps, not-a-fit-when, pitfalls and see-also parsed from "
         "`documentation`; empty where a section is missing."
@@ -383,16 +389,44 @@ def recommend_methods(
     return result
 
 
+def _read_doc(method: Method, methods_dir: Path) -> str | None:
+    """The Markdown companion's text, or None when the file is missing."""
+    for doc in (methods_dir.parent / method.doc_path, methods_dir / f"{method.id}.md"):
+        if doc.is_file():
+            return doc.read_text(encoding="utf-8")
+    return None
+
+
+def _translations(catalog: list[Method], methods_dir: Path, lang: str) -> dict[str, Translation]:
+    """Every usable translation into `lang`, by method id."""
+    out: dict[str, Translation] = {}
+    for m in catalog:
+        if not translation_path(methods_dir, lang, m.id).is_file():
+            continue
+        tr = load_translation(methods_dir, lang, m, parse_guide(_read_doc(m, methods_dir) or ""))
+        if tr:
+            out[m.id] = tr
+    return out
+
+
 def list_methods(
-    *, methods_dir: Path, category: str | None = None, context: str | None = None
+    *,
+    methods_dir: Path,
+    category: str | None = None,
+    context: str | None = None,
+    lang: str = "en",
 ) -> CatalogResult:
     """The whole catalog. No search, no ranking, no truncation.
 
     `context` keeps only methods that declare it. A method without any
     `contexts` is unclassified rather than context-free, so it is excluded by
     the filter — the payload's `total` still counts it.
+
+    `lang` replaces the names of methods translated into it; `language` on each
+    entry says which ones those are.
     """
     catalog = load_catalog(methods_dir)
+    translated = _translations(catalog, methods_dir, lang)
     selected = [
         m
         for m in catalog
@@ -408,25 +442,29 @@ def list_methods(
         methods=[
             CatalogEntry(
                 id=m.id,
-                name=m.name,
+                name=translated[m.id].name if m.id in translated else m.name,
                 category=m.category.value,
                 complexity_score=m.complexity_score,
                 duration_min=m.estimated_duration.min_minutes,
                 duration_max=m.estimated_duration.max_minutes,
                 contexts=m.contexts,
                 formats=m.formats,
-                language=m.language,
+                language=lang if m.id in translated else m.language,
             )
             for m in selected
         ],
     )
 
 
-def get_method(*, method_id: str, methods_dir: Path) -> MethodDetail:
+def get_method(*, method_id: str, methods_dir: Path, lang: str = "en") -> MethodDetail:
     """Full record plus the Markdown companion.
 
     Raises MethodNotFoundError listing every valid id — a model that guessed an
     id can correct itself from the error instead of inventing a second guess.
+
+    With a translation into `lang`, the texts the Methodos page shows come from
+    it and `language` says so; otherwise everything is the English original.
+    `documentation` and `use_cases` always are.
     """
     catalog = load_catalog(methods_dir)
     found = next((m for m in catalog if m.id == method_id), None)
@@ -435,17 +473,14 @@ def get_method(*, method_id: str, methods_dir: Path) -> MethodDetail:
             f"no method with id {method_id!r}. Valid ids: {', '.join(m.id for m in catalog)}"
         )
 
-    doc = methods_dir.parent / found.doc_path
-    if not doc.is_file():
-        doc = methods_dir / f"{found.id}.md"
-    if not doc.is_file():
+    documentation = _read_doc(found, methods_dir)
+    if documentation is None:
         raise MethodNotFoundError(
             f"method {method_id!r} exists but its documentation is missing at "
             f"{found.doc_path} — the index and the catalog on disk may be out of sync."
         )
 
-    documentation = doc.read_text(encoding="utf-8")
-    return MethodDetail(
+    detail = MethodDetail(
         id=found.id,
         name=found.name,
         category=found.category.value,
@@ -467,6 +502,19 @@ def get_method(*, method_id: str, methods_dir: Path) -> MethodDetail:
         last_reviewed=found.last_reviewed.isoformat() if found.last_reviewed else None,
         documentation=documentation,
         guide=parse_guide(documentation),
+    )
+    tr = load_translation(methods_dir, lang, found, detail.guide)
+    if tr is None:
+        return detail
+    return detail.model_copy(
+        update={
+            "language": lang,
+            "name": tr.name,
+            "use_case": tr.use_case,
+            "strengths": tr.strengths,
+            "weaknesses": tr.weaknesses,
+            "guide": translated_guide(tr, detail.guide),
+        }
     )
 
 
