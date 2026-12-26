@@ -1,0 +1,71 @@
+{
+  "id": "World_Cafe",
+  "source_hash": "ff01d0fd972ce971",
+  "name": "World Café",
+  "use_case": "Wir organisieren einen grossen Anlass mit dreissig bis einigen hundert Personen, einen Abend oder einen halben Tag lang, und wollen kein Programm aus Reden und Podium. Die Teilnehmenden sollen zwei oder drei wichtige Fragen in kleinen Gesprächsrunden vertiefen und zwischen den Runden die Gruppe wechseln, damit Ideen wandern und sich verbinden. Am Schluss soll ein gemeinsames Bild der Themen stehen, die sich herausgebildet haben.",
+  "strengths": [
+    "Macht aus einem grossen Publikum Dutzende gleichzeitige kleine Gespräche",
+    "Durch den Wechsel zwischen den Tischen wandern Ideen und verbinden sich im ganzen Raum",
+    "Die entspannte, informelle Umgebung senkt die Schwelle für Leute, die an öffentlichen Anlässen sonst nie sprechen",
+    "Funktioniert mit denselben einfachen Regeln für einige Dutzend bis mehrere hundert Personen",
+    "Das Papier auf den Tischen hinterlässt eine sichtbare Spur, die sich zu einem gemeinsamen Bild zusammentragen lässt"
+  ],
+  "weaknesses": [
+    "Erkundet und verbindet Ideen, liefert aber selbst keinen Entscheid und keine Rangliste",
+    "Steht und fällt mit der Qualität der Fragen. Vage oder geschlossene Fragen führen zu Geplauder",
+    "Die Ernte am Schluss ist mit Hunderten von Personen schwierig und wird oft überhastet",
+    "Braucht einen grossen Raum, viele Tische und mindestens anderthalb Stunden, damit die Runden genügend Zeit haben",
+    "Wer wenig Zeit oder ein dringendes betriebliches Problem hat, empfindet das offene Format womöglich als zu lose"
+  ],
+  "outline_duration": "rund 2 Stunden",
+  "steps": [
+    {
+      "text": "(Vorher) Den Zweck klären und zwei oder drei offene Fragen formulieren, die möglichst aufeinander aufbauen («Was schätzen wir am meisten an …», «Was könnte …», «Was bräuchte es, damit …»). Stellen Sie Tische für vier bis fünf Personen mit Papier und Stiften bereit. Es hilft, wenn der Raum nicht an einen Hörsaal erinnert."
+    },
+    {
+      "text": "Begrüssung. Erklären Sie, wozu die Leute hier sind, wie die Runden ablaufen und was am Tisch gilt: aus eigener Erfahrung sprechen, auf Neues achten, Ideen auf das Papier schreiben oder zeichnen und das Gehörte mit Früherem verbinden.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Runde 1 zur ersten Frage. Jeder Tisch bestimmt eine Gastgeberin oder einen Gastgeber, die oder der sitzen bleibt.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Runde 2. Alle ausser den Gastgebenden wechseln an einen anderen Tisch, möglichst weg von den Leuten, mit denen sie gekommen sind. Die Gastgebenden fassen das bisherige Gespräch in zwei Minuten zusammen, die Neuen ergänzen, was sie von ihren Tischen mitbringen. Verwenden Sie dieselbe oder die nächste Frage.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Runde 3 nach demselben Muster. Auf Wunsch kehren die Leute an ihren ersten Tisch zurück und verbinden, was sie gehört haben.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Ernte im Plenum: Fragen Sie, welche Themen, Überraschungen oder Fragen an mehreren Tischen aufgetaucht sind, statt jeden Tisch berichten zu lassen. Halten Sie alles sichtbar fest, an einer Wand, als grafisches Protokoll oder in einem gemeinsamen Dokument.",
+      "time_box": "30 Min."
+    },
+    {
+      "text": "(Nachher) Die Tischpapiere einsammeln, die Muster aufschreiben und den Teilnehmenden mitteilen, wie es weitergeht."
+    }
+  ],
+  "not_a_fit_when": [
+    "Am Schluss braucht es einen Entscheid oder eine Rangliste. Lassen Sie dem Café ein Entscheidungsverfahren wie den Konsent-Entscheid oder eine Priorisierung folgen",
+    "Sie haben nur fünfzehn Minuten und eine Frage und möchten einfach alle im Raum hören. Das geht mit 1-2-4-All schneller",
+    "Für die regelmässige Sitzung eines kleinen Teams, das seine Themen spontan einbringt, eignet sich Lean Coffee besser",
+    "Die Leitung hat die Fragen schon beantwortet, und der Anlass wäre nur Fassade. Die Teilnehmenden merken das rasch, und das Vertrauen leidet",
+    "Sie müssen wissen, wer Einfluss auf eine Veränderung hat und wie Sie diese Personen einbeziehen. Klären Sie das zuerst mit einer Stakeholder-Analyse"
+  ],
+  "pitfalls": [
+    "Geschlossene, zu abstrakte oder bereits beantwortete Fragen. Sie führen zu höflicher Zustimmung statt zu echten Gesprächen",
+    "Mit einem langen Referat beginnen, sodass die Gespräche spät anfangen und gekürzt werden",
+    "Gastgebende, die den Neuen einen Vortrag halten, statt sie in zwei Minuten ins Bild zu setzen",
+    "Leute wechseln als Gruppe von Tisch zu Tisch, sodass keine neuen Sichtweisen zusammenkommen",
+    "Eine Ernte, bei der jeder Tisch seine Notizen vorliest. Das dauert zu lange und verdeckt die Muster",
+    "Keine Rückmeldung: Wer nie erfährt, was aus den eigenen Ideen wurde, kommt nicht zum nächsten Anlass"
+  ],
+  "see_also": {
+    "One_Two_Four_All": "eine Viertelstunde, eine Frage, alle Stimmen gehört; oft als Einstieg oder als Ernte eines Cafés verwendet",
+    "Lean_Coffee": "eine kleine Gruppe bestimmt ihre Themen spontan und arbeitet sie nach Abstimmung ab; für regelmässige Sitzungen statt für einzelne grosse Anlässe",
+    "Six_Thinking_Hats": "wenn eine Idee aus mehreren Blickwinkeln geprüft statt viele Ideen erkundet werden sollen",
+    "Scenario_Planning": "eine Café-Runde ist ein gängiger Weg, um in einer grossen Gruppe die treibenden Kräfte für Szenarien zu sammeln",
+    "Stakeholder_Map": "um zu entscheiden, wen Sie einladen"
+  }
+}

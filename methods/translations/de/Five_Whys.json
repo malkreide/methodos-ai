@@ -1,0 +1,53 @@
+{
+  "id": "Five_Whys",
+  "source_hash": "008ddd7156e08c0f",
+  "name": "5-Why-Methode (Five Whys)",
+  "use_case": "Eine schrittweise Ursachensuche: Zu einem einzelnen beobachteten Fehler wird immer wieder gefragt «Warum ist das passiert?», bis die Antwort kein Symptom mehr ist, sondern eine Ursache, die sich beheben lässt. Am besten unmittelbar nach einem Vorfall, einem Ausfall, einem wiederkehrenden Fehler oder einem verpassten Termin, wenn das Team beschreiben kann, was schiefging, aber immer nur die Oberfläche flickt statt die Bedingung dahinter.",
+  "strengths": [
+    "Braucht weder Hilfsmittel noch Vorlage noch Moderationsausbildung",
+    "Hält den Blick auf einen einzelnen Fehler gerichtet, statt in allgemeine Klagen abzudriften",
+    "Legt Ursachen in Abläufen und Systemen frei, die eine Schulddiskussion verdeckt",
+    "Schnell genug, um in eine bestehende Nachbesprechung zu passen"
+  ],
+  "weaknesses": [
+    "Folgt einer einzigen Ursachenkette, parallele Mitursachen gehen verloren",
+    "Die Qualität hängt ganz davon ab, wie gut die Teilnehmenden das System kennen",
+    "Endet dort, wo der Gruppe die Einsicht ausgeht, und das kann vor der wahren Ursache sein",
+    "Verleitet zu einer plausiblen Geschichte, die niemand anhand von Belegen prüft"
+  ],
+  "outline_duration": "45 Min.",
+  "steps": [
+    {
+      "text": "Den Fehler in einem sachlichen Satz festhalten. Noch keine Ursachen, keine Schuldzuweisung.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Nach dem Warum fragen. Die Antwort aufschreiben. Bei dieser Antwort erneut nach dem Warum fragen. Wiederholen. Jedes Glied der Kette muss jemand aus der Runde belegen können.",
+      "time_box": "25 Min."
+    },
+    {
+      "text": "Aufhören, wenn die Antwort einen Ablauf, ein System oder einen Entscheid nennt, auf den Sie Einfluss haben. Nennt sie eine Person, haben Sie einen Schritt zu früh aufgehört.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Für die Gegenmassnahme beim letzten Glied eine verantwortliche Person bestimmen.",
+      "time_box": "5 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Vermutlich haben mehrere Ursachen gleichzeitig mitgewirkt. Verwenden Sie ein Ishikawa-Diagramm",
+    "Bei Problemen, die niemand im Raum aus eigener Erfahrung kennt",
+    "Als Ersatz für Belege: Eine Kette von Vermutungen bleibt eine Vermutung",
+    "Als einzige Analyse eines schweren Sicherheitsvorfalls in einem komplexen System wie dem Gesundheitswesen. Fachleute für Patientensicherheit warnen, dass eine einzelne Kette zu stark vereinfacht, wie solche Fehler entstehen (Card, 2017). Verwenden Sie die Methode als ersten Durchgang, nicht als Urteil."
+  ],
+  "pitfalls": [
+    "Bei «menschlichem Versagen» aufhören. Das beschreibt den Fehler neu und ist keine Ursache",
+    "Ein Glied der Kette annehmen, weil es plausibel klingt, statt es zu prüfen",
+    "Die Methode anwenden, während die Störung noch läuft. Unter Druck rekonstruieren Menschen schlecht",
+    "Die fünfte Antwort für verbindlich halten, nur weil Sie fünfmal gefragt haben"
+  ],
+  "see_also": {
+    "Ishikawa_Diagram": "wenn der Fehler mehrere parallele Ursachen hat",
+    "Start_Stop_Continue": "die Retrospektive, aus der die Frage oft stammt"
+  }
+}

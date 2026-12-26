@@ -30,7 +30,7 @@ def _seed_methods_fixture(repo_root: Path, dst: Path) -> None:
     """Copy real methods into a temp dir for CLI tests."""
     src = repo_root / "methods"
     dst.mkdir()
-    for f in src.iterdir():
+    for f in (p for p in src.iterdir() if p.is_file()):
         (dst / f.name).write_bytes(f.read_bytes())
 
 

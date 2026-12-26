@@ -1,0 +1,56 @@
+{
+  "id": "After_Action_Review",
+  "source_hash": "79a0ffb1ab89e450",
+  "name": "After Action Review (Nachbesprechung)",
+  "use_case": "Eine strukturierte Nachbesprechung eines einzelnen abgeschlossenen Ereignisses anhand von vier Fragen: Was haben wir erwartet, was ist tatsächlich geschehen, warum gab es Unterschiede und was machen wir das nächste Mal anders? Am besten unmittelbar nach einem klar abgegrenzten Ereignis wie einer Einführung, der Bewältigung eines Vorfalls, einer Übung oder einer eskalierten Beschwerde, wenn aus dieser einen Episode übertragbare Lehren entstehen sollen, solange die Erinnerung noch genau ist.",
+  "strengths": [
+    "Bezieht sich auf ein Ereignis und bleibt dadurch konkret und auf Fakten gestützt",
+    "Im Unterschied zwischen Erwartung und Wirklichkeit steckt das eigentliche Lernen",
+    "Funktioniert über Hierarchiestufen hinweg, wenn die Moderation die Rangordnung aussetzt",
+    "Kurz genug, um sie durchzuführen, solange die Erinnerung frisch ist"
+  ],
+  "weaknesses": [
+    "Betrachtet ein einzelnes Ereignis und übersieht deshalb Muster, die sich langsam aufbauen",
+    "Verkommt ohne disziplinierte Moderation zur Schuldzuweisung",
+    "Wird ungenauer, je länger sie aufgeschoben wird, weil Rekonstruktion an die Stelle der Erinnerung tritt",
+    "Die Lehren verpuffen, wenn niemand dafür verantwortlich ist, sie zum nächsten Ereignis mitzunehmen"
+  ],
+  "outline_duration": "60 Min.",
+  "steps": [
+    {
+      "text": "Grundregeln: keine Rangordnung im Raum, keine Schuldzuweisungen, und es wird protokolliert.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Rekonstruieren, was erwartet wurde, anhand dessen, was vorher aufgeschrieben wurde, nicht aus der Erinnerung.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Anhand von Belegen auf einer Zeitachse festhalten, was geschehen ist.",
+      "time_box": "15 Min."
+    },
+    {
+      "text": "Die Unterschiede zwischen beidem bearbeiten. Jeder Unterschied ist eine mögliche Lehre.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Die Lehren in Massnahmen mit namentlich Verantwortlichen überführen, sonst sind es keine Lehren.",
+      "time_box": "10 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Für Muster, die sich über viele Durchgänge langsam aufbauen. Verwenden Sie Start, Stop, Continue",
+    "Wochen nach dem Ereignis: Die Erinnerung lässt nach, und die Rekonstruktion übernimmt. Führen Sie die Nachbesprechung so bald wie möglich durch. Die Anleitung von USAID nennt rund zwei Wochen als äusserste Grenze",
+    "Während der Vorfall noch läuft"
+  ],
+  "pitfalls": [
+    "Schritt 2 auslassen. Schritt 4 wird dadurch unmöglich, und aus der Besprechung wird Geschichtenerzählen",
+    "Die ranghöchste Person zuerst sprechen lassen",
+    "«Was ging schief» mit «wer lag falsch» verwechseln",
+    "Niemand ist für die Massnahmen verantwortlich, und beim nächsten Ereignis wiederholt sich alles"
+  ],
+  "see_also": {
+    "Start_Stop_Continue": "für wiederkehrende Gewohnheiten im Team statt für ein einzelnes Ereignis",
+    "Five_Whys": "um einem einzelnen Unterschied aus Schritt 4 auf den Grund zu gehen"
+  }
+}

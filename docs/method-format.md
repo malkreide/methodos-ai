@@ -33,6 +33,24 @@ was before they existed.
 | `owner` | string | Who maintains the entry |
 | `last_reviewed` | ISO date | When the owner last checked it; `scripts/audit_catalog.py` flags stale entries |
 
+### Translations
+
+`methods/translations/<lang>/<Id>.json` holds what the Methodos page shows of a
+method in another language: name, `use_case`, strengths, weaknesses, steps,
+"not a fit when", pitfalls and see-also notes (`src/methodos/translations.py`).
+The English pair stays the source. Translations are never indexed, so they
+cannot change a search result, and the full `.md` is not translated.
+
+1. Write the file. Every list has the same entries in the same order as in
+   English, and time boxes keep their numbers. German uses Swiss spelling.
+2. `python scripts/stamp_translation.py de <Id>` records which English text it
+   was made from.
+3. `python scripts/validate_methods.py` (also run in CI) checks that the two
+   line up. A translation that does not is not shown.
+
+When the English text is edited later, `scripts/audit_catalog.py` reports the
+translation as `stale-translation`. Update it, then stamp it again.
+
 ### `use_case` vs. `use_cases`
 
 Write `use_case` as the general description. Put each *distinct* situation into

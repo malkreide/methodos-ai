@@ -12,6 +12,9 @@ Findings, most urgent first:
   stale           `last_reviewed` older than --max-age-days
   broken-link     a reference URL that does not answer, or that redirects to
                   another site's shallower page, or loops (only with --check-links)
+  stale-translation  the English text changed after it was translated; update
+                  methods/translations/<lang>/<Id>.json, then run
+                  scripts/stamp_translation.py
   unclassified    no `contexts` or no `formats`
   single-use-case no further `use_cases` — the method is findable one way only
   no-owner        no `owner`
@@ -38,13 +41,16 @@ from datetime import date
 from pathlib import Path
 
 from methodos.feedback import stats
+from methodos.guide import parse_guide
 from methodos.models import Method
+from methodos.translations import Translation, source_hash
 
 SEVERITY = {
     "low-rating": 0,
     "never-reviewed": 1,
     "stale": 1,
     "broken-link": 2,
+    "stale-translation": 3,
     "unclassified": 3,
     "single-use-case": 4,
     "no-owner": 5,
@@ -100,6 +106,18 @@ def _link_ok(url: str, timeout: float, attempts: int = 3) -> bool:
     return False
 
 
+def _stale_translations(methods_dir: Path, m: Method) -> list[Finding]:
+    paths = sorted(methods_dir.glob(f"translations/*/{m.id}.json"))
+    if not paths:
+        return []
+    current = source_hash(m, parse_guide((methods_dir / f"{m.id}.md").read_text(encoding="utf-8")))
+    return [
+        Finding(m.id, "stale-translation", f"{p.parent.name}: the English text has changed")
+        for p in paths
+        if Translation.model_validate_json(p.read_text(encoding="utf-8")).source_hash != current
+    ]
+
+
 def audit(
     *,
     methods_dir: Path,
@@ -137,6 +155,7 @@ def audit(
                 for url in m.references
                 if not _link_ok(url, link_timeout)
             )
+        out.extend(_stale_translations(methods_dir, m))
         missing = [f for f in ("contexts", "formats") if not getattr(m, f)]
         if missing:
             out.append(Finding(m.id, "unclassified", "missing " + ", ".join(missing)))

@@ -37,7 +37,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi import Path as PathParam
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field, HttpUrl, ValidationError, model_validator
@@ -558,8 +558,20 @@ def query(req: QueryRequest, providers: ProvidersDep) -> QueryResponse:
     )
 
 
+LangParam = Annotated[
+    str,
+    Query(
+        pattern=r"^[a-z]{2}$",
+        description="Show methods in this language where a translation exists. "
+        "`language` in the answer says which one you got.",
+    ),
+]
+
+
 @app.get("/methods", response_model=CatalogResult)
-def list_methods(category: str | None = None, context: str | None = None) -> CatalogResult:
+def list_methods(
+    category: str | None = None, context: str | None = None, lang: LangParam = "en"
+) -> CatalogResult:
     """The complete catalog — no search, no ranking, no truncation."""
     _check_category(category)
     if context is not None and context not in mcp_tools.valid_contexts():
@@ -567,16 +579,19 @@ def list_methods(category: str | None = None, context: str | None = None) -> Cat
             status_code=422,
             detail=f"unknown context {context!r}. Valid: {', '.join(mcp_tools.valid_contexts())}",
         )
-    return mcp_tools.list_methods(methods_dir=methods_dir(), category=category, context=context)
+    return mcp_tools.list_methods(
+        methods_dir=methods_dir(), category=category, context=context, lang=lang
+    )
 
 
 @app.get("/methods/{method_id}", response_model=MethodDetail)
 def get_method(
     method_id: Annotated[str, PathParam(description="Exact method id, e.g. 'SWOT'.")],
+    lang: LangParam = "en",
 ) -> MethodDetail:
     """One method's full record plus its Markdown companion."""
     try:
-        return mcp_tools.get_method(method_id=method_id, methods_dir=methods_dir())
+        return mcp_tools.get_method(method_id=method_id, methods_dir=methods_dir(), lang=lang)
     except MethodNotFoundError as e:
         raise HTTPException(status_code=404, detail=str(e)) from e
 

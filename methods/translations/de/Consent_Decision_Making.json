@@ -1,0 +1,70 @@
+{
+  "id": "Consent_Decision_Making",
+  "source_hash": "6746f55ed4f8e766",
+  "name": "Konsent-Entscheid (Consent Decision-Making)",
+  "use_case": "Ein Verfahren für Gruppenentscheide, wenn das Warten auf Einstimmigkeit einen Entscheid endlos hinauszieht oder wenn eine Mehrheitsabstimmung eine unterlegene Minderheit zurücklässt, die das Ergebnis immer wieder aufrollt oder ignoriert. Ein Vorschlag gilt als angenommen, sobald niemand einen begründeten Einwand hat, und nicht erst, wenn ihn alle bevorzugen. Jeder Einwand ist eine Information, die den Vorschlag verbessert, und kein Veto. Am besten geeignet für Regelungen, Arbeitsvereinbarungen und betriebliche Abläufe, die an einem festen Datum überprüft werden können: Eine Lösung, die vorerst gut genug und sicher genug zum Ausprobieren ist, ist besser als das Warten auf die perfekte.",
+  "strengths": [
+    "Beendet endlose Debatten, ohne jemanden zu übergehen: Schweigen genügt nicht, Begeisterung ist aber nicht nötig",
+    "Jedes Mitglied kann einen schädlichen Vorschlag stoppen. Minderheiten sind geschützt, weil keine Mehrheit sie übergehen kann",
+    "Macht aus Widerspruch konkrete Änderungen, weil ein Einwand sagen muss, welchen Schaden er verhindert",
+    "Ein fest eingeplantes Überprüfungsdatum senkt den Einsatz und erleichtert die Einigung auf eine erste Fassung",
+    "Durch die Runden erhalten ruhigere Mitglieder gleich viel Redezeit wie selbstsichere"
+  ],
+  "weaknesses": [
+    "Hängt von einer Moderation ab, die einen begründeten Einwand von einer persönlichen Vorliebe unterscheiden kann, ohne eines von beidem abzutun",
+    "Gruppen ohne Erfahrung verwechseln Konsent mit Konsens und behandeln jeden Einwand als Veto, was zur alten Blockade zurückführt",
+    "Braucht einen gemeinsamen, schriftlichen Zweck. Ohne ihn fehlt der Massstab, um Einwände zu prüfen",
+    "Manche halten Einwände zurück, um Konflikte zu vermeiden. Dann gibt es Konsent ohne echte Zustimmung",
+    "Ungeeignet für unumkehrbare oder einmalige Entscheide, bei denen eine spätere Überprüfung keinen Fehler korrigieren kann"
+  ],
+  "outline_duration": "45 Min.",
+  "steps": [
+    {
+      "text": "Den Zweck vorlesen, dem der Entscheid dient. Akzeptiert die Gruppe den Zweck nicht, brechen Sie ab: Dann fehlt der Massstab für Einwände.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Die Person, die den Vorschlag verfasst hat, stellt einen konkreten Vorschlag vor, samt Zuständigkeiten und Überprüfungsdatum.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Nur Verständnisfragen, eine Runde. Noch keine Meinungen. Die vorschlagende Person darf die Formulierung anpassen, um Missverständnisse zu beseitigen.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Kurze Reaktionsrunde: Alle sagen in ein, zwei Sätzen, wie sie es sehen. Keine Diskussion.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Einwandrunde: Alle sagen entweder «kein Einwand» oder nennen einen Einwand samt Begründung. Die Moderation hält die Einwände wörtlich fest.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Jeden Einwand zuerst prüfen: Zeigt er einen Schaden für den Zweck oder einen klar besseren Weg, oder ist er eine Vorliebe? Passen Sie den Vorschlag dann mit der einwendenden Person an, bis der Einwand nicht mehr zutrifft, und wiederholen Sie die Einwandrunde mit der neuen Fassung.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Den Entscheid, das Überprüfungsdatum und alle Bedenken, die keine Einwände waren, festhalten, damit sie bei der Überprüfung geprüft werden können.",
+      "time_box": "5 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Offen ist, wer entscheidet. Klären Sie zuerst die Rollen mit DACI",
+    "Unumkehrbare oder einmalige Entscheide, die keine Überprüfung korrigieren könnte",
+    "Möglichkeiten müssen nach Geld oder messbarem Wert verglichen werden. Erstellen Sie eine Kosten-Nutzen-Analyse und bringen Sie deren Ergebnis als Vorschlag ein",
+    "Die Gruppe hat das Thema noch nicht erkundet. Konsent entscheidet über einen konkreten Vorschlag, erkunden Sie also zuerst mit den sechs Denkhüten (Six Thinking Hats)",
+    "Notfälle, in denen eine verantwortliche Person sofort handeln muss"
+  ],
+  "pitfalls": [
+    "Es wie Konsens behandeln, sodass «Mir wäre etwas anderes lieber» den Entscheid stoppt",
+    "Die Moderation tut unbequeme Einwände als Vorlieben ab, statt sie mit der einwendenden Person zu prüfen",
+    "Das Überprüfungsdatum weglassen. Damit entfällt der Grund, weshalb man eine erste Fassung gefahrlos annehmen kann",
+    "Eine vage Idee statt eines Vorschlags mitbringen. Konsent braucht etwas, das konkret genug für Einwände ist",
+    "Schweigen als Zustimmung deuten. Fragen Sie in der Einwandrunde alle einzeln, auch Personen, die per Video teilnehmen oder zeitversetzt antworten"
+  ],
+  "see_also": {
+    "DACI_Matrix": "wenn der Entscheid einer einzelnen Person zusteht und nicht der Gruppe",
+    "Six_Thinking_Hats": "um ein Thema zu erkunden, bevor der Vorschlag entsteht",
+    "MoSCoW_Method": "wenn sich die Gruppe bei einem festen Termin auf den Umfang einigt und nicht auf eine Regelung"
+  }
+}

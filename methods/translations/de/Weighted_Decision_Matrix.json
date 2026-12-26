@@ -1,0 +1,72 @@
+{
+  "id": "Weighted_Decision_Matrix",
+  "source_hash": "0f8b7da6607749c8",
+  "name": "Gewichtete Entscheidungsmatrix (Weighted Decision Matrix)",
+  "use_case": "Ein strukturiertes Vorgehen, um aus mehreren Möglichkeiten eine zu wählen, etwa Lieferanten, Standorte, Software oder Bewerbungen, wenn einige Kriterien unterschiedlich wichtig sind. Die Gruppe einigt sich auf die Kriterien und deren Gewichtung, bevor jemand die Möglichkeiten anschaut. Danach bewertet sie jede Möglichkeit nach jedem Kriterium und multipliziert jede Bewertung mit dem Gewicht. So stützt sich die Wahl auf sichtbare, vereinbarte Gründe statt auf Bauchgefühl, Rang oder die lauteste Stimme. Am besten geeignet, wenn die Diskussion zwischen Favoriten kreist und die Wahl nachher gegenüber den nicht Berücksichtigten oder einer Aufsicht begründet werden muss.",
+  "strengths": [
+    "Trennt die Diskussion darüber, was wichtig ist, von der Diskussion, welche Möglichkeit die beste ist",
+    "Wer die Gewichte vor der Bewertung festlegt, kann sie später weniger leicht auf einen Favoriten zuschneiden",
+    "Hinterlässt schriftlich, weshalb eine Möglichkeit gewonnen hat. Das lässt sich unterlegenen Anbietenden oder der Revision zeigen",
+    "Eine kurze Sensitivitätsprüfung zeigt, ob der Sieger vernünftige Änderungen der Gewichte übersteht",
+    "Alle Meinungen fliessen über dieselbe Tabelle ein, nicht über die Redezeit"
+  ],
+  "weaknesses": [
+    "Summen mit Kommastellen täuschen eine Genauigkeit vor, die die Einschätzungen dahinter nicht haben",
+    "Gewichte lassen sich unauffällig so einstellen, dass sie eine bereits bevorzugte Möglichkeit rechtfertigen",
+    "Überlappende Kriterien zählen denselben Vorteil doppelt und verzerren das Ergebnis",
+    "Eine hohe Summe kann eine entscheidende Schwäche bei einem Kriterium verdecken, wenn nicht zuerst Ausschlusskriterien festgelegt werden",
+    "Bringt wenig, wenn eine Möglichkeit klar besser ist oder sich die Wahl leicht rückgängig machen lässt"
+  ],
+  "outline_duration": "2 Stunden",
+  "steps": [
+    {
+      "text": "Den Entscheid in einem Satz festhalten und die Möglichkeiten auflisten. Klären Sie, wer am Schluss entscheidet. Die Matrix liefert dieser Person oder diesem Gremium Grundlagen, sie ersetzt sie nicht.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Zuerst Ausschlusskriterien festlegen: Anforderungen, die eine Möglichkeit erfüllen muss, um überhaupt in Frage zu kommen (Rechtskonformität, Kostendach, Datenschutz). Was eine davon nicht erfüllt, scheidet jetzt aus, egal wie gut es sonst abschneiden würde.",
+      "time_box": "15 Min."
+    },
+    {
+      "text": "Kriterien sammeln und Überschneidungen entfernen, bis jedes etwas misst, das die anderen nicht messen. Fünf bis acht genügen meist.",
+      "time_box": "25 Min."
+    },
+    {
+      "text": "Gewichte vereinbaren, bevor Sie anschauen, wie die Möglichkeiten abschneiden, zum Beispiel indem Sie 100 Punkte auf die Kriterien verteilen. Schreiben Sie auf, was bei jedem Kriterium eine 1, eine 3 und eine 5 bedeutet, damit alle nach derselben Skala bewerten.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Jede Möglichkeit nach jedem Kriterium bewerten. Zuerst bewerten alle für sich. Besprechen Sie danach grosse Abweichungen, statt sie durch einen Durchschnitt einzuebnen.",
+      "time_box": "30 Min."
+    },
+    {
+      "text": "Multiplizieren, zusammenzählen und die Summen anschauen. Verschieben Sie dann die zwei grössten Gewichte um einen vernünftigen Betrag und prüfen Sie, ob der Sieger wechselt.",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Fühlt sich das Ergebnis falsch an, benennen Sie das Kriterium, das in der Matrix fehlt, statt an den Zahlen zu schrauben, bis es passt. Halten Sie den Entscheid und die Begründung fest.",
+      "time_box": "10 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Eine Möglichkeit ist offensichtlich besser, oder die Wahl lässt sich günstig rückgängig machen. Dann kostet das Verfahren mehr als ein Fehlgriff",
+    "Eigentlich lautet die Frage, ob der Nutzen die Ausgaben rechtfertigt. Verwenden Sie eine Kosten-Nutzen-Analyse",
+    "Sie ordnen eine lange Liste von Vorhaben, statt eine Möglichkeit zu wählen. Verwenden Sie RICE oder MoSCoW",
+    "Die Kriterien lassen sich nicht trennen: Stehen «Preis» und «Preis-Leistung» oder «Bedienbarkeit» und «Schulungsaufwand» nebeneinander, zählt derselbe Vorteil doppelt. Legen Sie sie zusammen oder streichen Sie eines",
+    "Der Entscheid ist schon gefallen, und die Matrix soll ihn rechtfertigen. Gewichte, die nach dem Blick auf die Möglichkeiten eingestellt werden, liefern die gewünschte Antwort, und die Zahlen verleihen ihr ein Ansehen, das sie nicht verdient",
+    "Die Angaben sind grobe Schätzungen, und jemand wird einen Unterschied von 0.2 Punkten für bedeutsam halten. Die Matrix täuscht dann Genauigkeit vor"
+  ],
+  "pitfalls": [
+    "Gewichte erst wählen, wenn die Bewertungen sichtbar sind, sodass sie sich zugunsten eines Favoriten verschieben",
+    "Viele Nebenkriterien überwiegen zusammen eine zentrale Anforderung. Unverzichtbares gehört zu den Ausschlusskriterien, nicht in die Summe",
+    "Einen knappen Vorsprung als entscheidend behandeln, obwohl die Sensitivitätsprüfung zeigt, dass er bei kleinen Änderungen kippt",
+    "Bewertungsskalen, die niemand definiert hat, sodass die 4 der einen Person die 2 der anderen ist",
+    "Bei Beschaffungen Kriterien oder Gewichte nach dem Öffnen der Angebote ändern. Das ist nicht nur unfair, sondern meist auch rechtswidrig"
+  ],
+  "see_also": {
+    "Cost_Benefit_Analysis": "wenn sich alles in Geld ausdrücken lässt und das auch sinnvoll ist",
+    "RICE_Scoring": "um eine Liste von Vorhaben zu ordnen, statt eine Möglichkeit zu wählen",
+    "DACI_Matrix": "um zu klären, wer entscheidet, sobald die Matrix ausgefüllt ist",
+    "Six_Thinking_Hats": "um Kriterien zu finden, die die Gruppe noch nicht genannt hat"
+  }
+}

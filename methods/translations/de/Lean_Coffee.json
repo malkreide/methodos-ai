@@ -1,0 +1,68 @@
+{
+  "id": "Lean_Coffee",
+  "source_hash": "ec79b6ab94bf45a5",
+  "name": "Lean Coffee",
+  "use_case": "Unsere regelmässige Teamsitzung folgt einer Themenliste, die die Leitung vorher festlegt. Die Themen, über die das übrige Team eigentlich sprechen möchte, kommen nie zur Sprache, und wenn eine Diskussion einmal in Gang kommt, überzieht sie und verdrängt den Rest. Wir möchten eine Sitzung, die weiterhin eine Struktur hat, in der aber die Teilnehmenden zu Beginn die Themen selbst wählen, die gefragtesten zuerst behandeln und jedem eine feste Zeit geben, ausser sie einigen sich auf eine Verlängerung.",
+  "strengths": [
+    "Die Traktandenliste zeigt, was die Teilnehmenden an diesem Tag beschäftigt, nicht, was eine Person vorher vermutet hat",
+    "Braucht kaum Vorbereitung: eine Tafel, Haftnotizen, Stifte und einen Timer",
+    "Kurze Zeitfenster verhindern, dass ein einzelnes Thema die ganze Sitzung verschlingt",
+    "Die Gruppe entscheidet offen, ob ein Thema mehr Zeit verdient, statt dass die Sitzungsleitung es abbricht",
+    "Die Tafel zeigt sichtbar, was behandelt wurde und was noch wartet"
+  ],
+  "weaknesses": [
+    "Gemacht für Diskussion und gemeinsames Lernen, nicht um Entscheide zu fällen oder zu protokollieren",
+    "Wichtige, aber unbeliebte Themen oder solche, die nur eine Person einbringt, werden womöglich nie gewählt",
+    "Feste Punkte wie obligatorische Mitteilungen oder formelle Genehmigungen brauchen weiterhin einen eigenen Platz",
+    "Kurze Zeitfenster können bei komplexen Themen, die eine längere Analyse brauchen, abrupt wirken",
+    "Verliert an Schwung, wenn die Moderation den Timer schleifen lässt oder die Gruppe jedes Thema verlängert"
+  ],
+  "outline_duration": "60 Min.",
+  "steps": [
+    {
+      "text": "Drei Spalten an eine Wand oder auf ein Online-Board zeichnen: «Zu besprechen», «In Diskussion», «Besprochen». Erklären Sie die Regeln: Alle schlagen Themen vor, alle stimmen ab, jedes Thema erhält ein kurzes Zeitfenster, und die Gruppe entscheidet über Verlängerungen.",
+      "time_box": "3 Min."
+    },
+    {
+      "text": "Alle schreiben Themen auf Haftnotizen, ein Thema pro Notiz, je ein paar Wörter. Die Anzahl pro Person ist frei.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Alle lesen ihre Notizen in ein, zwei Sätzen vor, damit klar ist, was jede bedeutet. Legen Sie offensichtlich Doppeltes zusammen.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Alle erhalten zwei oder drei Punkte und verteilen sie frei auf die Notizen, auch mehrere auf eine. Sortieren Sie die Spalte «Zu besprechen» nach Anzahl Punkte.",
+      "time_box": "2 Min."
+    },
+    {
+      "text": "(rund 40 Min.) Die oberste Notiz nach «In Diskussion» verschieben und einen Timer auf fünf Minuten stellen. Wenn er klingelt, zeigt die Gruppe mit dem Daumen: hoch für weitermachen, seitwärts für unentschieden, runter für das nächste Thema. Zeigen die meisten Daumen hoch, geben Sie ein kürzeres Zeitfenster dazu, etwa drei Minuten, und fragen danach erneut. Andernfalls verschieben Sie die Notiz nach «Besprochen», notieren bei Bedarf eine Erkenntnis oder Massnahme und nehmen die nächste."
+    },
+    {
+      "text": "Zum Abschluss die Spalte «Besprochen» und allfällige Massnahmen durchgehen und die Tafel als Protokoll fotografieren. Nicht behandelte Notizen können in die nächste Sitzung einfliessen.",
+      "time_box": "5 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Die Sitzung soll einen formellen Entscheid fällen oder festhalten. Verwenden Sie ein Entscheidungsverfahren wie den Konsent-Entscheid, und nehmen Sie das Thema nur dann ins Lean Coffee, wenn es zuerst eine offene Diskussion braucht",
+    "Eine bestimmte Frage braucht Beiträge von allen Anwesenden. Dafür gibt es 1-2-4-All, das eine einzelne Frage bearbeitet, statt aus vielen auszuwählen",
+    "Sie blicken zurück, wie ein Sprint oder Projekt lief. Verwenden Sie eine Retrospektive wie Start, Stop, Continue oder die Segelboot-Retrospektive (Sailboat Retrospective)",
+    "Es gibt feste Punkte, die unabhängig vom Interesse behandelt werden müssen, etwa vorgeschriebene Genehmigungen. Geben Sie ihnen ein eigenes Traktandum und verwenden Sie Lean Coffee nur für den offenen Teil",
+    "Die Gruppe ist zu gross, als dass alle dieselbe Tafel sehen könnten. Teilen Sie sie in Tische zu vier bis acht Personen mit je einer Tafel auf"
+  ],
+  "pitfalls": [
+    "Den Timer schleifen lassen, weil eine Diskussion ergiebig wirkt. Die Gruppe soll sich bewusst für eine Verlängerung entscheiden und nicht einfach überziehen",
+    "Jedes Thema verlängern, sodass nur ein oder zwei behandelt werden",
+    "Die kurze Erklärung zu jeder Notiz auslassen. Dann gehen die Punkte an die spannendste Formulierung statt an das nützlichste Thema",
+    "Die Leitung oder die ranghöchste Person behandelt die Tafel als ihre neue Traktandenliste, ordnet Notizen um oder lehnt Themen ab",
+    "Nichts festhalten. Dann hinterlässt eine gute Diskussion keine Spur, und wiederkehrende Themen beginnen immer wieder von vorn",
+    "Das Format für Entscheide verwenden, für die es nicht gemacht ist, und danach feststellen, dass nichts Verbindliches vereinbart wurde"
+  ],
+  "see_also": {
+    "One_Two_Four_All": "um von allen Beiträge zu einer Frage zu sammeln, vielleicht zu einem Thema aus einem Lean Coffee",
+    "Consent_Decision_Making": "wenn ein besprochenes Thema einen Entscheid braucht, mit dem die Gruppe leben kann",
+    "Start_Stop_Continue": "wenn die Sitzung ein strukturierter Rückblick auf die Zusammenarbeit im Team ist",
+    "Six_Thinking_Hats": "wenn ein gewähltes Thema eine vertiefte Prüfung aus mehreren Blickwinkeln verdient",
+    "World_Cafe": "wenn ein grosser einmaliger Anlass und nicht eine kleine, regelmässige Gruppe einige Fragen erkunden soll"
+  }
+}

@@ -10,8 +10,9 @@
   toggle, the LLM check, raw JSON) lives in /console, not here.
 
   Two languages, chosen as in the console: `?lang=`, then the viewer's last
-  choice, then the browser. The catalog itself is English, so method texts are
-  marked lang="en" and the German page says so.
+  choice, then the browser. Method texts are asked for in that
+  language; the server answers in English where there is no translation, and the
+  page then marks them lang="en" and says so.
 -->
 <html lang="en">
 <head>
@@ -243,7 +244,7 @@ const I18N = {
     goal_conflict_q: 'Wir wollen einen Konflikt klären.',
     loading: 'Die Methode wird geladen …',
     selected: 'Ausgewählte Methode',
-    english: 'Die Methodentexte sind vorerst auf Englisch.',
+    english: 'Diese Methode gibt es noch nicht auf Deutsch. Der Text ist auf Englisch.',
     outline: 'Ablauf: {time}',
     effort: 'Aufwand',
     steps: 'Schritte',
@@ -429,8 +430,29 @@ const state = { data: null, base: null, goal: null, matches: [], kept: null, sel
 // measured those; a test keeps the two pages identical.
 const GOALS = ['cause', 'learn', 'decide', 'prioritise', 'involve', 'ideas',
                'anticipate', 'impact', 'pilot', 'conflict'];
-const details = {};          // method id -> GET /methods/{id} payload
+const details = {};          // `lang/method id` -> GET /methods/{id}?lang= payload
+const names = {};            // lang -> {method id: translated name}
 const fitRated = new Set();  // `queryId/methodId` already rated
+
+async function loadMethod(id) {
+  const key = `${lang}/${id}`;
+  details[key] = details[key] || await api(`/methods/${encodeURIComponent(id)}?lang=${lang}`);
+}
+
+// In the current language; right after a switch, in the other one until it loads.
+function detailOf(id) {
+  return details[`${lang}/${id}`] || details[`de/${id}`] || details[`en/${id}`];
+}
+
+// Answers and links carry the catalog's English names.
+function nameOf(id, english) { return names[lang]?.[id] ?? english; }
+
+async function loadNames() {
+  const want = lang;
+  if (want === 'en' || names[want]) return;
+  const { methods } = await api(`/methods?lang=${want}`);
+  names[want] = Object.fromEntries(methods.filter((m) => m.language === want).map((m) => [m.id, m.name]));
+}
 
 // The explanation is Markdown prose. Escape first, then allow only bold and
 // line breaks back in — nothing the model writes can become markup.
@@ -525,12 +547,12 @@ function drawResults() {
   $('ranking').innerHTML = data.matches.map((m, i) => `<li>
       <button type="button" class="rank" data-id="${esc(m.id)}">
         <span class="n">${i + 1}</span>
-        <span><span class="name">${esc(m.name)}</span><span class="fit">${fitWord(i, w[i], weak)}</span></span>
+        <span><span class="name">${esc(nameOf(m.id, m.name))}</span><span class="fit">${fitWord(i, w[i], weak)}</span></span>
         <span class="bar"><i style="width:${w[i]}%"></i></span>
       </button></li>`).join('');
   $('kept').innerHTML = !state.kept ? '' : `<span class="label" style="margin-top:.8rem">${t('clarify_kept')}</span>
       <button type="button" class="rank" data-id="${esc(state.kept.id)}">
-        <span class="n">·</span><span class="name">${esc(state.kept.name)}</span>
+        <span class="n">·</span><span class="name">${esc(nameOf(state.kept.id, state.kept.name))}</span>
       </button>`;
 
   $('raw').innerHTML = (weak ? `${esc(data.guidance)}<br><br>` : '') +
@@ -558,15 +580,15 @@ async function selectMethod(id) {
   markSelected();
   const m = state.matches.find((x) => x.id === id) || state.kept;
   $('method').hidden = false;
-  $('method').innerHTML = `<h2>${esc(m.name)}</h2><p class="muted">${t('loading')}</p>`;
+  $('method').innerHTML = `<h2>${esc(nameOf(m.id, m.name))}</h2><p class="muted">${t('loading')}</p>`;
   try {
-    details[id] = details[id] || await api(`/methods/${encodeURIComponent(id)}`);
+    await loadMethod(id);
   } catch (e) {
-    $('method').innerHTML = `<h2>${esc(m.name)}</h2><div class="note err">${esc(e.message)}</div>`;
+    $('method').innerHTML = `<h2>${esc(nameOf(m.id, m.name))}</h2><div class="note err">${esc(e.message)}</div>`;
     return;
   }
   if (state.selectedId !== id) return;  // the user clicked on while this loaded
-  renderMethod(details[id]);
+  renderMethod(detailOf(id));
 }
 
 function renderMethod(d) {
@@ -574,8 +596,8 @@ function renderMethod(d) {
   const inAnswer = new Set([...state.matches, state.kept].filter(Boolean).map((m) => m.id));
   const instead = g.see_also.filter((l) => l.method_id).map((l) => {
     const name = inAnswer.has(l.method_id)
-      ? `<button type="button" class="link" data-goto="${esc(l.method_id)}">${esc(l.label)}</button>`
-      : `<b>${esc(l.label)}</b>`;
+      ? `<button type="button" class="link" data-goto="${esc(l.method_id)}">${esc(nameOf(l.method_id, l.label))}</button>`
+      : `<b>${esc(nameOf(l.method_id, l.label))}</b>`;
     return `<li>${name}${l.note ? ` — ${esc(l.note)}` : ''}</li>`;
   }).join('');
 
@@ -583,20 +605,20 @@ function renderMethod(d) {
   $('method').innerHTML = `
     <span class="label">${t('selected')}</span>
     <h2>${esc(d.name)}</h2>
-    ${t('english') ? `<p class="privacy" style="margin:0">${t('english')}</p>` : ''}
-    <p class="use" lang="en">${esc(d.use_case)}</p>
+    ${d.language !== lang && t('english') ? `<p class="privacy" style="margin:0">${t('english')}</p>` : ''}
+    <p class="use" lang="${d.language}">${esc(d.use_case)}</p>
     <div class="tiles">
       <div class="tile"><b>${span}</b><small>${unit}${g.outline_duration ? ` · ${t('outline', { time: esc(g.outline_duration) })}` : ''}</small></div>
       <div class="tile"><b>${dots(d.complexity_score)}</b><small>${t('effort')}</small></div>
       <div class="tile"><b>${g.steps.length}</b><small>${t('steps')}</small></div>
     </div>
     <div class="cols">
-      <div><span class="label">${t('strengths')}</span><ul lang="en">${d.strengths.slice(0, 3).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>
+      <div><span class="label">${t('strengths')}</span><ul lang="${d.language}">${d.strengths.slice(0, 3).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>
       <div><span class="label">${t('not_fit')}</span>${g.not_a_fit_when.length
-        ? `<ul lang="en">${g.not_a_fit_when.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`
+        ? `<ul lang="${d.language}">${g.not_a_fit_when.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`
         : `<p class="muted">${t('nothing')}</p>`}</div>
     </div>
-    ${instead ? `<span class="label" style="margin-top:1rem">${t('instead')}</span><ul lang="en">${instead}</ul>` : ''}
+    ${instead ? `<span class="label" style="margin-top:1rem">${t('instead')}</span><ul lang="${d.language}">${instead}</ul>` : ''}
     <div class="rate" id="fit">${fitRated.has(`${queryIdOf(d.id)}/${d.id}`) ? t('thanks_noted') : `${t('fit_q')}
       ${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-fit="${n}" title="${t('of5', { n })}">${n}</button>`).join('')}
       <span class="muted">${t('fit_scale')}</span>`}</div>
@@ -640,17 +662,18 @@ function stepsDone(e) { return Array.isArray(e.stepsDone) ? e.stepsDone.length :
 
 // --- apply ------------------------------------------------------------------
 
-let applying = null;  // { entry, detail }
+let applying = null;  // { entry }
 
 function startApplying() {
-  const d = details[state.selectedId];
+  const d = detailOf(state.selectedId);
   const queryId = queryIdOf(d.id);
   const existing = loadHistory().find((e) => sameEntry(e, { queryId, methodId: d.id }));
   const entry = existing || {
-    queryId, methodId: d.id, methodName: d.name, date: new Date().toISOString(),
+    // The English name: `nameOf` turns it into the reader's language.
+    queryId, methodId: d.id, methodName: [...state.matches, state.kept].find((m) => m?.id === d.id).name, date: new Date().toISOString(),
     problem: state.base.problem, stepsDone: [], stepsTotal: d.guide.steps.length, feedbackGiven: false,
   };
-  applying = { entry, detail: d };
+  applying = { entry };
   upsertEntry(entry);
   renderApply();
   renderHistory(false);
@@ -658,7 +681,8 @@ function startApplying() {
 }
 
 function renderApply() {
-  const { entry, detail: d } = applying;
+  const { entry } = applying;
+  const d = detailOf(entry.methodId);
   const steps = d.guide.steps;
   const done = new Set(entry.stepsDone);
   const now = steps.findIndex((_, i) => !done.has(i));
@@ -673,9 +697,9 @@ function renderApply() {
     <div class="muted">${t('progress', { done: done.size, total: steps.length })}${d.guide.outline_duration ? ` · ${t('outline', { time: esc(d.guide.outline_duration) })}` : ''}</div>
     <ol class="steps">${steps.map((s, i) => `<li class="step ${done.has(i) ? 'done' : i === now ? 'now' : ''}">
       <input type="checkbox" data-step="${i}" ${done.has(i) ? 'checked' : ''} aria-label="${t('step_done', { n: i + 1 })}">
-      <div lang="en"><span class="text">${s.time_box ? `<span class="box">${esc(s.time_box)}</span>` : ''}${esc(s.text)}</span></div>
+      <div lang="${d.language}"><span class="text">${s.time_box ? `<span class="box">${esc(s.time_box)}</span>` : ''}${esc(s.text)}</span></div>
     </li>`).join('')}</ol>
-    ${d.guide.pitfalls.length ? `<details><summary>${t('pitfalls')}</summary><ul lang="en">${d.guide.pitfalls.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}
+    ${d.guide.pitfalls.length ? `<details><summary>${t('pitfalls')}</summary><ul lang="${d.language}">${d.guide.pitfalls.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}
     <div id="outcome-slot" style="margin-top:1rem">${
       entry.feedbackGiven ? `<p class="muted">${t('thanks')}</p>`
       : finished ? outcomeForm(entry)
@@ -685,7 +709,7 @@ function renderApply() {
 
 function outcomeForm(entry) {
   return `<div class="outcome" data-query="${esc(entry.queryId)}" data-method="${esc(entry.methodId)}">
-    <div class="rate">${t('helped', { name: esc(entry.methodName) })}
+    <div class="rate">${t('helped', { name: esc(nameOf(entry.methodId, entry.methodName)) })}
       ${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-outcome="${n}">${n}</button>`).join('')}
       <span class="muted">${t('helped_scale')}</span></div>
     <textarea class="note-in" maxlength="2000" placeholder="${t('note_ph')}"></textarea>
@@ -771,10 +795,10 @@ function renderHistory(askHowItWent, thanked = false) {
   $('history').innerHTML = `<div class="card">
     <span class="label">${t('history')} <span>${t('history_local')}</span></span>
     ${thanked ? `<p class="muted">${t('thanks')}</p>` : ''}
-    ${ask ?`<div class="note" style="margin-bottom:.8rem"><b>${t('how_went', { name: esc(newest.methodName) })}</b>
+    ${ask ?`<div class="note" style="margin-bottom:.8rem"><b>${t('how_went', { name: esc(nameOf(newest.methodId, newest.methodName)) })}</b>
       <small class="muted">— ${esc(day(newest.date))}</small>${outcomeForm(newest)}</div>` : ''}
     ${entries.slice(0, HISTORY_SHOW).map((e, i) => `<div class="entry">
-      <div class="what"><b>${esc(e.methodName)}</b> · ${esc(day(e.date))} · ${t('steps_of', { done: stepsDone(e), total: Number(e.stepsTotal) || 0 })}${e.feedbackGiven ? ` · ${t('rated')}` : ''}
+      <div class="what"><b>${esc(nameOf(e.methodId, e.methodName))}</b> · ${esc(day(e.date))} · ${t('steps_of', { done: stepsDone(e), total: Number(e.stepsTotal) || 0 })}${e.feedbackGiven ? ` · ${t('rated')}` : ''}
         <small>${esc(String(e.problem || '').slice(0, 140))}</small></div>
       <button type="button" class="link" data-use="${i}">${t('use')}</button>
       <button type="button" class="link" data-remove="${i}">${t('remove')}</button>
@@ -784,7 +808,7 @@ function renderHistory(askHowItWent, thanked = false) {
 
 function describeEntry(e) {
   return t('ran', {
-    name: e.methodName, date: String(e.date || '').slice(0, 10), problem: e.problem || '',
+    name: nameOf(e.methodId, e.methodName), date: String(e.date || '').slice(0, 10), problem: e.problem || '',
     done: stepsDone(e), total: Number(e.stepsTotal) || 0,
   });
 }
@@ -812,12 +836,12 @@ async function renderNextSteps() {
   $('next-steps').innerHTML = '';
   if (!newest) return;
   try {
-    const d = details[newest.methodId] || await api(`/methods/${encodeURIComponent(newest.methodId)}`);
-    details[newest.methodId] = d;
+    await loadMethod(newest.methodId);
+    const d = detailOf(newest.methodId);
     const next = d.guide.see_also.filter((l) => l.method_id);
     if (next.length) {
       $('next-steps').innerHTML = `${t('next', { name: esc(d.name) })} ` +
-        next.map((l) => `<b>${esc(l.label)}</b>${l.note ? ` (${esc(l.note)})` : ''}`).join(' · ');
+        next.map((l) => `<b>${esc(nameOf(l.method_id, l.label))}</b>${l.note ? ` (${esc(l.note)})` : ''}`).join(' · ');
     }
   } catch { /* a removed or renamed method just shows no suggestions */ }
 }
@@ -916,6 +940,27 @@ function keepForms(redraw) {
   }
 }
 
+function redraw() {
+  keepForms(() => {
+    renderHistory(...historyView);
+    if (state.data) {
+      drawResults();
+      if (detailOf(state.selectedId)) renderMethod(detailOf(state.selectedId));
+    }
+    if (applying && !$('apply').hidden) renderApply();
+  });
+  renderNextSteps();
+}
+
+// Fetches what is on screen in the language just chosen. When that fails, the
+// texts already there stay, marked with the language they are in.
+async function loadTexts() {
+  const want = lang;
+  const ids = new Set([state.data && state.selectedId, applying?.entry.methodId].filter(Boolean));
+  await Promise.allSettled([loadNames(), ...[...ids].map(loadMethod)]);
+  if (lang === want) redraw();
+}
+
 function applyLang() {
   document.documentElement.lang = lang;
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
@@ -924,15 +969,8 @@ function applyLang() {
     b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
   }
   setStatus(statusView);
-  keepForms(() => {
-    renderHistory(...historyView);
-    if (state.data) {
-      drawResults();
-      if (details[state.selectedId]) renderMethod(details[state.selectedId]);
-    }
-    if (applying && !$('apply').hidden) renderApply();
-  });
-  renderNextSteps();
+  redraw();
+  loadTexts();
 }
 
 for (const b of document.querySelectorAll('.lang button')) {

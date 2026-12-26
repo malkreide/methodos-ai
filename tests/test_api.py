@@ -230,6 +230,19 @@ def test_methods_endpoints_serve_the_catalog_and_the_markdown(env):
     assert detail["guide"]["steps"] == []  # the fixture docs have no sections
 
 
+def test_methods_answer_in_german_where_a_translation_exists(monkeypatch):
+    monkeypatch.setenv("METHODOS_METHODS_DIR", str(Path(__file__).parent.parent / "methods"))
+    client = TestClient(app)
+    detail = client.get("/methods/SWOT?lang=de").json()
+    assert (detail["language"], detail["name"]) == ("de", "SWOT-Analyse (SWOT Analysis)")
+    assert client.get("/methods/SWOT").json()["language"] == "en"
+    listed = {m["id"]: m for m in client.get("/methods?lang=de").json()["methods"]}
+    assert listed["SWOT"]["name"] == detail["name"]
+    assert listed["RACI_Matrix"]["language"] == "en"
+    for bad in ("../en", "deu", ""):
+        assert client.get("/methods/SWOT", params={"lang": bad}).status_code == 422
+
+
 def test_unknown_method_404s_with_the_valid_ids(env):
     res = env["client"].get("/methods/Nope")
     assert res.status_code == 404

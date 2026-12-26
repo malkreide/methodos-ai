@@ -27,6 +27,9 @@ sold as a service, so accuracy and clean provenance matter more than volume.
      where the method genuinely applies. No paraphrases of `use_case`.
    - **low-rating** — read the ratings' notes in the feedback log if you have
      it; the usual cause is a `use_case` that attracts the wrong problems.
+   - **stale-translation** — compare the translation with the current English
+     text, update it, then `python scripts/stamp_translation.py <lang> <Id>`.
+     If you edit a method that has a translation, do this in the same PR.
    - **no-owner** — set `owner` to the catalog owner, `Hayal Özkan`.
 3. Set `last_reviewed` to today's date on every method you touched. The
    owner's merge of your PR is the review; your PR body is what they review

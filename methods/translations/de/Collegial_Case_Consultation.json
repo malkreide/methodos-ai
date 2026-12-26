@@ -1,0 +1,68 @@
+{
+  "id": "Collegial_Case_Consultation",
+  "source_hash": "044360331bf98ec6",
+  "name": "Kollegiale Fallberatung (Collegial Case Consultation)",
+  "use_case": "Eine Lehrperson oder eine Fachperson der Sozialarbeit kommt bei einem schwierigen Fall nicht mehr weiter, etwa bei einem Kind, das nichts zu erreichen scheint, bei Eltern, die nicht mehr mitwirken, oder bei einer Situation, die immer wieder eskaliert, und es steht weder Supervision noch Coaching zur Verfügung. Wer das Thema beiläufig im Teamzimmer anspricht, erhält eine Flut von Anekdoten und schnellen Tipps, die nicht passen. Eine kleine Gruppe von Kolleginnen und Kollegen braucht einen festen Ablauf von rund 45 Minuten: Die Person mit dem Fall schildert ihn und formuliert eine Frage. Die anderen fragen zuerst nur nach, um zu verstehen, und bieten dann mögliche Erklärungen und Ideen an, während die Person nur zuhört. Zum Schluss sagt sie, was sie daraus mitnimmt.",
+  "strengths": [
+    "Braucht keine externe Fachperson: Eine Gruppe Gleichgestellter kommt mit einem Blatt zum Ablauf und einer Person aus, die auf die Zeit achtet",
+    "Die fallgebende Person hört still zu, während Ideen genannt werden. So entfällt der Drang, sich zu verteidigen oder jeden Vorschlag sofort abzulehnen",
+    "Die fallgebende Person entscheidet, welche Ideen nützlich sind, nicht die Gruppe. Die Verantwortung bleibt bei der Person, die handeln muss",
+    "Alle lernen aus Situationen, an denen sie nicht beteiligt sind. Ein regelmässiger Termin stärkt so das gemeinsame fachliche Urteil im Kollegium",
+    "Passt in eine gewöhnliche Teamsitzung oder eine Mittagspause und funktioniert auch per Video"
+  ],
+  "weaknesses": [
+    "Die Qualität der Ideen ist durch die Erfahrung im Raum begrenzt. Eine Gruppe mit demselben blinden Fleck reproduziert ihn",
+    "Setzt Vertrauen und Vertraulichkeit voraus. Beides entsteht schwer, wenn Vorgesetzte oder Personen mit Einfluss auf die Laufbahn dabei sind",
+    "Gruppen fallen in Ratschläge und Geschichten zurück, wenn niemand konsequent auf Phasen und Zeit achtet",
+    "Es kommt nur die Sicht der fallgebenden Person zur Sprache. Die anderen Beteiligten (das Kind, die Eltern, die Kollegin oder der Kollege) sind nur in der Beschreibung anwesend",
+    "Belege zur Wirkung stammen vor allem aus Praxisberichten und wenigen deutschsprachigen Forschungsarbeiten, nicht aus kontrollierten Studien"
+  ],
+  "outline_duration": "rund 45 Minuten, 4 bis 10 Personen",
+  "steps": [
+    {
+      "text": "Fall und Rollen wählen. Wer hat heute etwas Dringendes? Einigen Sie sich auf eine fallgebende Person, eine Moderation, die auch auf die Zeit achtet, und eine Person, die die Beiträge aufschreibt. Alle anderen beraten. Wechseln Sie die Rollen von Treffen zu Treffen.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Fallschilderung. Die fallgebende Person erzählt rund fünf Minuten lang frei von der Situation und ihrem eigenen Anteil daran. Schweift sie ab, hilft die Moderation mit einer gezielten Frage. Die Beratenden hören zu und machen sich bei Bedarf Notizen.",
+      "time_box": "8 Min."
+    },
+    {
+      "text": "Verständnisfragen. Die Beratenden stellen kurze Sachfragen («Wie alt ist er?», «Wer war noch dabei?»), die fallgebende Person antwortet knapp. Die Moderation unterbricht Fragen, die eigentlich Vorschläge oder Wertungen sind.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Schlüsselfrage. Die fallgebende Person formuliert, was sie von der Gruppe möchte, und die Frage wird für alle sichtbar aufgeschrieben. Gelingt das nicht, bieten die Beratenden zwei oder drei mögliche Fragen an. Die fallgebende Person wählt eine oder formuliert sie um, niemand drängt.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Beratung. Die fallgebende Person dreht ihren Stuhl leicht ab oder schweigt einfach. Die Beratenden nennen zuerst Vermutungen («Vielleicht testet er, ob Sie ihn aufgeben»), dann Ideen, was die fallgebende Person tun könnte. Sie bringen einen Beitrag nach dem anderen, immer mit Blick auf die Schlüsselfrage. Die schreibende Person hält alles fest. Hat die Gruppe ein bestimmtes Format vereinbart (nur Vermutungen, gute Ratschläge, Resonanzrunde), nennt es die Moderation vor dieser Phase.",
+      "time_box": "15 Min."
+    },
+    {
+      "text": "Abschluss. Die fallgebende Person sagt, welche Vermutungen für sie stimmig sind, welche Ideen sie ausprobiert, welche nicht passen und was ihr erster Schritt ist. Sie nimmt die Notizen mit. Die Beratenden antworten nicht. Schliessen Sie mit einer Runde ab, in der alle in einem Satz sagen, wie der Ablauf war, und vereinbaren Sie, dass die fallgebende Person beim nächsten Treffen kurz berichtet.",
+      "time_box": "7 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Akute Krisen. Wenn jemand in Gefahr ist oder eine Situation heute eskaliert, handeln Sie und ziehen Sie die Verantwortlichen bei. Eine Runde mit Vermutungen von 45 Minuten ist dafür das falsche Mittel",
+    "Kindesschutz, Verdacht auf Missbrauch, Drohungen oder Angelegenheiten mit rechtlichen oder disziplinarischen Folgen. Sie gehören in die formellen Verfahren der Schule, der Behörde oder des Arbeitgebers, zu den zuständigen Fachstellen. Eine Kollegengruppe kann jemanden danach im Umgang damit unterstützen, darf einen solchen Fall aber weder beurteilen noch entscheiden",
+    "Die Vertraulichkeit ist nicht gewährleistet. Es geht um reale Kinder, Eltern, Kolleginnen und Kollegen. Kann sich die Gruppe nicht darauf einigen, dass das Gesagte im Raum bleibt, oder lässt sich der Fall nur mit erkennbaren Angaben vor Leuten schildern, die die Familie kennen, anonymisieren Sie ihn richtig oder bringen Sie ihn nicht ein",
+    "Die Gruppe ist zu hierarchisch. Rollen und Ausbildung dürfen verschieden sein. Sitzen aber Vorgesetzte oder Personen dabei, die Beurteilungen schreiben, bringen die Leute harmlose Fälle und höfliche Beiträge ein. Führungskräften dient meist eine Gruppe von Gleichgestellten aus anderen Einheiten besser",
+    "Als Ersatz für Supervision, Therapie oder Fachberatung. Die Methode bearbeitet eine berufliche Frage, keine persönliche Notlage. Der Leitfaden für Schulen in Sachsen-Anhalt hält klar fest, dass sie keine Therapie ersetzt. Ist jemand erschöpft oder überfordert oder gerät die Gruppe selbst in einen Konflikt, den sie nicht lösen kann, brechen Sie ab und ziehen Sie eine externe Supervision bei",
+    "Die Teilnahme ist Pflicht. Gruppen, denen es verordnet wird, absolvieren es oft nur der Form halber. Freiwillige Teilnahme mit vereinbarter Verbindlichkeit für eine bestimmte Zeit funktioniert besser",
+    "Das Problem ist eine fehlende Regel, eine fehlende Ressource oder ein fehlender Entscheid und nicht der Umgang einer einzelnen Person mit einer Situation. Gehen Sie damit zu der Stelle, die entscheiden kann"
+  ],
+  "pitfalls": [
+    "Die Schlüsselfrage auslassen und allgemein über «den Fall» beraten. Daraus entstehen breite Ratschläge, die nichts Bestimmtes beantworten",
+    "Verständnisfragen, die verkappte Lösungen sind («Haben Sie schon daran gedacht, die Eltern anzurufen?»)",
+    "Die fallgebende Person unterbricht die Beratung, um zu erklären, weshalb eine Idee nicht funktioniert. Die Moderation sollte für die Stille sorgen",
+    "Die Beratenden wetteifern um die klügste Diagnose des Kindes oder der Eltern, statt Möglichkeiten anzubieten, die die fallgebende Person prüfen kann",
+    "Die Moderation berät mit und verliert Zeit und Rollen aus den Augen",
+    "Immer dieselben bringen Fälle ein und andere nie. Dann wird aus der Gruppe eine einseitige Hilfe",
+    "Den Fall ohne Anonymisierung vor Leuten schildern, die die Familie kennen"
+  ],
+  "see_also": {
+    "Five_Whys": "wenn die Frage nach der Ursache eines bestimmten wiederkehrenden Fehlers lautet und nicht, wie eine Person mit einer Situation umgehen kann"
+  }
+}

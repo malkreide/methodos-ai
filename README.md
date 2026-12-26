@@ -94,13 +94,13 @@ survives restarts in a named volume.
 
 | Endpoint | |
 |---|---|
-| `GET /` | The Methodos page — describe a problem, pick a method, apply it step by step. German or English like the console; method texts are English |
+| `GET /` | The Methodos page — describe a problem, pick a method, apply it step by step. German or English like the console; methods without a German translation are shown in English |
 | `GET /console` | Developer console — ask, read the explanation, rate a method, propose one, see raw scores. German or English, by browser language; `?lang=de` / `?lang=en` forces one |
 | `GET /docs` | OpenAPI, with every field documented |
 | `POST /query` | `{problem, top_k, category, explain, rerank}` → matches + explanation + `query_id` |
 | `GET /health` | Config, provider names, index size. No LLM call — backs the container health check |
 | `POST /llm/check` | One real completion. **This is the yes/no on whether your key and model work.** |
-| `GET /methods`, `GET /methods/{id}` | The catalog and one method's full Markdown |
+| `GET /methods`, `GET /methods/{id}` | The catalog and one method's full Markdown. `?lang=de` returns the German texts where they exist |
 | `POST /feedback`, `GET /stats` | The same JSONL loop the CLI writes |
 | `POST /proposals` | Propose a missing method: name, problem, sources and links → stored in `proposals.jsonl`, with the closest existing methods and a prefilled GitHub issue link. Publishes nothing — see [docs/curation.md](docs/curation.md) |
 | `POST /proposals/extract` | Multipart upload of a PDF, Word (.docx), text, audio or video file → its text, and optionally an LLM draft that prefills the proposal form. Stores nothing; see [Uploads](#uploads) |

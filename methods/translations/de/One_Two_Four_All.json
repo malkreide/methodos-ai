@@ -1,0 +1,60 @@
+{
+  "id": "One_Two_Four_All",
+  "source_hash": "ab56413ef8acc1fd",
+  "name": "1-2-4-All",
+  "use_case": "In unseren Sitzungen reden immer dieselben, während die meisten schweigen. So hören wir nur die lautesten oder ranghöchsten Stimmen, und die Ideen der anderen gehen verloren. Wir brauchen einen schnellen Weg, eher eine Viertelstunde als einen Workshop, um von allen einen Beitrag zu einer gemeinsamen Frage zu erhalten und zu sehen, welche Ideen die Gruppe am stärksten findet, ob wir nun zu sechst oder zu zweihundert sind.",
+  "strengths": [
+    "Alle Teilnehmenden kommen innert Minuten zu Wort, ohne dass jemand blossgestellt wird",
+    "Wer zuerst still schreibt, bildet sich eine Meinung, bevor er oder sie jene der Vorgesetzten hört",
+    "Zweier- und Vierergruppen filtern schwache Ideen heraus, bevor sie ins Plenum gelangen",
+    "Dauert rund fünfzehn Minuten und braucht nichts ausser Papier",
+    "Funktioniert mit einer Handvoll Personen gleich wie mit mehreren hundert"
+  ],
+  "weaknesses": [
+    "Sammelt und sortiert Ideen, entscheidet aber selbst nichts",
+    "Das enge Zeitkorsett wirkt gehetzt auf Gruppen, die offene Diskussionen gewohnt sind",
+    "Im Plenum können sich weiterhin die Selbstsichersten durchsetzen",
+    "Der Wechsel von Zweier- zu Vierergruppen ist online ohne Gruppenräume umständlich",
+    "Verschwendet bei Fragen, die nur eine richtige Antwort haben oder schon entschieden sind"
+  ],
+  "outline_duration": "15 Min.",
+  "steps": [
+    {
+      "text": "Die Frage in einem Satz formulieren und auf einer Folie oder einem Flipchart zeigen. Offen fragen: «Was könnten wir tun, um …», nicht «Sind Sie einverstanden, dass …».",
+      "time_box": "1 Min."
+    },
+    {
+      "text": "Alle schreiben still ihre eigenen Ideen auf. Halten Sie die Stille aus: Diese Minute gibt ruhigeren und weniger erfahrenen Personen etwas, das sie sagen können.",
+      "time_box": "1 Min."
+    },
+    {
+      "text": "Zu zweit: Beide erzählen ihre Ideen und bauen auf dem Gehörten auf. Unterschiedliche Ideen bleiben getrennt und werden nicht vorschnell zusammengelegt.",
+      "time_box": "2 Min."
+    },
+    {
+      "text": "Zwei Paare schliessen sich zusammen. Die vier vergleichen, was ähnlich und was verschieden ist, und wählen die eine Idee, die am meisten heraussticht.",
+      "time_box": "5 Min."
+    },
+    {
+      "text": "Im Plenum: Einige Vierergruppen stellen ihre stärkste Idee vor, eine pro Gruppe. Fragen Sie «Wer hat etwas, das noch niemand erwähnt hat?», statt reihum jede Gruppe abzufragen. Halten Sie die Ideen für alle sichtbar fest.",
+      "time_box": "7 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Die Frage hat nur eine richtige Antwort, oder der Entscheid ist schon gefallen. Nach Ideen zu fragen, die Sie dann ignorieren, kostet Vertrauen",
+    "Die Gruppe muss sich auf eine Wahl einigen. Schliessen Sie dann eine Priorisierung wie MoSCoW oder eine Punktabstimmung an",
+    "Das Thema ist so heikel, dass die Leute nicht einmal gegenüber einer einzelnen Person offen sprechen. Sammeln Sie die Beiträge stattdessen anonym",
+    "Ideen sollen vor der Beurteilung aus mehreren Blickwinkeln geprüft werden. Dafür eignen sich die sechs Denkhüte (Six Thinking Hats)"
+  ],
+  "pitfalls": [
+    "Die stille Minute auslassen oder kürzen, weil sie sich unangenehm anfühlt",
+    "Eine geschlossene oder vage Frage. Sie führt zu Zustimmung oder Geplauder, nicht zu Ideen",
+    "Im Plenum berichtet jede Gruppe über alles. Verlangen Sie eine Idee pro Gruppe und hören Sie auf, wenn sich die Ideen wiederholen",
+    "Die Moderation oder die ranghöchste Person setzt sich zu einem Paar und lenkt es",
+    "Ideen sammeln und danach nichts Sichtbares damit tun"
+  ],
+  "see_also": {
+    "Six_Thinking_Hats": "wenn Ideen schon da sind und geprüft statt gesammelt werden sollen",
+    "Start_Stop_Continue": "eine Retrospektive, deren Sammelphase sich als 1-2-4-All durchführen lässt"
+  }
+}

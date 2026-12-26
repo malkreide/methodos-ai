@@ -1,0 +1,55 @@
+{
+  "id": "SWOT",
+  "source_hash": "aaed8509976e58bd",
+  "name": "SWOT-Analyse (SWOT Analysis)",
+  "use_case": "Ein strukturierter Rahmen, um eine Organisation, ein Projekt oder ein Vorhaben in vier Feldern zu beurteilen: interne Stärken und Schwächen sowie externe Chancen und Risiken. Am besten früh in der strategischen Planung, wenn das Team seine Annahmen offenlegen und sich auf ein gemeinsames Bild des Umfelds einigen muss, bevor es sich auf eine Richtung festlegt.",
+  "strengths": [
+    "Weit bekannt, braucht kaum Erklärung",
+    "In einem Workshop von 1 bis 2 Stunden einfach zu moderieren",
+    "Die Ergebnisse lassen sich sofort als Diskussionsgrundlage verwenden",
+    "Niedrige Einstiegshürde, funktioniert auch in Gruppen mit unterschiedlicher Erfahrung"
+  ],
+  "weaknesses": [
+    "Bleibt oberflächlich, wenn die Einträge nicht sorgfältig belegt sind",
+    "Enthält keine Priorisierung der Punkte",
+    "Bildet Veränderungen über die Zeit nicht ab",
+    "Wird leicht zur Wunschliste statt zur Analyse"
+  ],
+  "outline_duration": "90 Min.",
+  "steps": [
+    {
+      "text": "Die Frage eingrenzen: «Wovon genau machen wir eine SWOT?»",
+      "time_box": "10 Min."
+    },
+    {
+      "text": "Still sammeln: Alle schreiben Punkte zu jedem Feld auf.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Pro Feld an einem gemeinsamen Whiteboard gruppieren und Doppeltes entfernen.",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "Die Felder in allen vier Kombinationen verbinden (TOWS-Matrix nach Weihrich): Stärken × Chancen: Welche Stärken erlauben uns, diese Chance zu nutzen? Schwächen × Chancen: Für welche Chance lohnt es sich, eine Schwäche zu beheben? Stärken × Risiken: Welche Stärken dämpfen dieses Risiko? Schwächen × Risiken: Wo sind wir verletzlich, und wie begrenzen wir den Schaden?",
+      "time_box": "20 Min."
+    },
+    {
+      "text": "2 bis 3 strategische Prioritäten bestimmen.",
+      "time_box": "20 Min."
+    }
+  ],
+  "not_a_fit_when": [
+    "Die strategische Richtung steht fest, und es geht nur noch um die Umsetzung",
+    "Als letztes Wort. Sie ist ein Ausgangspunkt und trifft keine Entscheide",
+    "Für taktische Entscheide im Betrieb (verwenden Sie stattdessen eine DACI-Matrix)"
+  ],
+  "pitfalls": [
+    "«Selbstverständliches» als Stärke aufführen, das alle anderen auch haben",
+    "Die Risiken mit erfundenen Untergangsszenarien ohne Belege füllen",
+    "Das Verbinden der Felder auslassen. Genau dort entstehen die Erkenntnisse",
+    "Sie nur mit der obersten Leitung durchführen. In der ursprünglichen Form schrieben Führungskräfte aus der ganzen Organisation die Planungsfragen ihrer Einheiten samt Belegen auf, und die Vorschläge entstanden aus ihren Diskussionen"
+  ],
+  "see_also": {
+    "Porters_Five_Forces": "wenn die «Risiken» eine strukturierte Sicht auf den Wettbewerb brauchen"
+  }
+}
