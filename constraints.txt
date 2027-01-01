@@ -97,7 +97,7 @@ mcp==2.3.0
 mcp-types==2.3.0
 mdurl==0.1.2
 mmh3==5.3.2
-multidict==6.9.1
+multidict==7.3.0
 mypy==2.4.1
 mypy_extensions==1.2.0
 numpy==2.4.6; python_version < "3.12"
